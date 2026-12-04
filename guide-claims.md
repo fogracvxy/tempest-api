@@ -128,6 +128,8 @@ Messages, the map and creatures.
 | Setting | What it does | Values |
 |---|---|---|
 | Tell players whose land they enter |  | On or off |
+| Borders key | "Show land borders" in the game's Settings, Controls: players bind it to a key of their own. A tap shows the borders around them for 20 seconds and whose land they stand on; held, only while it is down. Needs Hytale Update 8. | On or off |
+| Party names on the borders | When borders show (/claims show or the borders key), each party's name floats over its land nearest the player, in its colour. Needs Hytale Update 8. | On or off |
 | Parties on the world map | One marker per party, in the middle of its land. | On or off |
 | Land coloured on the world map | Claimed chunks tinted in their party's colour, with a border where the land ends. Painted over the game's own map when a player opens it (M). Worlds that use another mod's map are left alone. | On or off |
 | Claim from the world map | Flags on the free chunks a player could claim next; right-click one on the map (M) to claim it. | On or off |
@@ -208,6 +210,7 @@ Parties earn renown from what their members do across the Tempest plugins. Level
 | Setting | What it does | Values |
 |---|---|---|
 | Renown is on | Off: no party earns renown; levels already reached keep their land. | On or off |
+| Painted icons | Painted pictures in /renown for where renown came from and the party's chronicle, and a map for a player without a party. Off: items. | On or off |
 
 #### Points
 

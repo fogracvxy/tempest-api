@@ -64,6 +64,7 @@ What players see in /crates. The order of the crates is set in Edit crates.
 |---|---|---|
 | Title | Empty: "Crates" in each player's language. | Text |
 | Search box | Over the list of crates. | On or off |
+| Painted icons | Painted chests for the example crates and for crates still showing a new crate's coin, a gem by each prize's rarity, and an empty chest while there are no crates. Off: items, as before. | On or off |
 
 #### Rarities
 

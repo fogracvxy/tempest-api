@@ -68,6 +68,9 @@ PlayerActions.listen((player, action, amount) -> {
 | `jobs_level` | Jobs | A job level reached | The level |
 | `jobs_tree` | Jobs | A whole tree felled as a woodcutter | 1 |
 | `jobs_found` | Jobs | A new place found as an explorer | 1 |
+| `jobs_prestige` | Jobs Pro | A job prestiged (back to level 1 for a lasting bonus) | The new prestige |
+| `jobs_order` | Jobs Pro | A daily work order done | 1 |
+| `jobs_milestone` | Jobs | A lifetime milestone reached (1,000 ores mined) | The milestone's count |
 | `events_top` | Events | Finished in an event's top three | The place (1 to 3) |
 | `events_helped` | Events | Helped enough when a goal (or overdrive stage) was reached | 1 |
 | `projects_donate` | Projects | Items given to a town project | How many items |

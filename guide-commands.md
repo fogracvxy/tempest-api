@@ -16,6 +16,10 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/hud low` | Everyone | Money counter on the right side, lower down |
 | `/hud top` | Everyone | Money counter in a row along the top, right of centre |
 | `/invite` | Everyone | Your invite code, to bring a friend |
+| `/keybinds` (/keybind) | Everyone | The keys this server adds to Settings, Controls, and your own |
+| `/keybinds clear` | Everyone | Takes the command off one of your own keys |
+| `/keybinds list` | Everyone | Lists the keys in chat |
+| `/keybinds set` | Everyone | Puts a command on one of your own keys |
 | `/mail` (/mailbox) | Everyone | Open your mailbox: rewards and items kept for you |
 | `/partyhud` (/pframes) | Everyone | Show or hide your party frames (/partyhud left, right, compact, self...) |
 | `/partyhud compact` | Everyone | Pick the style of your party frames |
@@ -27,12 +31,17 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/partyhud self` | Everyone | Show or hide your own frame among your party |
 | `/places` | Everyone | Places on the world map, and what your map shows |
 | `/places add` | `tempest.admin.map` | Adds a place to the map where you stand (admins) |
+| `/playerview` (/asplayer) | Everyone | Admins: see the server as a normal player sees it, until you type it again |
 | `/serverinfo` (/rules, /info) | Everyone | The server's rules and info |
 | `/tempest` (/casino) | Everyone | Tempest: the settings menu for admins, the help screen for players |
 | `/tempest backup` | `tempest.admin` | Makes a backup of every Tempest plugin's data now (admins) |
 | `/tempest doctor` | `tempest.admin` | Finds ways players could make money from nothing in the settings (admins) |
 | `/tempest hub` | `tempest.admin` | The Tempest hub: every plugin in one place, and protection for your spawn |
 | `/tempest hub corner` | `tempest.admin` | Mark a corner of an area to protect |
+| `/tempest hub mine` | `tempest.admin` | A mine with ore that grows back, for showing mining |
+| `/tempest hub mine place` | `tempest.admin` | Build the mine in front of you |
+| `/tempest hub mine refill` | `tempest.admin` | Put every mined ore back now |
+| `/tempest hub mine remove` | `tempest.admin` | Remove the mine and put the ground back |
 | `/tempest hub place` | `tempest.admin` | Build the Tempest hub in front of you |
 | `/tempest hub protect` | `tempest.admin` | Turn the hub's protection on or off |
 | `/tempest hub protect-area` | `tempest.admin` | Protect the area between your two corners |
@@ -200,7 +209,13 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/jobs` | Everyone | Jobs: the jobs, your levels, and how to take one |
 | `/jobs info` | Everyone | Your jobs and what they paid today |
 | `/jobs join` | Everyone | Take a job |
+| `/jobs learn` | Everyone | Learn one rank of a job skill |
 | `/jobs leave` | Everyone | Leave a job |
+| `/jobs orders` | Everyone | Today's work orders |
+| `/jobs prestige` | Everyone | Start a job at its top level again at level 1, for a lasting bonus |
+| `/jobs report` | Everyone | What jobs paid (admins) |
+| `/jobs rush` | Everyone | Start a rush hour now (admins) |
+| `/jobs skills` | Everyone | A job's skills, ranks and points |
 
 ## Trade
 
@@ -251,6 +266,16 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/claims untrust` | Everyone | Stop trusting a player |
 | `/claims withdraw` | Everyone | Take money out of the party bank (owner) |
 | `/claims worktax` | Everyone | The party's share of members' job pay, in percent |
+
+## Coloured names
+
+| Command | Who can use it | What it does |
+|---|---|---|
+| `/names` (/colorednames, /namecolor) | Everyone | Pick the colour of your name |
+| `/names admin` | `tempest.admin.colorednames` | Give, take or block a player's name colour (admins) |
+| `/names buy` | Everyone | Buy a name colour |
+| `/names custom` | Everyone | Use your own colour, like #56BDEC |
+| `/names use` | Everyone | Show a name colour you have (or off) |
 
 ## Slot machines
 

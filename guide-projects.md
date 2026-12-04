@@ -98,6 +98,7 @@ What everyone sees.
 | Ghost of a new project | Off: nothing shows on the plot, and real blocks appear as people donate. The placing panel can choose for each project, and so can a project's own page. | Everyone, Only players in creative mode, Off: real blocks only |
 | New projects cannot be walked through | Invisible solid blocks hold the walls that are still to come, so the plan feels solid. Only for a plan everyone sees. Doorways stay open, and a project's page changes it. | On or off |
 | Frame around a plot under way | Everyone near sees where a site is, even with its plan hidden. | On or off |
+| Pictures in empty lists | A painted picture on /projects when there is no project. Off: only the text. | On or off |
 | Colour of the frame | The colour of the frame around a plot that is being built. | A colour |
 | How far the frame shows (blocks) | Players farther away than this do not see the frame. | 16 to 512 |
 
@@ -123,6 +124,7 @@ What an admin starts with in the placing panel. The VIEW tab changes the ghost, 
 | Colour when it fits | The outline's colour while the building can go where it is. | A colour |
 | Colour when it does not | The outline's colour while something is in the way. | A colour |
 | See-through box over the plot (%) | How solid the coloured box around the plot is. 0: no box. | 0 to 100 |
+| Name and size over the plot | While placing, the building's name, its size and whether it can start there float over the plot. Needs Hytale Update 8. | On or off |
 | Show the plots nearby | Outlines of the other projects, to line a street up. | On or off |
 | Colour of the plots nearby | The outline colour of other projects' plots near the one being placed, so they do not overlap. | A colour |
 | Red blocks where it goes into something | Only the admin sees them. They show what the building would replace, and in a second colour what stops it from starting. | On or off |
@@ -140,6 +142,7 @@ How the plot moves.
 | Start on the ground | A new plot settles where it fits the land best. Off: it starts at the admin's feet. | On or off |
 | How far AIM reaches (blocks) | AIM moves the plot to the block the admin looks at. It finds blocks up to this far away. | 8 to 256 |
 | Gap left by BESIDE (blocks) | BESIDE moves the plot right next to the nearest other plot, with this many blocks between them. 0: wall to wall. | 0 to 64 |
+| Turn key | "Turn the plot right" in the game's Settings, Controls: an admin binds it to a key of their own, then turns the plot a quarter with the panel closed. Needs Hytale Update 8. | On or off |
 
 #### The camera
 

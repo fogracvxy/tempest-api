@@ -32,6 +32,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - -Coinflip
 - -Server events
 - -Battle pass
+- -Name colours
 - -Contracts
 - -Jobs
 - -Trade
@@ -189,6 +190,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - /bank  -Your shared bank accounts: save up together with friends
 - /leaderboards  (or /ranks)  -Leaderboards: richest, top earners, biggest wins and more
 
+**Name colours**
+
+- /names  -Pick the colour of your name
+
 **Contracts**
 
 - /contracts  -Open the contracts board
@@ -322,6 +327,8 @@ Players paying each other with /pay or the wallet's Pay button.
 |---|---|---|
 | Open to everyone | Off: only admins can see them. | On or off |
 | Players on each board | How many players each leaderboard and /baltop lists, from first place down. | 1 to 50 |
+| Medals for the first three | Painted gold, silver and bronze medals on /leaderboards. Off: #1, #2, #3. | On or off |
+| Pictures in empty lists | A painted picture on a leaderboard nobody is on yet. Off: only the text. | On or off |
 
 #### Shared banks
 
@@ -382,6 +389,7 @@ A reward for every day a player comes back. Players open the calendar with /dail
 | Daily rewards | Off: no rewards and no calendar. | On or off |
 | Open the calendar on join | Only when a reward is waiting. | On or off |
 | Reminder under the coin counter | Shows "Daily reward ready!" | On or off |
+| Painted chest on the last day | The big day of the week shows a treasure chest. Off: its coin, as the other days. | On or off |
 
 #### Timing
 

@@ -47,6 +47,7 @@ The town unlocks features as it grows. Make and change unlocks in /town, MANAGE 
 |---|---|---|
 | Town decides what is unlocked | Off: every feature is on, as if Town were not installed. Unlocks keep their state for when it is on again. | On or off |
 | Players see locked unlocks | On: /town shows what is still locked and what it needs. Off: only what the town has. | On or off |
+| Painted icons | On: the example unlocks show painted buildings on /town (a town square while there is nothing to unlock); an unlock of your own shows its item. Off: every unlock shows its item. | On or off |
 
 #### Telling players
 

@@ -13,6 +13,17 @@ explanations, and the `/guide` pages players read. They say exactly what the gam
 3. Money comes from **Tempest Economy (Coins)**, or from any economy plugin through VaultUnlocked.
 4. Start the server. Each plugin makes its files under `universe/mods` with safe defaults.
 
+## First steps
+
+1. Open **`/tempest`** as an admin. A new server's first admin gets the **setup wizard**: pick what kind of server you
+   run and it sets the plugins up to match. It opens again any time with `/tempest setup`.
+2. Read **`/guide`** as your players will see it.
+3. Check your prices with **`/tempest doctor`**, which finds ways players could make money from nothing.
+4. Try things as a player with **`/playerview`** (`/playerview` again to stop).
+5. With Hytale Update 8, add keys to the game's Controls: [Hytale Update 8](update-8.html).
+
+Stuck? [Help and problems](help.html). What players can do: [For players](players.html).
+
 ## Two commands to know
 
 | Command | Who | What it opens |
@@ -20,6 +31,8 @@ explanations, and the `/guide` pages players read. They say exactly what the gam
 | `/tempest` | Admins | Every setting of every Tempest plugin, one tab each, with a search box. Changes are saved at once |
 | `/guide` | Everyone | The help pages: what each plugin does and how to start |
 | `/tempest doctor` | Admins | Checks every plugin's settings for money made from nothing (a shop that buys for more than it sells, a quest that pays more than it costs) |
+| `/tempest report` | Admins, console | Writes a support report to share when asking for help |
+| `/playerview` | Admins | See and use the server as a normal player does, until you type it again |
 
 ## Permissions
 

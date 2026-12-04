@@ -66,6 +66,7 @@ Ranks, the daily sweep, the featured quest and server quests: what brings player
 |---|---|---|
 | Quest points and ranks | Every finished goal gives points; Wanderer, Adventurer, Pathfinder, Hero, Champion and Legend. A new rank is told to everyone. | On or off |
 | Ranks raise quest rewards | From +2% for Adventurers to +10% for Legends. | On or off |
+| Painted icons | On: each rank shows a painted badge on /quests (a notice board for Wanderers up to a trophy for Legends), and the featured quest a sealed scroll; an empty notice board when there are no quests. Quests keep their own items. Off: items everywhere. | On or off |
 | Daily sweep: daily quests to finish | Finish this many of the day's daily quests for a bonus. 0 = off. | 0 to 20 |
 | Daily sweep bonus | Extra money once a day for a player who finishes enough of that day's daily quests (the number is set above). 0: no sweep bonus. | 0 to 1000000000 |
 | Streak: more each day in a row (%) | The sweep bonus grows for each day in a row a player earns it. 10: day 2 pays 10% more, day 3 20% more, and so on. | 0 to 500 |

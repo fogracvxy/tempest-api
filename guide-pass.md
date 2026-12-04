@@ -59,22 +59,18 @@ Quests count when the Quests plugin is installed.
 | Each game played | A slot spin, lottery ticket purchase, crate or coinflip. | 0 to 1000000 |
 | Game XP a day, at most | The most pass XP one player can get from games (slots, lottery tickets, crates, coinflip) in one day. | 0 to 1000000 |
 
-#### The /pass page
+#### How players see the pass
 
-How players see the tiers. Each player can switch the layout in /pass.
+The /pass page (each player can switch the layout in /pass), pop-ups, chat and sounds.
 
 | Setting | What it does | Values |
 |---|---|---|
 | Start in the list view | Off: the track, tiers side by side with a card per reward. On: a row per tier. | On or off |
 | Tiers on a page of the track | 8 fit side by side; more scroll sideways. | 4 to 20 |
+| Painted icons | On: coins, leveling XP, renown and commands show painted pictures on /pass (a coin pouch, a chest for 1000 or more, the legendary chest on a featured tier, a potion, a star, a gift or a crown for a rank). Items always show the item. A command with an item of its own shows that item. Off: the old icons. | On or off |
 | Animations | The XP bar filling up, glowing rewards, bursts, pop-ups and Claim all turning the cards over. | On or off |
 | Free track's name | Empty: FREE in each player's language. At most 16 letters. | Text |
 | Premium track's name | Empty: PREMIUM in each player's language; for example VIP or Gold. | Text |
-
-#### On screen
-
-| Setting | What it does | Values |
-|---|---|---|
 | Tell everyone when someone finishes | A chat line when a player reaches the last tier. | On or off |
 | Tier under the coin counter | On: players see their pass tier and how far they are to the next one in a line under their coin counter. | On or off |
 | Sounds | On: a sound when a player reaches a tier, claims a reward or buys the premium pass. | On or off |

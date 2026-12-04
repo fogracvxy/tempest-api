@@ -36,9 +36,138 @@ Core's `Claims` hides which.
 Every API class has a version constant that goes up when something is added. Everything in these APIs is safe to call
 from any thread unless it says otherwise.
 
-**Javadoc:** [Coinflip 1.0.7](javadoc/coinflip/) · [Coins 2.8.1](javadoc/coins/) · [Core 1.9.1](javadoc/core/) · [Holograms 1.4.3](javadoc/holograms/) · [Jobs 1.3.1](javadoc/jobs/) · [Lottery 1.1.5](javadoc/lottery/) · [Pass 1.5.1](javadoc/pass/) · [Projects 1.3.0](javadoc/projects/) · [Quests 1.8.0](javadoc/quests/) · [Shop 1.8.0](javadoc/shop/) · [SlotMachine 1.3.0](javadoc/slotmachine/)
+**Javadoc:** [Coinflip 1.1.0](javadoc/coinflip/) · [Coins 2.9.0](javadoc/coins/) · [Core 1.11.1](javadoc/core/) · [Holograms 1.6.0](javadoc/holograms/) · [Jobs 1.4.0](javadoc/jobs/) · [Lottery 1.1.5](javadoc/lottery/) · [Pass 1.6.0](javadoc/pass/) · [Projects 1.5.0](javadoc/projects/) · [Quests 1.9.0](javadoc/quests/) · [Shop 1.9.0](javadoc/shop/) · [SlotMachine 1.4.0](javadoc/slotmachine/)
 
 **Jars:** from the plugins' CurseForge pages; compile against them with `compileOnly`. **Questions and help:** [Discord](https://discord.gg/Q9PNVCMZXK)
+
+
+# Plugins and downloads
+
+Every Tempest plugin, what it does, whether it has a Pro edition, and where to download it.
+
+Tempest is a set of plugins for Hytale servers. **Tempest Core** is the base: every other plugin needs it, and it is
+free. Each plugin works on its own; installed together they connect (quests count crate openings, events boost the
+shop, jobs pay more for what contracts ask for, and so on).
+
+## Where to get them
+
+- **Free plugins:** on [CurseForge](https://www.curseforge.com/hytale/mods/tempest-core), one page per plugin (links
+  below). Download the jar and put it in your server's `mods` folder, next to Tempest Core.
+- **Tempest Pro:** every Pro edition in one bundle on the
+  [Tempest Pro store page](https://builtbybit.com/resources/tempest-pro-economy-suite-plugins.136368). A Pro jar has the same name
+  as the free one and replaces it; it keeps everything your server already made.
+- **Help and news:** the [Tempest Discord](https://discord.gg/Q9PNVCMZXK). Every release is posted in `#changelog`,
+  and the [Changelog](changelog.html) page here lists them all.
+
+The free editions are complete plugins, not demos. Free limits only stop you making more of something (crates, quests,
+holograms...): they never break what a server already has. Core, Economy and every plugin's API are always free.
+
+## The plugins
+
+| Plugin | What it does | Editions | Download |
+|---|---|---|---|
+| Tempest Core | The base: `/tempest` settings for every plugin, `/guide`, the board, the mailbox, the map, boosters, rank perks, languages and menu skins, keys in Controls, player view | Free | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-core) |
+| Tempest Economy (Coins) | Wallets, physical coins, banks, ATMs, `/pay`, daily rewards, ore and monster gold, leaderboards, the transaction log | Free (with any Pro plugin installed: economy alerts, undo on the transaction log, wallets shared across servers) | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-economy) |
+| Tempest Shop | The server shop, stalls with their own stock, daily deals, `/sell`, players' stalls | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-shop) |
+| Tempest Crates | Crates, keys, prizes, opening animations, crate blocks with holograms | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-crates) |
+| Tempest Quests | Quests, achievements, daily and weekly quests, the quest board, ranks | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-quests) |
+| Tempest Battle Pass | Seasons with tiers, free and premium rewards, XP from everything players do | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-pass) |
+| Tempest Events | Server events with boosts, community goals, the server fund, supply drops | Free | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-events) |
+| Tempest Contracts | Player contracts, server orders, the market, trader ranks, bounties | Free | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-contracts) |
+| Tempest Jobs | Paid work with levels, titles, streaks, rewards; Pro adds skill trees, prestige and more | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-jobs) |
+| Tempest Projects | Buildings the players build together, block by block, from donations | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-projects) |
+| Tempest Town | Features the town unlocks as it grows, and a mayor | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-town) |
+| Tempest Claims | Land claims for parties: protection, the claim page and map, taxes and upkeep | Free | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-claims) |
+| Tempest Trade | Safe trades between two players, with a countdown | Free | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-trade) |
+| Tempest Holograms | Floating text, top lists, pictures and statues | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-holograms) |
+| Tempest ColoredNames | Names in colour, in chat and over heads (Hytale Update 8): free, rank, bought and reward colours | Free and Pro | Coming with the next release |
+| Tempest Slots | Slot machines with a jackpot | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-slots) |
+| Tempest Lottery | A server lottery with tickets and a growing pot | Free | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-lottery) |
+| Tempest Coinflip | Coinflip rooms between players | Free | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-coinflip) |
+
+What each plugin does in game, with every command and setting: the [Server guide](server-guide.html) pages. What a
+Pro edition adds: the [Tempest Pro store page](https://builtbybit.com/resources/tempest-pro-economy-suite-plugins.136368) compares the editions plugin by plugin.
+
+
+# Hytale Update 8
+
+What the Tempest plugins do with Hytale Update 8 (0.8): keys in Controls, names in colour over heads, words in the world, and more.
+
+Hytale Update 8 lets servers add their own keys to the game's Controls, colour players' name tags and show words in
+the world. The Tempest plugins use all three. The same jars run on Hytale 0.7 and 0.8: what needs Update 8 simply
+waits until your server has it, and everything else works as before.
+
+Each feature below has its own on/off switch and numbers in `/tempest`.
+
+## Keys in Controls
+
+Tempest adds keys to the game's **Settings, Controls**. They come **without a key bound**, so they never clash with
+the game's own controls or another mod's: each player clicks one there and presses the key they want.
+
+| Key | Plugin | What it does |
+|---|---|---|
+| Tempest menu | Core | Opens the server guide with every Tempest menu (admins choose what it opens) |
+| Ping for your party | Core | Look at a block and press it: your party sees a beam in your party's colour with your name over it, and how far away it is |
+| Show land borders | Claims | A tap shows the land borders around you for 20 seconds, with each party's name over its land; held, only while it is down |
+| Turn the plot right | Projects | Admins placing a building turn it a quarter with the panel closed |
+| Trade | Trade | Look at another player and press it to ask them to trade; pressed again it accepts a request or brings back a trade under way |
+| Your own keys | Core | Keys you add in `/tempest` (below) |
+| My key 1, 2, 3... | Core | Keys each player sets up for themselves in `/keybinds` (below) |
+
+### Server keys: your own keys for everyone
+
+In **/tempest → General → Keys in Controls**, the **Keys** table holds up to 30 keys. Each row is a **name**
+("Open shop") and a **command** without the `/` ("shop"). `{player}` in a command becomes the player's name.
+
+- A new key reaches players at once, with no restart or rejoin; a key you take out leaves Controls.
+- A key runs its command **as the player who pressed it, with their own permissions**: it can never do more than they
+  could by typing the command.
+- Renaming a key makes it a new key, which players bind again.
+
+### Players' own keys: /keybinds
+
+**Keys each player sets up** (0 to 10, 3 to start with) gives every player that many "My key" slots in Controls.
+Players fill them in on the **/keybinds** page: each slot has a box for a command (`home`, `spawn`, `shop`), saved as
+they type. `/keybinds list` shows the same in chat; `/keybinds set 1 home` and `/keybinds clear 1` work from chat too.
+
+They can use any command they may use anyway. **Commands players may not put on their own keys** takes names split by
+commas ("spawn, home") for commands you want to keep off keys.
+
+## Names in colour: Tempest ColoredNames
+
+Players' names in a colour **in chat and over their heads**. `/names` shows your name as each colour card would draw
+it, and one button uses or buys it.
+
+- Colours for everyone, for ranks (permissions), to buy with in-game coins, or given as rewards from Crates, the Pass,
+  Quests, Events or the Shop: `names admin give {player} <colour> <days>`.
+- The game's own 11 name colours to start with, any others you add, and with Pro, fades and a rainbow.
+- A name tag over a head holds one colour: a fade moves from its first colour to its second and back there, and the
+  rainbow moves through every colour. In chat both are drawn letter by letter.
+- Champions in colour: an event's prize commands for its best three can give the winner Legendary Gold for a week
+  (`names admin give {player} legendarygold 7`).
+
+## Words in the world
+
+- **Claims:** when borders show, each party's name floats over its land nearest you, in the party's colour.
+- **Projects:** while an admin places a building, its name, size and whether it can start there float over the plot.
+- **Party ping:** the pinger's name floats over the beam.
+
+## Player view (any Hytale version)
+
+**/playerview** lets an admin see and use the server exactly as a normal player does: player shops and stalls,
+pages, commands and prices behave as for anyone, because every permission check about the admin is answered as for a
+player of the default group. `/playerview` again gives everything back (it always works, even with no permissions),
+and it also ends when the admin leaves or after the minutes set in **/tempest → General → Player view** (30 to start with).
+
+Use it to check what players really get before you open something to them: a command switched off for players,
+a shop item for a rank, a crate prize.
+
+## For developers
+
+- `InputKeys` (Core API 48): keys your own plugin adds to Controls, pressed and released.
+- `WorldText` (Core API 49): words floating in the world for one player.
+
+See [API versions](versions.html).
 
 
 # Server guide
@@ -56,6 +185,17 @@ explanations, and the `/guide` pages players read. They say exactly what the gam
 3. Money comes from **Tempest Economy (Coins)**, or from any economy plugin through VaultUnlocked.
 4. Start the server. Each plugin makes its files under `universe/mods` with safe defaults.
 
+## First steps
+
+1. Open **`/tempest`** as an admin. A new server's first admin gets the **setup wizard**: pick what kind of server you
+   run and it sets the plugins up to match. It opens again any time with `/tempest setup`.
+2. Read **`/guide`** as your players will see it.
+3. Check your prices with **`/tempest doctor`**, which finds ways players could make money from nothing.
+4. Try things as a player with **`/playerview`** (`/playerview` again to stop).
+5. With Hytale Update 8, add keys to the game's Controls: [Hytale Update 8](update-8.html).
+
+Stuck? [Help and problems](help.html). What players can do: [For players](players.html).
+
 ## Two commands to know
 
 | Command | Who | What it opens |
@@ -63,6 +203,8 @@ explanations, and the `/guide` pages players read. They say exactly what the gam
 | `/tempest` | Admins | Every setting of every Tempest plugin, one tab each, with a search box. Changes are saved at once |
 | `/guide` | Everyone | The help pages: what each plugin does and how to start |
 | `/tempest doctor` | Admins | Checks every plugin's settings for money made from nothing (a shop that buys for more than it sells, a quest that pays more than it costs) |
+| `/tempest report` | Admins, console | Writes a support report to share when asking for help |
+| `/playerview` | Admins | See and use the server as a normal player does, until you type it again |
 
 ## Permissions
 
@@ -96,6 +238,154 @@ Russian). Players get their game's language when Tempest has it; the server-wide
 With a Pro plugin installed, `/tempest texts` lets you reword any text.
 
 
+# For players
+
+What you can do on a server with the Tempest plugins, and the commands for it. Your server may not have every plugin.
+
+Start with **/guide**: it shows what this server has, how each part works and how to begin. Everything below opens a
+page in game; you rarely need to type more than the command.
+
+Which of these you have depends on the plugins your server installed and the settings it chose. A command that
+answers "not on this server" or "closed" was switched off by the admins.
+
+## Money
+
+| Command | What it does |
+|---|---|
+| `/wallet` (`/balance`, `/bal`) | Your balance, coins, payments and history |
+| `/pay <player> <amount>` | Send money from your wallet to another player |
+| `/bank` | Bank accounts you share with friends |
+| `/daily` | The daily reward calendar: come back each day for more |
+| `/baltop`, `/leaderboards` | The richest players, the biggest winners and the best traders |
+| `/coins` | Help for coins, the wallet, banks and daily rewards |
+
+## Buying, selling and trading
+
+| Command | What it does |
+|---|---|
+| `/shop` | The server shop (some servers only open it at stalls in the world) |
+| `/sell hand`, `/sell all` | Sell what you hold, or everything the shop buys |
+| `/stall` | Players' stalls: the market, and finding what you want to buy |
+| `/trade <player>` | A safe trade with another player: both see everything, and a countdown before it happens |
+| `/contracts` | Deliver items for money, or ask for the items you need |
+
+## Things to do
+
+| Command | What it does |
+|---|---|
+| `/quests`, `/achievements` | Your quests, the quest board and your achievements |
+| `/pass` | The battle pass: tiers, rewards and your XP |
+| `/jobs` | Jobs: take one, earn pay and levels for your work |
+| `/events` | What is on, what is coming, and the community goal |
+| `/projects` | The town's buildings under way: donate to help build them |
+| `/town`, `/mayor` | What the town has unlocked, what it needs next, and its mayor |
+| `/claims` | Your party and its land: claim it, protect it, invite friends |
+| `/crates` | Open crates for prizes |
+| `/lottery` | Buy lottery tickets and see the pot |
+| `/coinflip` | Coinflip rooms against other players |
+| `/jackpot`, `/slotbet` | The slot machine jackpot, and how much each spin costs |
+
+## Your screen and settings
+
+| Command | What it does |
+|---|---|
+| `/guide` | How everything on this server works |
+| `/board` | Choose what your board on the right of the screen shows, or hide it |
+| `/hud` | Show, hide or move your money counter (`/hud top`, `left` or `low`) |
+| `/partyhud` | Show, hide or move your party frames |
+| `/places` | Places on the world map, and what your map shows |
+| `/mail` | Your mailbox: rewards and items kept for you when your bag was full or you were away |
+| `/names` | The colour of your name, in chat and over your head |
+| `/keybinds` | The keys this server adds to Settings, Controls, and your own keys (below) |
+| `/invite` | Your invite code, to bring a friend |
+| `/serverinfo` (`/rules`) | The server's rules and info |
+
+## Keys
+
+With Hytale Update 8, servers add keys to **Settings, Controls**: open the Tempest menu, ping a spot for your party,
+show land borders, trade with the player you look at, and any keys your server made. None of them come with a key
+bound, so nothing clashes: click one in Controls and press the key you want.
+
+Your own keys ("My key 1", "My key 2"...) run whatever you put on them in **/keybinds**: type a command you use often
+(`home`, `spawn`, `shop`) next to a key, and it is saved as you type. A key can only do what you could do by typing
+the command yourself.
+
+## Languages
+
+Everything is in English, German, Spanish, French, Italian, Polish, Brazilian Portuguese and Russian. You get your
+game's language, unless the server chose one language for everyone.
+
+
+# Help and problems
+
+Answers to what server owners ask most, and how to get help fast.
+
+## Getting help
+
+1. Run **`/tempest report`** (as an admin in game, or in the server console). It writes
+   `universe/mods/atomictempest/support-report.txt`: the Tempest plugins and their versions, the economy in use, Java,
+   memory, every plugin on the server and the state of each data file. It holds no player data and no passwords, so
+   you can share it.
+2. Post it in `#support` on the [Tempest Discord](https://discord.gg/Q9PNVCMZXK), with what you did just before the
+   problem. Most questions are answered from the report alone.
+
+`/tempest info` shows the short version in chat.
+
+## A plugin does not load
+
+The server log names it. Almost always:
+
+- **Tempest Core is missing.** Every Tempest plugin needs Core in the same `mods` folder.
+- **Core is older than the plugin needs.** A plugin loads with an older Core and tells admins on join which features
+  wait for a newer one; update Core from [CurseForge](https://www.curseforge.com/hytale/mods/tempest-core).
+- **Two versions of one plugin.** Keep one jar per plugin in `mods` (a Pro jar replaces the free one; do not keep
+  both).
+
+## Prices do not work, or "economy: none"
+
+No economy was found. Install **Tempest Economy (Coins)**, or VaultUnlocked with an economy plugin (Ecotale,
+TheEconomy, EliteEssentials...). See [Economies](economies.html).
+
+## A command works for me but not for players (or the other way round)
+
+Admins have every permission, so a command or menu switched off for players can still open for them: admins may use
+it to set things up (`/shop`, `/sell` and `/quests` say so in chat when that happens). To see exactly what players get, use
+**/playerview**: until you type it again you have only what a normal player has. See
+[Hytale Update 8](update-8.html), "Player view".
+
+Every command and the permission it needs: [All commands and permissions](guide-commands.html).
+
+## Changing the texts players see
+
+- **One language for everyone:** `/tempest` → General, the server's language. Every Tempest plugin follows it.
+- **Your own wording:** `/tempest texts` (with any Tempest Pro plugin installed) lets you reword any text of any
+  Tempest plugin, for one language or for all. Your texts stay if you remove Pro later.
+
+## Keys in Controls do not show
+
+Keys need **Hytale Update 8** on the server. They come unbound: players find them in Settings, Controls and bind them
+there. A key you added in `/tempest` reaches players at once; if one does not show, check **Server keys** is on in
+`/tempest` → General → Keys in Controls, and that the row has both a name and a command. See
+[Hytale Update 8](update-8.html).
+
+## Hytale updated and something broke
+
+Every Hytale update is checked against the plugins within days; news goes to `#changelog` on Discord. Until a fix is
+out, keep the server on the previous Hytale version if anything breaks.
+
+## Free limits
+
+The free editions stop you making more of some things (for example 10 crates, 40 quests, 10 placed holograms); what
+you already have keeps working, and nothing is deleted. Tempest Pro has no limits: see the
+[Tempest Pro store page](https://builtbybit.com/resources/tempest-pro-economy-suite-plugins.136368).
+
+## Where the files are
+
+Everything is under `universe/mods`: Tempest Core's settings and shared files in `universe/mods/atomictempest`, each
+plugin's in its own folder. Saving is crash-safe, with a backup every 12 hours. See
+[Saving and backups](saving-and-backups.html).
+
+
 # All commands and permissions
 
 Every command of every Tempest plugin, and who can use it.
@@ -114,6 +404,10 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/hud low` | Everyone | Money counter on the right side, lower down |
 | `/hud top` | Everyone | Money counter in a row along the top, right of centre |
 | `/invite` | Everyone | Your invite code, to bring a friend |
+| `/keybinds` (/keybind) | Everyone | The keys this server adds to Settings, Controls, and your own |
+| `/keybinds clear` | Everyone | Takes the command off one of your own keys |
+| `/keybinds list` | Everyone | Lists the keys in chat |
+| `/keybinds set` | Everyone | Puts a command on one of your own keys |
 | `/mail` (/mailbox) | Everyone | Open your mailbox: rewards and items kept for you |
 | `/partyhud` (/pframes) | Everyone | Show or hide your party frames (/partyhud left, right, compact, self...) |
 | `/partyhud compact` | Everyone | Pick the style of your party frames |
@@ -125,12 +419,17 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/partyhud self` | Everyone | Show or hide your own frame among your party |
 | `/places` | Everyone | Places on the world map, and what your map shows |
 | `/places add` | `tempest.admin.map` | Adds a place to the map where you stand (admins) |
+| `/playerview` (/asplayer) | Everyone | Admins: see the server as a normal player sees it, until you type it again |
 | `/serverinfo` (/rules, /info) | Everyone | The server's rules and info |
 | `/tempest` (/casino) | Everyone | Tempest: the settings menu for admins, the help screen for players |
 | `/tempest backup` | `tempest.admin` | Makes a backup of every Tempest plugin's data now (admins) |
 | `/tempest doctor` | `tempest.admin` | Finds ways players could make money from nothing in the settings (admins) |
 | `/tempest hub` | `tempest.admin` | The Tempest hub: every plugin in one place, and protection for your spawn |
 | `/tempest hub corner` | `tempest.admin` | Mark a corner of an area to protect |
+| `/tempest hub mine` | `tempest.admin` | A mine with ore that grows back, for showing mining |
+| `/tempest hub mine place` | `tempest.admin` | Build the mine in front of you |
+| `/tempest hub mine refill` | `tempest.admin` | Put every mined ore back now |
+| `/tempest hub mine remove` | `tempest.admin` | Remove the mine and put the ground back |
 | `/tempest hub place` | `tempest.admin` | Build the Tempest hub in front of you |
 | `/tempest hub protect` | `tempest.admin` | Turn the hub's protection on or off |
 | `/tempest hub protect-area` | `tempest.admin` | Protect the area between your two corners |
@@ -298,7 +597,13 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/jobs` | Everyone | Jobs: the jobs, your levels, and how to take one |
 | `/jobs info` | Everyone | Your jobs and what they paid today |
 | `/jobs join` | Everyone | Take a job |
+| `/jobs learn` | Everyone | Learn one rank of a job skill |
 | `/jobs leave` | Everyone | Leave a job |
+| `/jobs orders` | Everyone | Today's work orders |
+| `/jobs prestige` | Everyone | Start a job at its top level again at level 1, for a lasting bonus |
+| `/jobs report` | Everyone | What jobs paid (admins) |
+| `/jobs rush` | Everyone | Start a rush hour now (admins) |
+| `/jobs skills` | Everyone | A job's skills, ranks and points |
 
 ## Trade
 
@@ -349,6 +654,16 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/claims untrust` | Everyone | Stop trusting a player |
 | `/claims withdraw` | Everyone | Take money out of the party bank (owner) |
 | `/claims worktax` | Everyone | The party's share of members' job pay, in percent |
+
+## Coloured names
+
+| Command | Who can use it | What it does |
+|---|---|---|
+| `/names` (/colorednames, /namecolor) | Everyone | Pick the colour of your name |
+| `/names admin` | `tempest.admin.colorednames` | Give, take or block a player's name colour (admins) |
+| `/names buy` | Everyone | Buy a name colour |
+| `/names custom` | Everyone | Use your own colour, like #56BDEC |
+| `/names use` | Everyone | Show a name colour you have (or off) |
 
 ## Slot machines
 
@@ -410,6 +725,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 | `/hud low` | Everyone | Money counter on the right side, lower down |
 | `/hud top` | Everyone | Money counter in a row along the top, right of centre |
 | `/invite` | Everyone | Your invite code, to bring a friend |
+| `/keybinds` (/keybind) | Everyone | The keys this server adds to Settings, Controls, and your own |
+| `/keybinds clear` | Everyone | Takes the command off one of your own keys |
+| `/keybinds list` | Everyone | Lists the keys in chat |
+| `/keybinds set` | Everyone | Puts a command on one of your own keys |
 | `/mail` (/mailbox) | Everyone | Open your mailbox: rewards and items kept for you |
 | `/partyhud` (/pframes) | Everyone | Show or hide your party frames (/partyhud left, right, compact, self...) |
 | `/partyhud compact` | Everyone | Pick the style of your party frames |
@@ -421,12 +740,17 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 | `/partyhud self` | Everyone | Show or hide your own frame among your party |
 | `/places` | Everyone | Places on the world map, and what your map shows |
 | `/places add` | `tempest.admin.map` | Adds a place to the map where you stand (admins) |
+| `/playerview` (/asplayer) | Everyone | Admins: see the server as a normal player sees it, until you type it again |
 | `/serverinfo` (/rules, /info) | Everyone | The server's rules and info |
 | `/tempest` (/casino) | Everyone | Tempest: the settings menu for admins, the help screen for players |
 | `/tempest backup` | `tempest.admin` | Makes a backup of every Tempest plugin's data now (admins) |
 | `/tempest doctor` | `tempest.admin` | Finds ways players could make money from nothing in the settings (admins) |
 | `/tempest hub` | `tempest.admin` | The Tempest hub: every plugin in one place, and protection for your spawn |
 | `/tempest hub corner` | `tempest.admin` | Mark a corner of an area to protect |
+| `/tempest hub mine` | `tempest.admin` | A mine with ore that grows back, for showing mining |
+| `/tempest hub mine place` | `tempest.admin` | Build the mine in front of you |
+| `/tempest hub mine refill` | `tempest.admin` | Put every mined ore back now |
+| `/tempest hub mine remove` | `tempest.admin` | Remove the mine and put the ground back |
 | `/tempest hub place` | `tempest.admin` | Build the Tempest hub in front of you |
 | `/tempest hub protect` | `tempest.admin` | Turn the hub's protection on or off |
 | `/tempest hub protect-area` | `tempest.admin` | Protect the area between your two corners |
@@ -491,6 +815,30 @@ The look of every Tempest menu, for every player.
 | Menu theme | Tempest gold is the plugins' own look. | Tempest gold, Dark crimson, Elven emerald, Frostbite, Amethyst, Cyberpunk neon, Cozy parchment, Your own colours |
 | Your own: highlights | With "Your own colours": titles and the chosen tab. | A colour |
 | Your own: background | With "Your own colours": laid over each menu. | A colour |
+| Menu skin | The painted buttons, tabs and panels of every Tempest menu. A new skin shows after a restart. Your own skin: a folder in universe/mods/atomictempest/skins with pictures named as in Core's Skin folder (Button@2x.png...). A picture it does not have stays gold. | Tempest gold, Frostbite, Dark crimson |
+| Painted icons | Painted pictures on this menu's tabs and buttons, and on an empty mailbox or map list. Off: game items, as before. | On or off |
+| Menu key | "Tempest menu" in the game's Controls: each player binds it to a key of their own, then presses it instead of typing a command. Needs Hytale Update 8; this server is older, so there is no key yet. Hytale 0.8 lets servers add keys to the game's Controls. Tempest's come without a key, so they never clash with the game's own: each player picks one. Off: pressing it does nothing (the key still shows in Controls until a restart without Tempest). | On or off |
+| Menu key opens | The command the key runs for the player, without the /. guide: the help screen with every Tempest menu. | Text |
+
+#### Keys in Controls
+
+Keys you add to the game's Controls, each with a name and a command, and keys each player sets up for themselves in /keybinds. Players bind them in Settings, Controls. Needs Hytale Update 8.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Server keys | Off: none of the keys below or the players' own keys do anything. | On or off |
+| Keys | Each key's name in Controls ("Open shop") and the command it runs for the player, without the /, with their own permissions. Players see a new key at once; renaming one makes it a new key they bind again. {player} in a command is the player's name. | Text |
+| Keys each player sets up | "My key 1", "My key 2"... in Controls; each player picks what theirs run in /keybinds, from the commands they may use. 0: none. | 0 to 10 |
+| Commands players may not put on their own keys | Command names, split by commas: "spawn, home". Empty: any command the player may use. | Text |
+
+#### Player view
+
+Admins test the server as a normal player sees it: player shops, pages, commands, prices.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Player view for admins | /playerview: an admin (tempest.admin) has only what a player in the default group has, until they type it again or leave. Every plugin and the game's own commands see them as a player. /playerview always works to turn it off again, though the admin has no permissions while it is on. | On or off |
+| Player view ends after (minutes) | 0: until the admin turns it off or leaves. | 0 to 240 |
 
 #### New players
 
@@ -627,6 +975,9 @@ Each member of the player's party on the side of the screen: name, health, stami
 | Show the stamina bar |  | On or off |
 | Show how far away members are | In blocks, for members in the same world; members in another world show its name. Off for servers where positions should stay secret. | On or off |
 | Players see their own frame | Players change it for themselves with /partyhud self. | On or off |
+| Party ping key | A key players bind in the game's Settings, Controls ("Ping for your party"): the block they look at gets a beam in the party's colour that only their party sees. Needs Hytale Update 8. | On or off |
+| Ping shows for (seconds) |  | 2 to 60 |
+| Wait between pings (seconds) | Stops one player from filling the party's screen with markers. | 1 to 60 |
 
 
 ### Rank Perks
@@ -713,6 +1064,18 @@ Up to two buttons under the text, each running a command as the player.
 | Setting | What it does | Values |
 |---|---|---|
 | Buttons | The word on each button and the command it runs as the player who clicks it, such as /shop or /spawn. | Text |
+
+
+### Hub mine
+
+`/tempest` → Hub mine. Who can change it: `tempest.admin` or `tempest.admin.core`.
+
+A cave with ore in its walls, richer toward the back: /tempest hub mine place builds it in front of you, /tempest hub mine remove puts the ground back. Players can mine only the ore; the rock and the timber are protected. Good for showing Jobs (miner), quests and events.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Mined ore grows back | Off: ore comes back only with /tempest hub mine refill. Ore never grows back where a player stands. On a real server, mining pays (jobs, quests): a long time or off keeps it from being farmed. | On or off |
+| Minutes until it grows back | Every mined ore in the mine comes back at once, every this many minutes | 1 to 1440 |
 
 
 ### World map
@@ -938,6 +1301,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - -Coinflip
 - -Server events
 - -Battle pass
+- -Name colours
 - -Contracts
 - -Jobs
 - -Trade
@@ -1095,6 +1459,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - /bank  -Your shared bank accounts: save up together with friends
 - /leaderboards  (or /ranks)  -Leaderboards: richest, top earners, biggest wins and more
 
+**Name colours**
+
+- /names  -Pick the colour of your name
+
 **Contracts**
 
 - /contracts  -Open the contracts board
@@ -1228,6 +1596,8 @@ Players paying each other with /pay or the wallet's Pay button.
 |---|---|---|
 | Open to everyone | Off: only admins can see them. | On or off |
 | Players on each board | How many players each leaderboard and /baltop lists, from first place down. | 1 to 50 |
+| Medals for the first three | Painted gold, silver and bronze medals on /leaderboards. Off: #1, #2, #3. | On or off |
+| Pictures in empty lists | A painted picture on a leaderboard nobody is on yet. Off: only the text. | On or off |
 
 #### Shared banks
 
@@ -1288,6 +1658,7 @@ A reward for every day a player comes back. Players open the calendar with /dail
 | Daily rewards | Off: no rewards and no calendar. | On or off |
 | Open the calendar on join | Only when a reward is waiting. | On or off |
 | Reminder under the coin counter | Shows "Daily reward ready!" | On or off |
+| Painted chest on the last day | The big day of the week shows a treasure chest. Off: its coin, as the other days. | On or off |
 
 #### Timing
 
@@ -1574,6 +1945,7 @@ What players see. Items, prices and categories are set in the shop itself, with 
 | Search box | On: a search box at the top of the shop, so players can type an item's name. | On or off |
 | Sort list | On: players can sort the items themselves (cheapest, dearest, by name). | On or off |
 | Category list | On: the categories you made show as a list players can click to see only that kind of item. | On or off |
+| Painted icons | On: painted pictures for All, Deals, I can sell and the shop's own categories, as long as they keep the icon they come with. A category you made or gave another icon keeps its item. An empty stall, favourites or trade list shows a painted picture. Off: items, as before. | On or off |
 | Deals banner | On: a line at the top of the shop names today's deals. | On or off |
 | How many a player has | On: each item shows how many of it the player already carries, so they know what they can sell. | On or off |
 | First sorted by | The order items are in when a player opens the shop. The shop's own order is the one you made in Edit shop. | The shop's own order, Cheapest first, Dearest first, By name |
@@ -1793,6 +2165,7 @@ What players see in /crates. The order of the crates is set in Edit crates.
 |---|---|---|
 | Title | Empty: "Crates" in each player's language. | Text |
 | Search box | Over the list of crates. | On or off |
+| Painted icons | Painted chests for the example crates and for crates still showing a new crate's coin, a gem by each prize's rarity, and an empty chest while there are no crates. Off: items, as before. | On or off |
 
 #### Rarities
 
@@ -1928,6 +2301,7 @@ Ranks, the daily sweep, the featured quest and server quests: what brings player
 |---|---|---|
 | Quest points and ranks | Every finished goal gives points; Wanderer, Adventurer, Pathfinder, Hero, Champion and Legend. A new rank is told to everyone. | On or off |
 | Ranks raise quest rewards | From +2% for Adventurers to +10% for Legends. | On or off |
+| Painted icons | On: each rank shows a painted badge on /quests (a notice board for Wanderers up to a trophy for Legends), and the featured quest a sealed scroll; an empty notice board when there are no quests. Quests keep their own items. Off: items everywhere. | On or off |
 | Daily sweep: daily quests to finish | Finish this many of the day's daily quests for a bonus. 0 = off. | 0 to 20 |
 | Daily sweep bonus | Extra money once a day for a player who finishes enough of that day's daily quests (the number is set above). 0: no sweep bonus. | 0 to 1000000000 |
 | Streak: more each day in a row (%) | The sweep bonus grows for each day in a row a player earns it. 10: day 2 pays 10% more, day 3 20% more, and so on. | 0 to 500 |
@@ -2019,22 +2393,18 @@ Quests count when the Quests plugin is installed.
 | Each game played | A slot spin, lottery ticket purchase, crate or coinflip. | 0 to 1000000 |
 | Game XP a day, at most | The most pass XP one player can get from games (slots, lottery tickets, crates, coinflip) in one day. | 0 to 1000000 |
 
-#### The /pass page
+#### How players see the pass
 
-How players see the tiers. Each player can switch the layout in /pass.
+The /pass page (each player can switch the layout in /pass), pop-ups, chat and sounds.
 
 | Setting | What it does | Values |
 |---|---|---|
 | Start in the list view | Off: the track, tiers side by side with a card per reward. On: a row per tier. | On or off |
 | Tiers on a page of the track | 8 fit side by side; more scroll sideways. | 4 to 20 |
+| Painted icons | On: coins, leveling XP, renown and commands show painted pictures on /pass (a coin pouch, a chest for 1000 or more, the legendary chest on a featured tier, a potion, a star, a gift or a crown for a rank). Items always show the item. A command with an item of its own shows that item. Off: the old icons. | On or off |
 | Animations | The XP bar filling up, glowing rewards, bursts, pop-ups and Claim all turning the cards over. | On or off |
 | Free track's name | Empty: FREE in each player's language. At most 16 letters. | Text |
 | Premium track's name | Empty: PREMIUM in each player's language; for example VIP or Gold. | Text |
-
-#### On screen
-
-| Setting | What it does | Values |
-|---|---|---|
 | Tell everyone when someone finishes | A chat line when a player reaches the last tier. | On or off |
 | Tier under the coin counter | On: players see their pass tier and how far they are to the next one in a line under their coin counter. | On or off |
 | Sounds | On: a sound when a player reaches a tier, claims a reward or buys the premium pass. | On or off |
@@ -2098,6 +2468,7 @@ Server events boost the Tempest plugins for a while. Make and schedule them in /
 | Setting | What it does | Values |
 |---|---|---|
 | Events are on | Off: nothing starts, and a running event stops boosting and counting. | On or off |
+| Painted icons | On: the example events, the goal and the server fund show painted pictures on /events, and the best three players get gold, silver and bronze medals; a quiet town square when no event is planned. An event of your own shows its item. Off: items and #1, #2, #3. | On or off |
 
 #### Telling players
 
@@ -2207,6 +2578,7 @@ A contracts board: players and the server post item orders, others deliver and g
 | Contracts are on | Off: nothing can be posted or delivered. Contracts keep their money and items until it is on again. | On or off |
 | Server orders | The server's own orders are on the board. They pay from nothing and take items out of the game. | On or off |
 | Contractor rank bonus | Players who delivered more earn up to 10% more from server orders. | On or off |
+| Painted icons | A painted badge for the contractor rank, a picture by each list on /contracts, and one over an empty board or market. Off: none. | On or off |
 
 #### Players' contracts
 
@@ -2407,6 +2779,7 @@ What everyone sees.
 | Ghost of a new project | Off: nothing shows on the plot, and real blocks appear as people donate. The placing panel can choose for each project, and so can a project's own page. | Everyone, Only players in creative mode, Off: real blocks only |
 | New projects cannot be walked through | Invisible solid blocks hold the walls that are still to come, so the plan feels solid. Only for a plan everyone sees. Doorways stay open, and a project's page changes it. | On or off |
 | Frame around a plot under way | Everyone near sees where a site is, even with its plan hidden. | On or off |
+| Pictures in empty lists | A painted picture on /projects when there is no project. Off: only the text. | On or off |
 | Colour of the frame | The colour of the frame around a plot that is being built. | A colour |
 | How far the frame shows (blocks) | Players farther away than this do not see the frame. | 16 to 512 |
 
@@ -2432,6 +2805,7 @@ What an admin starts with in the placing panel. The VIEW tab changes the ghost, 
 | Colour when it fits | The outline's colour while the building can go where it is. | A colour |
 | Colour when it does not | The outline's colour while something is in the way. | A colour |
 | See-through box over the plot (%) | How solid the coloured box around the plot is. 0: no box. | 0 to 100 |
+| Name and size over the plot | While placing, the building's name, its size and whether it can start there float over the plot. Needs Hytale Update 8. | On or off |
 | Show the plots nearby | Outlines of the other projects, to line a street up. | On or off |
 | Colour of the plots nearby | The outline colour of other projects' plots near the one being placed, so they do not overlap. | A colour |
 | Red blocks where it goes into something | Only the admin sees them. They show what the building would replace, and in a second colour what stops it from starting. | On or off |
@@ -2449,6 +2823,7 @@ How the plot moves.
 | Start on the ground | A new plot settles where it fits the land best. Off: it starts at the admin's feet. | On or off |
 | How far AIM reaches (blocks) | AIM moves the plot to the block the admin looks at. It finds blocks up to this far away. | 8 to 256 |
 | Gap left by BESIDE (blocks) | BESIDE moves the plot right next to the nearest other plot, with this many blocks between them. 0: wall to wall. | 0 to 64 |
+| Turn key | "Turn the plot right" in the game's Settings, Controls: an admin binds it to a key of their own, then turns the plot a quarter with the panel closed. Needs Hytale Update 8. | On or off |
 
 #### The camera
 
@@ -2512,6 +2887,7 @@ The town unlocks features as it grows. Make and change unlocks in /town, MANAGE 
 |---|---|---|
 | Town decides what is unlocked | Off: every feature is on, as if Town were not installed. Unlocks keep their state for when it is on again. | On or off |
 | Players see locked unlocks | On: /town shows what is still locked and what it needs. Off: only what the town has. | On or off |
+| Painted icons | On: the example unlocks show painted buildings on /town (a town square while there is nothing to unlock); an unlock of your own shows its item. Off: every unlock shows its item. | On or off |
 
 #### Telling players
 
@@ -2569,7 +2945,13 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 | `/jobs` | Everyone | Jobs: the jobs, your levels, and how to take one |
 | `/jobs info` | Everyone | Your jobs and what they paid today |
 | `/jobs join` | Everyone | Take a job |
+| `/jobs learn` | Everyone | Learn one rank of a job skill |
 | `/jobs leave` | Everyone | Leave a job |
+| `/jobs orders` | Everyone | Today's work orders |
+| `/jobs prestige` | Everyone | Start a job at its top level again at level 1, for a lasting bonus |
+| `/jobs report` | Everyone | What jobs paid (admins) |
+| `/jobs rush` | Everyone | Start a rush hour now (admins) |
+| `/jobs skills` | Everyone | A job's skills, ranks and points |
 
 
 ## Settings
@@ -2584,7 +2966,8 @@ Players take jobs with /jobs join and are paid for their work, more at higher jo
 
 | Setting | What it does | Values |
 |---|---|---|
-| Jobs is on | Off: no job pays | On or off |
+| Jobs is on | Off: no job pays The main switch. Off: no job pays money or XP and /jobs says jobs are off. Levels, skills and everything players earned are kept for when it is on again. | On or off |
+| Server style | Sets the main numbers at once: pay scale, XP base, the most a player earns an hour, jobs a player holds, minutes before taking a job again, keeping the level when leaving, and the streak's most. Change any of them after; the style then shows Custom. | Casual: fast levels, more pay, 2 jobs, Balanced: the defaults, Hardcore: slow levels, less pay, levels lost on leaving, Custom: your own numbers |
 
 #### Holding jobs
 
@@ -2604,8 +2987,8 @@ Job XP for the next level is base x level ^ power.
 |---|---|---|
 | Highest job level | No job goes above this level. With Tempest Town, the guild hall setting below can hold levels lower until the town builds it. | 1 to 1000 |
 | XP base | The job XP the first levels need. Each level needs base x level ^ power: with 100 and power 1.5, level 10 needs about 3,160 XP. Higher means slower levels. | 1 to 1000000 |
-| XP power | 1 is the same XP every level; 1.5 grows | 1 to 3 |
-| More pay per level (%) | Level 50 at 2% pays double | 0 to 100 |
+| XP power | 1 is the same XP every level; 1.5 grows How much more XP each level needs than the one before. 1: every level needs the same. 1.5: higher levels take much longer. Changing it does not take levels away; players keep their level and XP. | 1 to 3 |
+| More pay per level (%) | Level 50 at 2% pays double Each job level adds this much to the job's pay. At 2%, level 10 pays 20% more and level 50 pays double. 0: pay stays the same at every level. | 0 to 100 |
 
 #### Paying
 
@@ -2614,21 +2997,34 @@ Earnings are added up and paid together, held to the caps.
 | Setting | What it does | Values |
 |---|---|---|
 | Pay every (seconds) | Job pay is added up and paid in one go every so many seconds, so the wallet log is not flooded with one line per block. The hourly caps are checked on each payment. | 1 to 60 |
-| Most a player earns an hour | 0 is no limit | 0 to 1000000000 |
-| Most the server pays an hour | All players together; 0 is no limit | 0 to 1000000000 |
-| Town bonus (%) | With Tempest Town, once an unlock gives jobs:town_bonus | 0 to 1000 |
-| Pay scale | All job pay times this: 0.5 halves it, 2 doubles it | 0.01 to 100 |
-| Highest level without the guild hall | 0 is no such limit; a town unlock (jobs:guild_hall) lifts it | 0 to 1000 |
+| Most a player earns an hour | 0 is no limit A cap on job money for one player in one hour (all jobs together). Work past it still gives XP but no money until the next hour. Stops farms and bots from flooding the economy. 0: no cap. | 0 to 1000000000 |
+| Most the server pays an hour | All players together; 0 is no limit A cap on job money for all players together in one hour. When it is reached, jobs pay XP only until the next hour. 0: no cap. | 0 to 1000000000 |
+| Town bonus (%) | With Tempest Town, once an unlock gives jobs:town_bonus With Tempest Town: once the town opens the unlock jobs:town_bonus, all job pay rises by this much for everyone. Without Tempest Town it does nothing. | 0 to 1000 |
+| Pay scale | All job pay times this: 0.5 halves it, 2 doubles it Every amount of job money times this number: work pay, level money, orders, milestones, the journal and reset prices. 0.5 halves them, 2 doubles them. The easiest way to fit Jobs to your economy. | 0.01 to 100 |
+| Highest level without the guild hall | 0 is no such limit; a town unlock (jobs:guild_hall) lifts it With Tempest Town: jobs stop at this level until the town builds the guild hall (unlock jobs:guild_hall). 0: no such limit. | 0 to 1000 |
 
 #### Telling players
 
 | Setting | What it does | Values |
 |---|---|---|
 | Tell level-ups | On: a chat line ("Miner level 12!") when a job level goes up. The sound is set on its own below. | On or off |
-| A chat line for each payment | Off: the money counter shows it | On or off |
-| Job XP bar while working | A bar under the money counter for a few seconds after each payment | On or off |
+| A chat line for each payment | Off: the money counter shows it On: players get a chat line each time jobs pay. Off: only the money counter on the screen shows it, which keeps chat clean. | On or off |
+| Job XP bar while working | A bar under the money counter for a few seconds after each payment A small bar under the money counter for a few seconds after each payment: the job, its level and how far to the next one, with notes like a streak or a second drop. | On or off |
 | Job XP bar: seconds shown | How long the job's XP bar stays under the money counter after the last bit of work. | 1 to 60 |
 | Level-up sound | The sound a player hears when a job levels up. Pick none for silence. | SFX_Discovery_Z1_Short, None |
+| Levels told to everyone | A chat line for everyone when a player reaches one of these job levels ("Steve reached Miner level 25!"). Commas between. Empty: never. | Text |
+| Show the server's other Tempest plugins on /jobs | On: the jobs page tells players what else they can spend their pay on and do here (/shop, /crates, /quests...), only plugins this server has. | On or off |
+| Pictures in empty lists | On: a painted notice board on /jobs when no job is open. Off: only the text. | On or off |
+
+#### Saving
+
+| Setting | What it does | Values |
+|---|---|---|
+| Save every (seconds) | How often players' jobs are written to disk (or the database). A crash loses at most this much job XP. Only players whose jobs changed are written. | 5 to 120 |
+
+#### Works with
+
+Jobs also works with Tempest Shop (spend job pay), Tempest Crates (job boosters as prizes), Tempest Quests (job goals), Tempest Pass (Pass XP for job levels), Tempest Contracts (wanted items pay more), Tempest Town (jobs and bonuses unlocked by buildings), Tempest Events (job goals and pay boosts), Tempest Holograms (job top lists).
 
 
 ### Jobs bonuses
@@ -2641,17 +3037,17 @@ Streaks, felled trees and what the server's contracts want pay more.
 
 | Setting | What it does | Values |
 |---|---|---|
-| Streak: seconds between blocks | 0 is no streaks | 0 to 60 |
+| Streak: seconds between blocks | 0 is no streaks Breaking blocks one after another without a longer break than this builds a streak that pays more and more (up to the streak's most). 0: no streaks. | 0 to 60 |
 | Streak: more per block (%) | Each block mined or chopped within the streak time of the last one adds this much to its pay, so steady work pays more. Example: 5% makes the 4th block in a row pay 15% more. | 0 to 100 |
 | Streak: the most (%) | A streak never adds more than this, however long it runs. | 0 to 500 |
 | Streak sound | On: a chime that rises with each block of a streak, so players hear it building. | On or off |
-| Streak sound | Plays higher with each block | SFX_Crystal_Hit, None |
-| Tool tiers, worst first | Each tier above the first adds a job's tool bonus once | Text |
+| Streak sound | Plays higher with each block The sound played with each block of a streak, a little higher each time. A sound id from the game; empty: no sound. | SFX_Crystal_Hit, None |
+| Tool tiers, worst first | Each tier above the first adds a job's tool bonus once Material names, worst first: wood, stone, iron... A tool of a better tier pays more, by each job's tool bonus once for every tier above the first. | Text |
 | Felled tree: more per log (%) | Cutting a whole tree (its last log) pays this much more of what its logs paid, for each log. Example: 2.5% on a 20-log tree adds 50%. | 0 to 100 |
-| Felled tree: the most (%) | 0 is no tree bonus | 0 to 500 |
+| Felled tree: the most (%) | 0 is no tree bonus Cutting a whole tree pays a bonus when its last log falls: more for bigger trees, up to this much. 0: no tree bonus. | 0 to 500 |
 | Felled tree: blocks around a log | How far sideways from a cut log the rest of the tree is looked for. Larger finds wide trees, but can join two trees standing close together. | 1 to 8 |
 | Felled tree: blocks above a log | How far up from a cut log the rest of the tree is looked for. Raise it for very tall trees. | 4 to 64 |
-| Wanted by contracts (%) | With Tempest Contracts: work bringing in an item on the board pays this much more | 0 to 1000 |
+| Wanted by contracts (%) | With Tempest Contracts: work bringing in an item on the board pays this much more With Tempest Contracts: work that brings in an item wanted on the contract board pays this much more, so players fill contracts by working. | 0 to 1000 |
 | Builder: minutes a block must stand | A builder is paid for a block only when it is still standing this many minutes after it was placed, so placing and breaking blocks over and over pays nothing. | 1 to 120 |
 
 #### Mob farms
@@ -2665,8 +3061,8 @@ Many kills of one kind of mob in one spot pay less and less.
 | Size of a spot (blocks) | Mob farms: kills this close together count as one spot. A farm usually kills in a small area; normal hunting moves around. | 4 to 256 |
 | Each kill after pays less (%) | Mob farms: after the kills that pay in full, each further kill in the same spot pays this much less than the one before. | 0 to 100 |
 | Never under (%) | Mob farms: a kill never pays less than this share of its normal pay, however many there were. | 0 to 100 |
-| Add a mob that never pays |  | Add a mob... |
-| Mobs that never pay | Parts of mob names, commas between: Chicken, Dummy | Text |
+| Add a mob that never pays | Pick a creature from the list to add it to "Mobs that never pay": hunters get nothing for it. Use it for training dummies, pets or farm animals. | Add a mob... |
+| Mobs that never pay | Parts of mob names, commas between: Chicken, Dummy Parts of creature names, with commas: Chicken, Dummy. A creature whose name has one of these pays hunters nothing. | Text |
 
 #### Jobs on this server
 
@@ -2724,6 +3120,7 @@ Safe trading between players: a trade window for items and coins, both confirm.
 | Setting | What it does | Values |
 |---|---|---|
 | Trade is on | Off: /trade does nothing. | On or off |
+| Trade key | "Trade" in the game's Settings, Controls: players bind it to a key of their own and press it while looking at another player to ask them to trade, or to accept a request. Needs Hytale Update 8. | On or off |
 
 #### Where players must be
 
@@ -2896,6 +3293,8 @@ Messages, the map and creatures.
 | Setting | What it does | Values |
 |---|---|---|
 | Tell players whose land they enter |  | On or off |
+| Borders key | "Show land borders" in the game's Settings, Controls: players bind it to a key of their own. A tap shows the borders around them for 20 seconds and whose land they stand on; held, only while it is down. Needs Hytale Update 8. | On or off |
+| Party names on the borders | When borders show (/claims show or the borders key), each party's name floats over its land nearest the player, in its colour. Needs Hytale Update 8. | On or off |
 | Parties on the world map | One marker per party, in the middle of its land. | On or off |
 | Land coloured on the world map | Claimed chunks tinted in their party's colour, with a border where the land ends. Painted over the game's own map when a player opens it (M). Worlds that use another mod's map are left alone. | On or off |
 | Claim from the world map | Flags on the free chunks a player could claim next; right-click one on the map (M) to claim it. | On or off |
@@ -2976,6 +3375,7 @@ Parties earn renown from what their members do across the Tempest plugins. Level
 | Setting | What it does | Values |
 |---|---|---|
 | Renown is on | Off: no party earns renown; levels already reached keep their land. | On or off |
+| Painted icons | Painted pictures in /renown for where renown came from and the party's chronicle, and a map for a player without a party. Off: items. | On or off |
 
 #### Points
 
@@ -3417,6 +3817,75 @@ On: parties cannot change this cell; the server's default always applies.
 | Visitors: PvP is on |  | On or off |
 
 
+# Coloured names
+
+Names in colour in chat and over heads: free, rank, bought and reward colours.
+
+## What players read in /guide
+
+The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+
+### Name colours
+
+- Give your name a colour, in chat and over your head.
+- Some colours are free, some come with a rank or as rewards, some can be bought with coins, and on some servers you can pick any colour you like.
+
+
+## Commands
+
+| Command | Who can use it | What it does |
+|---|---|---|
+| `/names` (/colorednames, /namecolor) | Everyone | Pick the colour of your name |
+| `/names admin` | `tempest.admin.colorednames` | Give, take or block a player's name colour (admins) |
+| `/names buy` | Everyone | Buy a name colour |
+| `/names custom` | Everyone | Use your own colour, like #56BDEC |
+| `/names use` | Everyone | Show a name colour you have (or off) |
+
+
+## Settings
+
+Every setting is changed in game with `/tempest` and saved at once; nothing needs a restart. Amounts of 0 are off unless the setting says otherwise.
+
+### ColoredNames
+
+`/tempest` → ColoredNames. Who can change it: `tempest.admin` or `tempest.admin.colorednames`.
+
+Players' names in a colour, in chat and over their heads. Players pick theirs in /names.
+
+| Setting | What it does | Values |
+|---|---|---|
+| ColoredNames is on | Off: every name has the game's own colour again; what players have is kept. | On or off |
+| Colour names in chat | Only the game's own chat line; another chat mod's format is left as it is. | On or off |
+| Colour the name over players' heads | Needs Hytale Update 8; this server is older, so only chat is coloured. | On or off |
+| Who may have a name colour | Admins can also stop one player: /names admin block <player> - 0. | Everyone, Only with colorednames.use |
+| Players may buy colours | In /names, for each colour's price. The coins leave the economy. | On or off |
+
+#### Their own colour
+
+A colour picker in /names: any colour the player likes, within the rules below.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Own colour | With a permission: colorednames.custom, or bought, or a reward (/names admin give <player> custom <days>). | Off, With a permission, bought or a reward, Everyone |
+| Price to unlock it | 0: not for sale. | 0 to 100000000 |
+| Days it lasts | 0: for good. | 0 to 3650 |
+| Brightest needed (%) | An own colour darker than this is refused, so every name stays readable. 35 lets most colours through, never near black. | 0 to 100 |
+| Colours kept for staff | Like #F5605F, #F2C14E. An own colour close to one of these is refused, except with colorednames.staff. | Text |
+| How close is too close | 0: only the exact colour. 60 keeps clearly different shades free. 150: anything near it. | 0 to 255 |
+
+#### Colours
+
+Free: everyone may use it. Price 0: only as a rank's or a reward. Give one with /names admin give <player> <colour> <days> (0 days: for good), from any reward's command. A rank gets one with the permission colorednames.color.<name in lower case, no spaces>, or all with colorednames.color.*.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Name colours | Renaming a colour takes it from the players who had it. The first 11 are the game's own name colours. | Text |
+
+#### Pro edition
+
+Thank you for supporting ColoredNames.
+
+
 # Slot machines
 
 ## What players read in /guide
@@ -3716,6 +4185,7 @@ Players stake coins on heads or tails; another player matches the stake and the 
 | Flip time (seconds) | How long the coin spins; the winner is paid when it lands. | 1 to 10 |
 | Show the flip to the room's maker | Opens the flip for them when someone joins, unless another page is open. | On or off |
 | Sounds | On: ticks while the coin spins, and a win sound for the winner. | On or off |
+| Pictures in empty lists | A painted picture on /cf when there are no rooms. Off: only the text. | On or off |
 
 #### Announcements
 
@@ -4003,8 +4473,8 @@ Work gives leveling XP too (Endless Leveling, or MMO Skill Tree in the skill cho
 
 | Setting | What it does | Values |
 |---|---|---|
-| Leveling XP per job XP | 0.5 gives 5 leveling XP for 10 job XP; 0 is off | 0 to 1000 |
-| Hunter pay per mob level (%) | Endless Leveling only: a level 20 mob at 2% pays 40% more; 0 is off | 0 to 100 |
+| Leveling XP per job XP | 0.5 gives 5 leveling XP for 10 job XP; 0 is off With Endless Leveling or MMO Skill Tree: work also gives leveling XP, this much for each job XP. 0.5 gives 5 leveling XP for 10 job XP. 0: off. | 0 to 1000 |
+| Hunter pay per mob level (%) | Endless Leveling only: a level 20 mob at 2% pays 40% more; 0 is off With Endless Leveling: a stronger creature pays hunters more, this much for each of its levels. At 2%, a level 20 creature pays 40% more. 0: off. | 0 to 100 |
 
 
 ### PvP leveling
@@ -4060,6 +4530,74 @@ Only with Endless Leveling: community goals for dungeons, wave gates and raids a
 | Start an event when a raid starts | Only when no other event is on. Events must be switched on. | On or off |
 | Event it starts | The event that starts by itself when an Endless Leveling raid starts. Make and change events in /events, Manage. | Gold Rush, Monster Hunt, XP Frenzy, Market Day, Lucky Hour |
 | For how long (minutes) | 0: the event's own length | 0 to 10080 |
+
+
+# Your own skill icons
+
+Give the skills of Tempest Jobs your own pictures, from an asset pack your server sends to every player.
+
+Each skill in a Jobs skill tree has an icon. It can be any game item, one of the pictures that come with Jobs, or a
+picture of your own. Your own pictures go in an **asset pack**: a folder of files that your server sends to each player
+when they join. Nobody installs anything.
+
+This needs **Tempest Jobs Pro**.
+
+## Make the pictures
+
+- PNG, **128 x 128 pixels**, square.
+- Names with letters, digits, `_` and `-` only, no spaces: `fire_axe`, `deep-vein`.
+- One bold object in the middle reads best when the icon is small.
+
+## Make the asset pack
+
+1. In your server's `mods` folder, make a folder for the pack, for example `MyServerIcons`.
+2. In that folder, make a file named `manifest.json` with this text. Change the group and the name to yours:
+
+   ```json
+   {
+     "Group": "MyServer",
+     "Name": "SkillIcons",
+     "Version": "1.0.0",
+     "Description": "Skill icons for Tempest Jobs",
+     "Authors": [{ "Name": "MyServer" }],
+     "ServerVersion": "*",
+     "Dependencies": {},
+     "OptionalDependencies": {},
+     "DisabledByDefault": false
+   }
+   ```
+
+3. Put your pictures in `MyServerIcons/Common/UI/Custom/JobsIcons/`:
+
+   ```text
+   mods/
+     MyServerIcons/
+       manifest.json
+       Common/
+         UI/
+           Custom/
+             JobsIcons/
+               fire_axe@2x.png
+               deep_vein@2x.png
+   ```
+
+4. Restart the server.
+
+## Use them
+
+Type `/jobs`, open a job, select **SKILLS**, then **Edit skills**. Click a skill, then click your picture at
+**Icon**. Jobs finds every picture in a `JobsIcons` folder by itself: nothing to type. Players see it at once.
+
+## Good to know
+
+- The file's name is the icon's name. A name the pictures of Jobs use already is skipped.
+- At most 100 of your own pictures.
+- New pictures show after a restart of the server.
+- Pictures in another folder of your pack can be listed in `/tempest`, Jobs skill effects, **Pictures in other
+  folders**: their paths from `UI/Custom`, like `UI/Custom/MyIcons/fire_axe.png`.
+- When a picture cannot be found (a typo in the folder or the line), the skill shows the game's "missing" picture.
+  Check the folder names and the line.
+- To change a picture, replace the file and restart the server. Players get the new one when they join.
 
 
 # Economies for server owners
@@ -5093,6 +5631,8 @@ code in a class of its own.
 | 38 | `ServerSetup` and `Registrations.setupPart`: the setup wizard (/tempest setup), each plugin's part fits it to a kind of server, with a preview first and undo after |
 | 39 | `PlayerHealth.activeMinutes` and `firstDay`: minutes really played and each player's first day (player health, /tempest players; the rewards for playing) |
 | 40 | `storage.Storage` and `Storage.Target`: files or a MySQL or MariaDB database (/tempest, Saving), connections to it, a connection test |
+| 49 | `WorldText.show(viewer, x, y, z, text, "#RRGGBB", size, seconds)`, `available()`, `NORMAL`: words floating in the world for one player, facing them, fading after their time (Hytale 0.8's text shape: names on borders, progress over plots). Nothing on Hytale 0.7 |
+| 48 | `InputKeys.onPress(plugin, id, player -> ...)`, `onRelease`, `available()`: keys a plugin adds to the game's Controls on Hytale 0.8 (server input actions; the key is an asset, `Server/InputActions/<id>.json`, in the plugin's jar). Called on the player's world thread; nothing on Hytale 0.7 |
 | 47 | `Setting.itemTable` and `TableRows.Column.item`, `TableRows.addItem`, `TableRows.itemColumn`: a table whose rows are items picked from a searchable "+ Add an item" dropdown, each shown with its icon and name and its own numbers and tick boxes (Shop's rules per item) |
 | 46 | `PlayerSaves.now(ref, store)`: saves a player at once after items move for coins, a listing or a trade (the game saves every 10 s, and a crash in between would copy the items); `PlayerSaves.enabled()`. Plugins reach it through their generated `CoreNotice.saveNow` |
 | 45 | `Setting.table`, `Setting.fixedRows` and `settings.TableRows` (`Column.number`, `Column.check`, `Column.text`, `read`, `cells`, `write`, `writeCells`, `add`, `remove`, `set`, `setText`): a table of rows added with "+ Add" and taken out with an X, each row the same small number fields and tick boxes, kept as one text |
@@ -5243,6 +5783,9 @@ PlayerActions.listen((player, action, amount) -> {
 | `jobs_level` | Jobs | A job level reached | The level |
 | `jobs_tree` | Jobs | A whole tree felled as a woodcutter | 1 |
 | `jobs_found` | Jobs | A new place found as an explorer | 1 |
+| `jobs_prestige` | Jobs Pro | A job prestiged (back to level 1 for a lasting bonus) | The new prestige |
+| `jobs_order` | Jobs Pro | A daily work order done | 1 |
+| `jobs_milestone` | Jobs | A lifetime milestone reached (1,000 ores mined) | The milestone's count |
 | `events_top` | Events | Finished in an event's top three | The place (1 to 3) |
 | `events_helped` | Events | Helped enough when a goal (or overdrive stage) was reached | 1 |
 | `projects_donate` | Projects | Items given to a town project | How many items |
@@ -6522,7 +7065,14 @@ if (jobs != null && JobsAPI.API_VERSION >= 2) {
 
 Core's `PlayerActions` tells of `jobs_paid` (amount paid), `jobs_level` (the new level), `jobs_tree` (a whole tree
 felled, 1) and `jobs_found` (a place found for the first time, 1). Placeholders: `{jobs_list}`, `{jobs_count}`,
-`{jobs_earned_today}`, and for each job `{jobs_<id>_level}`, `_xp`, `_percent` (to the next level) and `_earned`.
+`{jobs_earned_today}`, `{jobs_rush}` (the job with a rush hour now, Pro; "-" for none), and for each job
+`{jobs_<id>_level}`, `_xp`, `_percent` (to the next level), `_earned` and `_prestige` (Pro). The Pro edition adds
+`jobs_prestige` (the new prestige) and `jobs_order` (a daily work order done, 1), and a boost kind for each job,
+`jobs_pay_<id>` (`/booster <player> jobs_pay_miner 50 30`), beside `jobs_pay` for all jobs. Also `{jobs_title}` (the
+player's best job title, "Master Miner"), `{jobs_rested}` (the rested bonus, % of a level), `{jobs_demand}` (the job most
+in demand now, Pro), and for each job `{jobs_<id>_title}`, `{jobs_<id>_done}` (work done ever) and `{jobs_<id>_points}`
+(free skill points, Pro). Action `jobs_milestone` (a lifetime milestone, its count). Town unlock `jobs:skills` (Pro: a
+building opens skill trees). Discord category `jobs_alert` (Pro payroll alerts, when the admin turns it on).
 
 
 # Town projects
@@ -6699,17 +7249,17 @@ Every class and method of each plugin's API.
 
 The javadoc lists every public class and method of each plugin's API, for the newest version published here:
 
-- [Coinflip 1.0.7](javadoc/coinflip/)
-- [Coins 2.8.1](javadoc/coins/)
-- [Core 1.9.1](javadoc/core/)
-- [Holograms 1.4.3](javadoc/holograms/)
-- [Jobs 1.3.1](javadoc/jobs/)
+- [Coinflip 1.1.0](javadoc/coinflip/)
+- [Coins 2.9.0](javadoc/coins/)
+- [Core 1.11.1](javadoc/core/)
+- [Holograms 1.6.0](javadoc/holograms/)
+- [Jobs 1.4.0](javadoc/jobs/)
 - [Lottery 1.1.5](javadoc/lottery/)
-- [Pass 1.5.1](javadoc/pass/)
-- [Projects 1.3.0](javadoc/projects/)
-- [Quests 1.8.0](javadoc/quests/)
-- [Shop 1.8.0](javadoc/shop/)
-- [SlotMachine 1.3.0](javadoc/slotmachine/)
+- [Pass 1.6.0](javadoc/pass/)
+- [Projects 1.5.0](javadoc/projects/)
+- [Quests 1.9.0](javadoc/quests/)
+- [Shop 1.9.0](javadoc/shop/)
+- [SlotMachine 1.4.0](javadoc/slotmachine/)
 
 Core's stable API is `com.atomictempest.core` (except `Main`) and its `economy`, `help` and `settings` packages; each other plugin's is its `api` package.
 
@@ -6717,6 +7267,170 @@ Core's stable API is `com.atomictempest.core` (except `Main`) and its `economy`,
 # Changelog
 
 Every release of the Tempest plugins, newest first.
+
+## 2026-12-03
+
+### Core 1.11.1
+
+- Menu skins look right: Frostbite and Dark crimson fit every Tempest menu, with no black strip under windows, no dark squares around buttons, and section titles inside their ribbons. Frostbite's main buttons are easier to read.
+- Faster settings: tabs with item pickers (Claims perks and seasons, and others) open at once.
+
+## 2026-12-03
+
+### Core 1.11.0
+
+- Menu skins: give every Tempest menu a Frostbite or Dark crimson look in /tempest, Core, Menus ("Menu skin"). It shows after a restart; gold stays the default.
+- Ready for Hytale 0.8: old block markers on the world map are cleared there too.
+
+### Holograms 1.6.0
+
+- Ready for Hytale 0.8: floating items, text and click boxes work there too.
+
+### Projects 1.5.0
+
+- Smoother building: the plan over a plot is prepared in the background, so a project no longer makes the server stutter, even with nobody near the plot.
+- Ready for Hytale 0.8: plot outlines while placing a project work there too.
+
+### Claims 1.4.0
+
+- Ready for Hytale 0.8: land outlines work there too.
+
+## 2026-12-01
+
+### Core 1.10.0
+
+- pictures for empty lists, painted progress bars and top tabs
+- painted skin on every plugin's menus (buttons, tick boxes, fields, dropdowns, window frame)
+- painted skin on /tempest and the Texts page (tabs, title plaque, heading ribbons, gem lines, rows, tick boxes)
+- painted buttons on /tempest and the Texts page, more space between tabs and buttons
+- painted icons on every /tempest tab, icon buttons and hover tooltips in /tempest and the Texts page
+- icons inside /tempest's tab buttons, painted pictures for tabs and buttons when Core has them ("Painted icons" switch)
+- the Hub mine settings tab comes after Server info, so Core's tabs keep their order
+- /tempest hub mine, a cave with ore that grows back for showing mining
+
+### Holograms 1.5.0
+
+- pictures for empty lists, painted progress bars and top tabs
+- painted skin on every plugin's menus (buttons, tick boxes, fields, dropdowns, window frame)
+- the editor warns when a coloured hologram uses a value that differs per player
+
+### Coins 2.9.0
+
+- A new painted look for every menu: buttons, tick boxes, fields, dropdowns and the window frame
+- Gold, silver and bronze medals for the first three on the leaderboards ("Medals for the first three" switch)
+- A painted treasure chest for day 7 of the daily rewards
+- A painted picture on a leaderboard nobody is on yet ("Pictures in empty lists" switch)
+- Wider buttons in /eco's transaction log, so "More" and the sort buttons show their whole name
+
+### SlotMachine 1.4.0
+
+- pictures for empty lists, painted progress bars and top tabs
+- painted skin on every plugin's menus (buttons, tick boxes, fields, dropdowns, window frame)
+
+### Shop 1.9.0
+
+- A new painted look for every menu: buttons, tick boxes, fields, dropdowns and the window frame
+- Painted pictures for All, Deals, I can sell and the shop's own categories ("Painted icons" switch)
+- An empty stall, favourites or trade list shows a painted picture
+- The + and - buttons and "Way" on stall lists show their whole label
+
+### Quests 1.9.0
+
+- painted page banners on Pass, Quests, Events, Town and Crates
+- pictures for empty lists, painted progress bars and top tabs
+- painted skin on every plugin's menus (buttons, tick boxes, fields, dropdowns, window frame)
+- painted icons sit on the cards, their dark square background cut away
+- each plugin reads its own painted icon list (one shared name found the wrong plugin's list)
+- painted rank badges and the featured quest's scroll
+
+### Crates 1.9.0
+
+- painted page banners on Pass, Quests, Events, Town and Crates
+- pictures for empty lists, painted progress bars and top tabs
+- painted chests in the crate list and a gem by each prize's rarity ("Painted icons" switch)
+- painted skin on every plugin's menus (buttons, tick boxes, fields, dropdowns, window frame)
+
+### Coinflip 1.1.0
+
+- pictures for empty lists, painted progress bars and top tabs
+- painted skin on every plugin's menus (buttons, tick boxes, fields, dropdowns, window frame)
+
+### Pass 1.6.0
+
+- A new painted look for /pass: a painted banner, buttons, tick boxes, fields, dropdowns and the window frame
+- Painted pictures for coin, XP, renown and command rewards, sitting on the cards without a dark square
+- The page arrows show their whole label
+
+### Events 1.6.0
+
+- painted page banners on Pass, Quests, Events, Town and Crates
+- pictures for empty lists, painted progress bars and top tabs
+- painted pictures for Shop categories, Events medals, the Coins day 7 chest, Claims renown and Contracts ranks
+- painted skin on every plugin's menus (buttons, tick boxes, fields, dropdowns, window frame)
+- painted icons sit on the cards, their dark square background cut away
+- each plugin reads its own painted icon list (one shared name found the wrong plugin's list)
+- painted icons for the example events, the goal and the server fund
+
+### Contracts 1.6.0
+
+- pictures for empty lists, painted progress bars and top tabs
+- painted pictures for Shop categories, Events medals, the Coins day 7 chest, Claims renown and Contracts ranks
+- painted skin on every plugin's menus (buttons, tick boxes, fields, dropdowns, window frame)
+
+### Projects 1.4.0
+
+- pictures for empty lists, painted progress bars and top tabs
+- painted skin on every plugin's menus (buttons, tick boxes, fields, dropdowns, window frame)
+- the painted page banner (with the new painted source sheets for Jobs, Quests, Events, Town and Pass)
+
+### Town 1.5.0
+
+- painted page banners on Pass, Quests, Events, Town and Crates
+- pictures for empty lists, painted progress bars and top tabs
+- painted skin on every plugin's menus (buttons, tick boxes, fields, dropdowns, window frame)
+- painted icons sit on the cards, their dark square background cut away
+- each plugin reads its own painted icon list (one shared name found the wrong plugin's list)
+- painted buildings for the example unlocks
+
+### Jobs 1.4.0
+
+- New: Tempest Jobs Pro, in the Tempest Pro bundle. Prestige: at a job's top level, start it again at level 1 for a lasting pay bonus (+10% each time at first, up to 10 times), with an announcement and your own commands
+- Pro: job perks by level from a table in /tempest: a chance of double pay, more XP, and a chance of a bonus item
+- Pro: boosters for one job (`/booster <player> jobs_pay_miner 50 30`) and rush hours: one job pays more for a while every few hours, told in chat and on Discord (`/jobs rush` starts one now)
+- Pro: daily work orders, small tasks from each job's pay table with money and XP (`/jobs orders`, and the PERKS tab)
+- Pro: weekly top workers: prizes and a command for the best of each job when the week ends
+- Pro: skill trees. Each job earns a skill point every 2 levels (and 3 at each prestige); players spend them on the new SKILLS tab: a chance of a second drop (ores, logs, crops, worked out the game's way), more pay or XP, a chance of double pay, finds (gems, seeds, leather), more pay deep down, longer streaks, better work orders. Skills that need another first, and paths to choose (one closes the other). Reset for a price. 34 skills over 7 jobs, as a real tree: icons on their places, lines that light up as skills are learned, big nodes, and the name on hover. Admins change every skill in game (Edit skills): name, icon, effect, %, ranks, points, level, what it needs, its path, on or off, big or not, new skills, and where it stands: click a skill, then an empty place (`/jobs skills <job>`, `/jobs learn <job> <skill>`)
+- Pro: jobs in demand: a job few online players hold pays more by itself (up to +25%)
+- Pro: working together: players of the same job working near each other earn +10% each (up to +30%)
+- Pro: the full payroll report (`/jobs report`): the last 7 days, pay per hour of work for each job, top earners, a note when one job pays far more than another, and alerts to admins (and Discord) for strange earnings
+- Every Pro part has its own switch and numbers in /tempest (Jobs skills, Jobs Pro, Jobs skill effects): each kind of skill effect, undo, take back, the first free reset, sounds, the new-point message, rare finds, the report's numbers
+- Free: job titles ("Master Miner") by level, on the jobs page, in chat (works with other chat mods) and `{jobs_title}`; the chat title's look, colour (one for each title too), job name and which job are settings
+- Free: the level road: the jobs page shows the next levels and what each gives (a skill point, a skill, a title, a reward, prestige), and the XP line names the next one
+- Free: a title across the screen at each level up, with what the level gave (bigger every 25 levels)
+- Free: the job journal: the first time each ore, log, crop or creature of a job is worked it goes in the journal for a little money; the whole list pays more and is told to everyone
+- Free: new players see how jobs work and which jobs are a good start
+- Pro: your own skill icons: pictures from your server's asset pack, listed in /tempest, to pick in the skill editor
+- Pro: Vein miner and Tree feller: an ore can take its whole vein, a log its whole tree. They break as the player, so land claims stop them; placed blocks and nearby log houses stay
+- Pro: rare finds: a small chance of a rare item with each piece of work (1 in 4,000 for a diamond), told to everyone; a table of finds for each job
+- Pro: skill points show on the SKILLS tab and the job's card; "Pick one" over a path's skills; undo the last skill for 10 seconds; take one rank back for a price; the first reset of each job is free; sounds when learning
+- Free: the rested bonus: time away builds up double job XP for the next work
+- Free: lifetime milestones with rewards (1,000 blocks mined, 10,000 crops...)
+- Free: one-click server styles: Casual, Balanced, Hardcore set the main numbers at once
+- Free: `/jobs report` for admins: what each job paid today
+- Free: levels told to everyone ("Steve reached Miner level 25!"), a setting
+- Free: the jobs page names what else the server has to spend pay on and do (/shop, /crates, /quests), only plugins that are installed (a setting)
+- Free: jobs are saved every 10 seconds instead of 30 (a setting)
+
+### Trade 1.2.0
+
+- pictures for empty lists, painted progress bars and top tabs
+- painted skin on every plugin's menus (buttons, tick boxes, fields, dropdowns, window frame)
+
+### Claims 1.3.0
+
+- A new painted look for every menu: buttons, tick boxes, fields, dropdowns and the window frame
+- Painted pictures in /renown for where renown came from, a painted gold renown bar, and a map for a player without a party
+- The W, N, S, E buttons on the land map show their letters
 
 ## 2026-11-27
 

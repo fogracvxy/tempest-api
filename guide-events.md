@@ -50,6 +50,7 @@ Server events boost the Tempest plugins for a while. Make and schedule them in /
 | Setting | What it does | Values |
 |---|---|---|
 | Events are on | Off: nothing starts, and a running event stops boosting and counting. | On or off |
+| Painted icons | On: the example events, the goal and the server fund show painted pictures on /events, and the best three players get gold, silver and bronze medals; a quiet town square when no event is planned. An event of your own shows its item. Off: items and #1, #2, #3. | On or off |
 
 #### Telling players
 

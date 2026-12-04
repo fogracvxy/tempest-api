@@ -29,6 +29,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 | `/hud low` | Everyone | Money counter on the right side, lower down |
 | `/hud top` | Everyone | Money counter in a row along the top, right of centre |
 | `/invite` | Everyone | Your invite code, to bring a friend |
+| `/keybinds` (/keybind) | Everyone | The keys this server adds to Settings, Controls, and your own |
+| `/keybinds clear` | Everyone | Takes the command off one of your own keys |
+| `/keybinds list` | Everyone | Lists the keys in chat |
+| `/keybinds set` | Everyone | Puts a command on one of your own keys |
 | `/mail` (/mailbox) | Everyone | Open your mailbox: rewards and items kept for you |
 | `/partyhud` (/pframes) | Everyone | Show or hide your party frames (/partyhud left, right, compact, self...) |
 | `/partyhud compact` | Everyone | Pick the style of your party frames |
@@ -40,12 +44,17 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 | `/partyhud self` | Everyone | Show or hide your own frame among your party |
 | `/places` | Everyone | Places on the world map, and what your map shows |
 | `/places add` | `tempest.admin.map` | Adds a place to the map where you stand (admins) |
+| `/playerview` (/asplayer) | Everyone | Admins: see the server as a normal player sees it, until you type it again |
 | `/serverinfo` (/rules, /info) | Everyone | The server's rules and info |
 | `/tempest` (/casino) | Everyone | Tempest: the settings menu for admins, the help screen for players |
 | `/tempest backup` | `tempest.admin` | Makes a backup of every Tempest plugin's data now (admins) |
 | `/tempest doctor` | `tempest.admin` | Finds ways players could make money from nothing in the settings (admins) |
 | `/tempest hub` | `tempest.admin` | The Tempest hub: every plugin in one place, and protection for your spawn |
 | `/tempest hub corner` | `tempest.admin` | Mark a corner of an area to protect |
+| `/tempest hub mine` | `tempest.admin` | A mine with ore that grows back, for showing mining |
+| `/tempest hub mine place` | `tempest.admin` | Build the mine in front of you |
+| `/tempest hub mine refill` | `tempest.admin` | Put every mined ore back now |
+| `/tempest hub mine remove` | `tempest.admin` | Remove the mine and put the ground back |
 | `/tempest hub place` | `tempest.admin` | Build the Tempest hub in front of you |
 | `/tempest hub protect` | `tempest.admin` | Turn the hub's protection on or off |
 | `/tempest hub protect-area` | `tempest.admin` | Protect the area between your two corners |
@@ -110,6 +119,30 @@ The look of every Tempest menu, for every player.
 | Menu theme | Tempest gold is the plugins' own look. | Tempest gold, Dark crimson, Elven emerald, Frostbite, Amethyst, Cyberpunk neon, Cozy parchment, Your own colours |
 | Your own: highlights | With "Your own colours": titles and the chosen tab. | A colour |
 | Your own: background | With "Your own colours": laid over each menu. | A colour |
+| Menu skin | The painted buttons, tabs and panels of every Tempest menu. A new skin shows after a restart. Your own skin: a folder in universe/mods/atomictempest/skins with pictures named as in Core's Skin folder (Button@2x.png...). A picture it does not have stays gold. | Tempest gold, Frostbite, Dark crimson |
+| Painted icons | Painted pictures on this menu's tabs and buttons, and on an empty mailbox or map list. Off: game items, as before. | On or off |
+| Menu key | "Tempest menu" in the game's Controls: each player binds it to a key of their own, then presses it instead of typing a command. Needs Hytale Update 8; this server is older, so there is no key yet. Hytale 0.8 lets servers add keys to the game's Controls. Tempest's come without a key, so they never clash with the game's own: each player picks one. Off: pressing it does nothing (the key still shows in Controls until a restart without Tempest). | On or off |
+| Menu key opens | The command the key runs for the player, without the /. guide: the help screen with every Tempest menu. | Text |
+
+#### Keys in Controls
+
+Keys you add to the game's Controls, each with a name and a command, and keys each player sets up for themselves in /keybinds. Players bind them in Settings, Controls. Needs Hytale Update 8.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Server keys | Off: none of the keys below or the players' own keys do anything. | On or off |
+| Keys | Each key's name in Controls ("Open shop") and the command it runs for the player, without the /, with their own permissions. Players see a new key at once; renaming one makes it a new key they bind again. {player} in a command is the player's name. | Text |
+| Keys each player sets up | "My key 1", "My key 2"... in Controls; each player picks what theirs run in /keybinds, from the commands they may use. 0: none. | 0 to 10 |
+| Commands players may not put on their own keys | Command names, split by commas: "spawn, home". Empty: any command the player may use. | Text |
+
+#### Player view
+
+Admins test the server as a normal player sees it: player shops, pages, commands, prices.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Player view for admins | /playerview: an admin (tempest.admin) has only what a player in the default group has, until they type it again or leave. Every plugin and the game's own commands see them as a player. /playerview always works to turn it off again, though the admin has no permissions while it is on. | On or off |
+| Player view ends after (minutes) | 0: until the admin turns it off or leaves. | 0 to 240 |
 
 #### New players
 
@@ -246,6 +279,9 @@ Each member of the player's party on the side of the screen: name, health, stami
 | Show the stamina bar |  | On or off |
 | Show how far away members are | In blocks, for members in the same world; members in another world show its name. Off for servers where positions should stay secret. | On or off |
 | Players see their own frame | Players change it for themselves with /partyhud self. | On or off |
+| Party ping key | A key players bind in the game's Settings, Controls ("Ping for your party"): the block they look at gets a beam in the party's colour that only their party sees. Needs Hytale Update 8. | On or off |
+| Ping shows for (seconds) |  | 2 to 60 |
+| Wait between pings (seconds) | Stops one player from filling the party's screen with markers. | 1 to 60 |
 
 
 ### Rank Perks
@@ -332,6 +368,18 @@ Up to two buttons under the text, each running a command as the player.
 | Setting | What it does | Values |
 |---|---|---|
 | Buttons | The word on each button and the command it runs as the player who clicks it, such as /shop or /spawn. | Text |
+
+
+### Hub mine
+
+`/tempest` → Hub mine. Who can change it: `tempest.admin` or `tempest.admin.core`.
+
+A cave with ore in its walls, richer toward the back: /tempest hub mine place builds it in front of you, /tempest hub mine remove puts the ground back. Players can mine only the ore; the rock and the timber are protected. Good for showing Jobs (miner), quests and events.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Mined ore grows back | Off: ore comes back only with /tempest hub mine refill. Ore never grows back where a player stands. On a real server, mining pays (jobs, quests): a long time or off keeps it from being farmed. | On or off |
+| Minutes until it grows back | Every mined ore in the mine comes back at once, every this many minutes | 1 to 1440 |
 
 
 ### World map

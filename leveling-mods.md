@@ -274,8 +274,8 @@ Work gives leveling XP too (Endless Leveling, or MMO Skill Tree in the skill cho
 
 | Setting | What it does | Values |
 |---|---|---|
-| Leveling XP per job XP | 0.5 gives 5 leveling XP for 10 job XP; 0 is off | 0 to 1000 |
-| Hunter pay per mob level (%) | Endless Leveling only: a level 20 mob at 2% pays 40% more; 0 is off | 0 to 100 |
+| Leveling XP per job XP | 0.5 gives 5 leveling XP for 10 job XP; 0 is off With Endless Leveling or MMO Skill Tree: work also gives leveling XP, this much for each job XP. 0.5 gives 5 leveling XP for 10 job XP. 0: off. | 0 to 1000 |
+| Hunter pay per mob level (%) | Endless Leveling only: a level 20 mob at 2% pays 40% more; 0 is off With Endless Leveling: a stronger creature pays hunters more, this much for each of its levels. At 2%, a level 20 creature pays 40% more. 0: off. | 0 to 100 |
 
 
 ### PvP leveling

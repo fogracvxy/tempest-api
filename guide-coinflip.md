@@ -71,6 +71,7 @@ Players stake coins on heads or tails; another player matches the stake and the 
 | Flip time (seconds) | How long the coin spins; the winner is paid when it lands. | 1 to 10 |
 | Show the flip to the room's maker | Opens the flip for them when someone joins, unless another page is open. | On or off |
 | Sounds | On: ticks while the coin spins, and a win sound for the winner. | On or off |
+| Pictures in empty lists | A painted picture on /cf when there are no rooms. Off: only the text. | On or off |
 
 #### Announcements
 

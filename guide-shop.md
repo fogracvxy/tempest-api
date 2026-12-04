@@ -101,6 +101,7 @@ What players see. Items, prices and categories are set in the shop itself, with 
 | Search box | On: a search box at the top of the shop, so players can type an item's name. | On or off |
 | Sort list | On: players can sort the items themselves (cheapest, dearest, by name). | On or off |
 | Category list | On: the categories you made show as a list players can click to see only that kind of item. | On or off |
+| Painted icons | On: painted pictures for All, Deals, I can sell and the shop's own categories, as long as they keep the icon they come with. A category you made or gave another icon keeps its item. An empty stall, favourites or trade list shows a painted picture. Off: items, as before. | On or off |
 | Deals banner | On: a line at the top of the shop names today's deals. | On or off |
 | How many a player has | On: each item shows how many of it the player already carries, so they know what they can sell. | On or off |
 | First sorted by | The order items are in when a player opens the shop. The shop's own order is the one you made in Edit shop. | The shop's own order, Cheapest first, Dearest first, By name |

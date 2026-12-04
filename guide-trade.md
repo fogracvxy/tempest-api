@@ -39,6 +39,7 @@ Safe trading between players: a trade window for items and coins, both confirm.
 | Setting | What it does | Values |
 |---|---|---|
 | Trade is on | Off: /trade does nothing. | On or off |
+| Trade key | "Trade" in the game's Settings, Controls: players bind it to a key of their own and press it while looking at another player to ask them to trade, or to accept a request. Needs Hytale Update 8. | On or off |
 
 #### Where players must be
 

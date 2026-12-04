@@ -57,6 +57,7 @@ A contracts board: players and the server post item orders, others deliver and g
 | Contracts are on | Off: nothing can be posted or delivered. Contracts keep their money and items until it is on again. | On or off |
 | Server orders | The server's own orders are on the board. They pay from nothing and take items out of the game. | On or off |
 | Contractor rank bonus | Players who delivered more earn up to 10% more from server orders. | On or off |
+| Painted icons | A painted badge for the contractor rank, a picture by each list on /contracts, and one over an empty board or market. Off: none. | On or off |
 
 #### Players' contracts
 

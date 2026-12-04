@@ -2,6 +2,170 @@
 
 Every release of the Tempest plugins, newest first.
 
+## 2026-12-03
+
+### Core 1.11.1
+
+- Menu skins look right: Frostbite and Dark crimson fit every Tempest menu, with no black strip under windows, no dark squares around buttons, and section titles inside their ribbons. Frostbite's main buttons are easier to read.
+- Faster settings: tabs with item pickers (Claims perks and seasons, and others) open at once.
+
+## 2026-12-03
+
+### Core 1.11.0
+
+- Menu skins: give every Tempest menu a Frostbite or Dark crimson look in /tempest, Core, Menus ("Menu skin"). It shows after a restart; gold stays the default.
+- Ready for Hytale 0.8: old block markers on the world map are cleared there too.
+
+### Holograms 1.6.0
+
+- Ready for Hytale 0.8: floating items, text and click boxes work there too.
+
+### Projects 1.5.0
+
+- Smoother building: the plan over a plot is prepared in the background, so a project no longer makes the server stutter, even with nobody near the plot.
+- Ready for Hytale 0.8: plot outlines while placing a project work there too.
+
+### Claims 1.4.0
+
+- Ready for Hytale 0.8: land outlines work there too.
+
+## 2026-12-01
+
+### Core 1.10.0
+
+- pictures for empty lists, painted progress bars and top tabs
+- painted skin on every plugin's menus (buttons, tick boxes, fields, dropdowns, window frame)
+- painted skin on /tempest and the Texts page (tabs, title plaque, heading ribbons, gem lines, rows, tick boxes)
+- painted buttons on /tempest and the Texts page, more space between tabs and buttons
+- painted icons on every /tempest tab, icon buttons and hover tooltips in /tempest and the Texts page
+- icons inside /tempest's tab buttons, painted pictures for tabs and buttons when Core has them ("Painted icons" switch)
+- the Hub mine settings tab comes after Server info, so Core's tabs keep their order
+- /tempest hub mine, a cave with ore that grows back for showing mining
+
+### Holograms 1.5.0
+
+- pictures for empty lists, painted progress bars and top tabs
+- painted skin on every plugin's menus (buttons, tick boxes, fields, dropdowns, window frame)
+- the editor warns when a coloured hologram uses a value that differs per player
+
+### Coins 2.9.0
+
+- A new painted look for every menu: buttons, tick boxes, fields, dropdowns and the window frame
+- Gold, silver and bronze medals for the first three on the leaderboards ("Medals for the first three" switch)
+- A painted treasure chest for day 7 of the daily rewards
+- A painted picture on a leaderboard nobody is on yet ("Pictures in empty lists" switch)
+- Wider buttons in /eco's transaction log, so "More" and the sort buttons show their whole name
+
+### SlotMachine 1.4.0
+
+- pictures for empty lists, painted progress bars and top tabs
+- painted skin on every plugin's menus (buttons, tick boxes, fields, dropdowns, window frame)
+
+### Shop 1.9.0
+
+- A new painted look for every menu: buttons, tick boxes, fields, dropdowns and the window frame
+- Painted pictures for All, Deals, I can sell and the shop's own categories ("Painted icons" switch)
+- An empty stall, favourites or trade list shows a painted picture
+- The + and - buttons and "Way" on stall lists show their whole label
+
+### Quests 1.9.0
+
+- painted page banners on Pass, Quests, Events, Town and Crates
+- pictures for empty lists, painted progress bars and top tabs
+- painted skin on every plugin's menus (buttons, tick boxes, fields, dropdowns, window frame)
+- painted icons sit on the cards, their dark square background cut away
+- each plugin reads its own painted icon list (one shared name found the wrong plugin's list)
+- painted rank badges and the featured quest's scroll
+
+### Crates 1.9.0
+
+- painted page banners on Pass, Quests, Events, Town and Crates
+- pictures for empty lists, painted progress bars and top tabs
+- painted chests in the crate list and a gem by each prize's rarity ("Painted icons" switch)
+- painted skin on every plugin's menus (buttons, tick boxes, fields, dropdowns, window frame)
+
+### Coinflip 1.1.0
+
+- pictures for empty lists, painted progress bars and top tabs
+- painted skin on every plugin's menus (buttons, tick boxes, fields, dropdowns, window frame)
+
+### Pass 1.6.0
+
+- A new painted look for /pass: a painted banner, buttons, tick boxes, fields, dropdowns and the window frame
+- Painted pictures for coin, XP, renown and command rewards, sitting on the cards without a dark square
+- The page arrows show their whole label
+
+### Events 1.6.0
+
+- painted page banners on Pass, Quests, Events, Town and Crates
+- pictures for empty lists, painted progress bars and top tabs
+- painted pictures for Shop categories, Events medals, the Coins day 7 chest, Claims renown and Contracts ranks
+- painted skin on every plugin's menus (buttons, tick boxes, fields, dropdowns, window frame)
+- painted icons sit on the cards, their dark square background cut away
+- each plugin reads its own painted icon list (one shared name found the wrong plugin's list)
+- painted icons for the example events, the goal and the server fund
+
+### Contracts 1.6.0
+
+- pictures for empty lists, painted progress bars and top tabs
+- painted pictures for Shop categories, Events medals, the Coins day 7 chest, Claims renown and Contracts ranks
+- painted skin on every plugin's menus (buttons, tick boxes, fields, dropdowns, window frame)
+
+### Projects 1.4.0
+
+- pictures for empty lists, painted progress bars and top tabs
+- painted skin on every plugin's menus (buttons, tick boxes, fields, dropdowns, window frame)
+- the painted page banner (with the new painted source sheets for Jobs, Quests, Events, Town and Pass)
+
+### Town 1.5.0
+
+- painted page banners on Pass, Quests, Events, Town and Crates
+- pictures for empty lists, painted progress bars and top tabs
+- painted skin on every plugin's menus (buttons, tick boxes, fields, dropdowns, window frame)
+- painted icons sit on the cards, their dark square background cut away
+- each plugin reads its own painted icon list (one shared name found the wrong plugin's list)
+- painted buildings for the example unlocks
+
+### Jobs 1.4.0
+
+- New: Tempest Jobs Pro, in the Tempest Pro bundle. Prestige: at a job's top level, start it again at level 1 for a lasting pay bonus (+10% each time at first, up to 10 times), with an announcement and your own commands
+- Pro: job perks by level from a table in /tempest: a chance of double pay, more XP, and a chance of a bonus item
+- Pro: boosters for one job (`/booster <player> jobs_pay_miner 50 30`) and rush hours: one job pays more for a while every few hours, told in chat and on Discord (`/jobs rush` starts one now)
+- Pro: daily work orders, small tasks from each job's pay table with money and XP (`/jobs orders`, and the PERKS tab)
+- Pro: weekly top workers: prizes and a command for the best of each job when the week ends
+- Pro: skill trees. Each job earns a skill point every 2 levels (and 3 at each prestige); players spend them on the new SKILLS tab: a chance of a second drop (ores, logs, crops, worked out the game's way), more pay or XP, a chance of double pay, finds (gems, seeds, leather), more pay deep down, longer streaks, better work orders. Skills that need another first, and paths to choose (one closes the other). Reset for a price. 34 skills over 7 jobs, as a real tree: icons on their places, lines that light up as skills are learned, big nodes, and the name on hover. Admins change every skill in game (Edit skills): name, icon, effect, %, ranks, points, level, what it needs, its path, on or off, big or not, new skills, and where it stands: click a skill, then an empty place (`/jobs skills <job>`, `/jobs learn <job> <skill>`)
+- Pro: jobs in demand: a job few online players hold pays more by itself (up to +25%)
+- Pro: working together: players of the same job working near each other earn +10% each (up to +30%)
+- Pro: the full payroll report (`/jobs report`): the last 7 days, pay per hour of work for each job, top earners, a note when one job pays far more than another, and alerts to admins (and Discord) for strange earnings
+- Every Pro part has its own switch and numbers in /tempest (Jobs skills, Jobs Pro, Jobs skill effects): each kind of skill effect, undo, take back, the first free reset, sounds, the new-point message, rare finds, the report's numbers
+- Free: job titles ("Master Miner") by level, on the jobs page, in chat (works with other chat mods) and `{jobs_title}`; the chat title's look, colour (one for each title too), job name and which job are settings
+- Free: the level road: the jobs page shows the next levels and what each gives (a skill point, a skill, a title, a reward, prestige), and the XP line names the next one
+- Free: a title across the screen at each level up, with what the level gave (bigger every 25 levels)
+- Free: the job journal: the first time each ore, log, crop or creature of a job is worked it goes in the journal for a little money; the whole list pays more and is told to everyone
+- Free: new players see how jobs work and which jobs are a good start
+- Pro: your own skill icons: pictures from your server's asset pack, listed in /tempest, to pick in the skill editor
+- Pro: Vein miner and Tree feller: an ore can take its whole vein, a log its whole tree. They break as the player, so land claims stop them; placed blocks and nearby log houses stay
+- Pro: rare finds: a small chance of a rare item with each piece of work (1 in 4,000 for a diamond), told to everyone; a table of finds for each job
+- Pro: skill points show on the SKILLS tab and the job's card; "Pick one" over a path's skills; undo the last skill for 10 seconds; take one rank back for a price; the first reset of each job is free; sounds when learning
+- Free: the rested bonus: time away builds up double job XP for the next work
+- Free: lifetime milestones with rewards (1,000 blocks mined, 10,000 crops...)
+- Free: one-click server styles: Casual, Balanced, Hardcore set the main numbers at once
+- Free: `/jobs report` for admins: what each job paid today
+- Free: levels told to everyone ("Steve reached Miner level 25!"), a setting
+- Free: the jobs page names what else the server has to spend pay on and do (/shop, /crates, /quests), only plugins that are installed (a setting)
+- Free: jobs are saved every 10 seconds instead of 30 (a setting)
+
+### Trade 1.2.0
+
+- pictures for empty lists, painted progress bars and top tabs
+- painted skin on every plugin's menus (buttons, tick boxes, fields, dropdowns, window frame)
+
+### Claims 1.3.0
+
+- A new painted look for every menu: buttons, tick boxes, fields, dropdowns and the window frame
+- Painted pictures in /renown for where renown came from, a painted gold renown bar, and a map for a player without a party
+- The W, N, S, E buttons on the land map show their letters
+
 ## 2026-11-27
 
 ### Projects 1.3.0

@@ -20,4 +20,11 @@ if (jobs != null && JobsAPI.API_VERSION >= 2) {
 
 Core's `PlayerActions` tells of `jobs_paid` (amount paid), `jobs_level` (the new level), `jobs_tree` (a whole tree
 felled, 1) and `jobs_found` (a place found for the first time, 1). Placeholders: `{jobs_list}`, `{jobs_count}`,
-`{jobs_earned_today}`, and for each job `{jobs_<id>_level}`, `_xp`, `_percent` (to the next level) and `_earned`.
+`{jobs_earned_today}`, `{jobs_rush}` (the job with a rush hour now, Pro; "-" for none), and for each job
+`{jobs_<id>_level}`, `_xp`, `_percent` (to the next level), `_earned` and `_prestige` (Pro). The Pro edition adds
+`jobs_prestige` (the new prestige) and `jobs_order` (a daily work order done, 1), and a boost kind for each job,
+`jobs_pay_<id>` (`/booster <player> jobs_pay_miner 50 30`), beside `jobs_pay` for all jobs. Also `{jobs_title}` (the
+player's best job title, "Master Miner"), `{jobs_rested}` (the rested bonus, % of a level), `{jobs_demand}` (the job most
+in demand now, Pro), and for each job `{jobs_<id>_title}`, `{jobs_<id>_done}` (work done ever) and `{jobs_<id>_points}`
+(free skill points, Pro). Action `jobs_milestone` (a lifetime milestone, its count). Town unlock `jobs:skills` (Pro: a
+building opens skill trees). Discord category `jobs_alert` (Pro payroll alerts, when the admin turns it on).

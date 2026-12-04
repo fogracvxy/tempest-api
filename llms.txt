@@ -5,9 +5,13 @@
 
 ## Welcome
 - [Introduction](index.md): Run the Tempest plugins on your Hytale server, and build on them.
+- [Plugins and downloads](plugins.md): Every Tempest plugin, what it does, whether it has a Pro edition, and where to download it.
+- [Hytale Update 8](update-8.md): What the Tempest plugins do with Hytale Update 8 (0.8): keys in Controls, names in colour over heads, words in the world, and more.
 
 ## Server guide
 - [Server guide](server-guide.md): How the Tempest plugins work in game, for server owners and admins: commands, permissions, every setting and what players see.
+- [For players](players.md): What you can do on a server with the Tempest plugins, and the commands for it. Your server may not have every plugin.
+- [Help and problems](help.md): Answers to what server owners ask most, and how to get help fast.
 - [All commands and permissions](guide-commands.md): Every command of every Tempest plugin, and who can use it.
 - [Core](guide-core.md): The base: /tempest, /guide, the board, the mailbox, rank perks, the map, boosters.
 - [Economy (Coins)](guide-economy.md): Wallets, coins, banks, daily rewards and ore and monster gold.
@@ -23,10 +27,12 @@
 - [Jobs](guide-jobs.md): Paid work with job levels.
 - [Trade](guide-trade.md): Safe trades between players.
 - [Claims](guide-claims.md): Land claims for parties: protection, the claim page and map, taxes and upkeep.
+- [Coloured names](guide-colorednames.md): Names in colour in chat and over heads: free, rank, bought and reward colours.
 - [Slot machines](guide-slots.md)
 - [Lottery](guide-lottery.md)
 - [Coinflip](guide-coinflip.md)
 - [Leveling mods for server owners](leveling-mods.md): What the Tempest plugins do with Endless Leveling and MMO Skill Tree, alone or together, and where it is set.
+- [Your own skill icons](skill-icons.md): Give the skills of Tempest Jobs your own pictures, from an asset pack your server sends to every player.
 - [Economies for server owners](economies.md): Which economy the Tempest plugins pay into: Tempest Economy, or one you already run through VaultUnlocked. Tested with Ecotale, YAS Currency, PJ Money, EssentialsPlus, EliteEssentials and GlymeraMerchant.
 - [Switching to Tempest](switching.md): Move your server to Tempest without losing anyone's money, and what works next to the plugins you already run. Every line on this page was tested on real servers.
 
