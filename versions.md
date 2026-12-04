@@ -50,6 +50,7 @@ code in a class of its own.
 | 38 | `ServerSetup` and `Registrations.setupPart`: the setup wizard (/tempest setup), each plugin's part fits it to a kind of server, with a preview first and undo after |
 | 39 | `PlayerHealth.activeMinutes` and `firstDay`: minutes really played and each player's first day (player health, /tempest players; the rewards for playing) |
 | 40 | `storage.Storage` and `Storage.Target`: files or a MySQL or MariaDB database (/tempest, Saving), connections to it, a connection test |
+| 50 | `TableRows.Column.color(name)`: a table column whose cells are colour pickers, kept as "#RRGGBB"; a new row starts white (ColoredNames' colours). `Column.isColor()` |
 | 49 | `WorldText.show(viewer, x, y, z, text, "#RRGGBB", size, seconds)`, `available()`, `NORMAL`: words floating in the world for one player, facing them, fading after their time (Hytale 0.8's text shape: names on borders, progress over plots). Nothing on Hytale 0.7 |
 | 48 | `InputKeys.onPress(plugin, id, player -> ...)`, `onRelease`, `available()`: keys a plugin adds to the game's Controls on Hytale 0.8 (server input actions; the key is an asset, `Server/InputActions/<id>.json`, in the plugin's jar). Called on the player's world thread; nothing on Hytale 0.7 |
 | 47 | `Setting.itemTable` and `TableRows.Column.item`, `TableRows.addItem`, `TableRows.itemColumn`: a table whose rows are items picked from a searchable "+ Add an item" dropdown, each shown with its icon and name and its own numbers and tick boxes (Shop's rules per item) |

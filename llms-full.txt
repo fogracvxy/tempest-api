@@ -119,10 +119,19 @@ the game's own controls or another mod's: each player clicks one there and press
 In **/tempest → General → Keys in Controls**, the **Keys** table holds up to 30 keys. Each row is a **name**
 ("Open shop") and a **command** without the `/` ("shop"). `{player}` in a command becomes the player's name.
 
+- A new server starts with keys for the plugins it has: Open shop, Wallet, Daily reward, Quests, Battle pass, Jobs,
+  Land claims and Name colour (only those whose command the server has). Players read their names in their own
+  language until you rename one. Remove any you do not want.
 - A new key reaches players at once, with no restart or rejoin; a key you take out leaves Controls.
 - A key runs its command **as the player who pressed it, with their own permissions**: it can never do more than they
   could by typing the command.
 - Renaming a key makes it a new key, which players bind again.
+
+### Players find them
+
+Keys come unbound, so players have to know they are there. Once, when a player first joins on Update 8, a line in chat
+says where the keys are (**Tell players about the keys** in `/tempest → General` switches it off). `/guide` has a
+**Keys** page: the Tempest keys, this server's keys with their commands, and a button to set up their own.
 
 ### Players' own keys: /keybinds
 
@@ -140,11 +149,21 @@ it, and one button uses or buys it.
 
 - Colours for everyone, for ranks (permissions), to buy with in-game coins, or given as rewards from Crates, the Pass,
   Quests, Events or the Shop: `names admin give {player} <colour> <days>`.
-- The game's own 11 name colours to start with, any others you add, and with Pro, fades and a rainbow.
+- The game's own 11 name colours to start with. Add, change or remove colours in **/tempest → ColoredNames**: each row
+  of the colour table has a name, a colour picker, whether it is free, its price and how many days a bought one lasts
+  (up to 40 colours).
+- **A colour of their own:** players pick any colour with a colour picker in `/names`, unlocked with the permission
+  `colorednames.custom`, as a reward, or bought (25,000 coins to start with; or for everyone, as you choose). Colours
+  too dark to read, and colours close to the ones you keep for staff, are refused.
+- With Pro, fades and a rainbow.
 - A name tag over a head holds one colour: a fade moves from its first colour to its second and back there, and the
   rainbow moves through every colour. In chat both are drawn letter by letter.
 - Champions in colour: an event's prize commands for its best three can give the winner Legendary Gold for a week
   (`names admin give {player} legendarygold 7`).
+- **Colours as prizes from the start.** With ColoredNames installed, the other plugins' example content gives colours:
+  a violet name for 7 days in the example Lucky Crate (Crates), a week of Legendary Gold for the best three of the weekly
+  events (Events), a Rose name for 30 days at premium tier 25 of the example season (Battle Pass), and a Sunlit name
+  for good with the "Dedicated" achievement (Quests).
 
 ## Words in the world
 
@@ -158,6 +177,7 @@ it, and one button uses or buys it.
 pages, commands and prices behave as for anyone, because every permission check about the admin is answered as for a
 player of the default group. `/playerview` again gives everything back (it always works, even with no permissions),
 and it also ends when the admin leaves or after the minutes set in **/tempest → General → Player view** (30 to start with).
+While it is on, **Player view** shows at the top of the admin's board, so it is never forgotten.
 
 Use it to check what players really get before you open something to them: a command switched off for players,
 a shop item for a rank, a crate prize.
@@ -304,7 +324,8 @@ answers "not on this server" or "closed" was switched off by the admins.
 
 With Hytale Update 8, servers add keys to **Settings, Controls**: open the Tempest menu, ping a spot for your party,
 show land borders, trade with the player you look at, and any keys your server made. None of them come with a key
-bound, so nothing clashes: click one in Controls and press the key you want.
+bound, so nothing clashes: click one in Controls and press the key you want. `/guide` has a Keys page with every key this
+server has and what it does.
 
 Your own keys ("My key 1", "My key 2"...) run whatever you put on them in **/keybinds**: type a command you use often
 (`home`, `spawn`, `shop`) next to a key, and it is saved as you type. A key can only do what you could do by typing
@@ -830,6 +851,7 @@ Keys you add to the game's Controls, each with a name and a command, and keys ea
 | Keys | Each key's name in Controls ("Open shop") and the command it runs for the player, without the /, with their own permissions. Players see a new key at once; renaming one makes it a new key they bind again. {player} in a command is the player's name. | Text |
 | Keys each player sets up | "My key 1", "My key 2"... in Controls; each player picks what theirs run in /keybinds, from the commands they may use. 0: none. | 0 to 10 |
 | Commands players may not put on their own keys | Command names, split by commas: "spawn, home". Empty: any command the player may use. | Text |
+| Tell players about the keys | Once per player, on Hytale Update 8: a line in chat when they join saying where the keys are. /guide also has a Keys page. | On or off |
 
 #### Player view
 
@@ -3866,7 +3888,7 @@ A colour picker in /names: any colour the player likes, within the rules below.
 
 | Setting | What it does | Values |
 |---|---|---|
-| Own colour | With a permission: colorednames.custom, or bought, or a reward (/names admin give <player> custom <days>). | Off, With a permission, bought or a reward, Everyone |
+| Own colour | With a permission: colorednames.custom, or bought, or a reward (/names admin give <player> custom <days>). | Off, Permission, bought or reward, Everyone |
 | Price to unlock it | 0: not for sale. | 0 to 100000000 |
 | Days it lasts | 0: for good. | 0 to 3650 |
 | Brightest needed (%) | An own colour darker than this is refused, so every name stays readable. 35 lets most colours through, never near black. | 0 to 100 |
@@ -3879,7 +3901,7 @@ Free: everyone may use it. Price 0: only as a rank's or a reward. Give one with 
 
 | Setting | What it does | Values |
 |---|---|---|
-| Name colours | Renaming a colour takes it from the players who had it. The first 11 are the game's own name colours. | Text |
+| Name colours | Days: how long a bought colour lasts, 0 for good. Renaming a colour takes it from the players who had it. The first 11 are the game's own name colours. | Text |
 
 #### Pro edition
 
@@ -5631,6 +5653,7 @@ code in a class of its own.
 | 38 | `ServerSetup` and `Registrations.setupPart`: the setup wizard (/tempest setup), each plugin's part fits it to a kind of server, with a preview first and undo after |
 | 39 | `PlayerHealth.activeMinutes` and `firstDay`: minutes really played and each player's first day (player health, /tempest players; the rewards for playing) |
 | 40 | `storage.Storage` and `Storage.Target`: files or a MySQL or MariaDB database (/tempest, Saving), connections to it, a connection test |
+| 50 | `TableRows.Column.color(name)`: a table column whose cells are colour pickers, kept as "#RRGGBB"; a new row starts white (ColoredNames' colours). `Column.isColor()` |
 | 49 | `WorldText.show(viewer, x, y, z, text, "#RRGGBB", size, seconds)`, `available()`, `NORMAL`: words floating in the world for one player, facing them, fading after their time (Hytale 0.8's text shape: names on borders, progress over plots). Nothing on Hytale 0.7 |
 | 48 | `InputKeys.onPress(plugin, id, player -> ...)`, `onRelease`, `available()`: keys a plugin adds to the game's Controls on Hytale 0.8 (server input actions; the key is an asset, `Server/InputActions/<id>.json`, in the plugin's jar). Called on the player's world thread; nothing on Hytale 0.7 |
 | 47 | `Setting.itemTable` and `TableRows.Column.item`, `TableRows.addItem`, `TableRows.itemColumn`: a table whose rows are items picked from a searchable "+ Add an item" dropdown, each shown with its icon and name and its own numbers and tick boxes (Shop's rules per item) |

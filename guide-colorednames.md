@@ -47,7 +47,7 @@ A colour picker in /names: any colour the player likes, within the rules below.
 
 | Setting | What it does | Values |
 |---|---|---|
-| Own colour | With a permission: colorednames.custom, or bought, or a reward (/names admin give <player> custom <days>). | Off, With a permission, bought or a reward, Everyone |
+| Own colour | With a permission: colorednames.custom, or bought, or a reward (/names admin give <player> custom <days>). | Off, Permission, bought or reward, Everyone |
 | Price to unlock it | 0: not for sale. | 0 to 100000000 |
 | Days it lasts | 0: for good. | 0 to 3650 |
 | Brightest needed (%) | An own colour darker than this is refused, so every name stays readable. 35 lets most colours through, never near black. | 0 to 100 |
@@ -60,7 +60,7 @@ Free: everyone may use it. Price 0: only as a rank's or a reward. Give one with 
 
 | Setting | What it does | Values |
 |---|---|---|
-| Name colours | Renaming a colour takes it from the players who had it. The first 11 are the game's own name colours. | Text |
+| Name colours | Days: how long a bought colour lasts, 0 for good. Renaming a colour takes it from the players who had it. The first 11 are the game's own name colours. | Text |
 
 #### Pro edition
 

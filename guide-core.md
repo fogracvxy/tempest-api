@@ -134,6 +134,7 @@ Keys you add to the game's Controls, each with a name and a command, and keys ea
 | Keys | Each key's name in Controls ("Open shop") and the command it runs for the player, without the /, with their own permissions. Players see a new key at once; renaming one makes it a new key they bind again. {player} in a command is the player's name. | Text |
 | Keys each player sets up | "My key 1", "My key 2"... in Controls; each player picks what theirs run in /keybinds, from the commands they may use. 0: none. | 0 to 10 |
 | Commands players may not put on their own keys | Command names, split by commas: "spawn, home". Empty: any command the player may use. | Text |
+| Tell players about the keys | Once per player, on Hytale Update 8: a line in chat when they join saying where the keys are. /guide also has a Keys page. | On or off |
 
 #### Player view
 

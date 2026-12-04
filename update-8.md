@@ -28,10 +28,19 @@ the game's own controls or another mod's: each player clicks one there and press
 In **/tempest → General → Keys in Controls**, the **Keys** table holds up to 30 keys. Each row is a **name**
 ("Open shop") and a **command** without the `/` ("shop"). `{player}` in a command becomes the player's name.
 
+- A new server starts with keys for the plugins it has: Open shop, Wallet, Daily reward, Quests, Battle pass, Jobs,
+  Land claims and Name colour (only those whose command the server has). Players read their names in their own
+  language until you rename one. Remove any you do not want.
 - A new key reaches players at once, with no restart or rejoin; a key you take out leaves Controls.
 - A key runs its command **as the player who pressed it, with their own permissions**: it can never do more than they
   could by typing the command.
 - Renaming a key makes it a new key, which players bind again.
+
+### Players find them
+
+Keys come unbound, so players have to know they are there. Once, when a player first joins on Update 8, a line in chat
+says where the keys are (**Tell players about the keys** in `/tempest → General` switches it off). `/guide` has a
+**Keys** page: the Tempest keys, this server's keys with their commands, and a button to set up their own.
 
 ### Players' own keys: /keybinds
 
@@ -49,11 +58,21 @@ it, and one button uses or buys it.
 
 - Colours for everyone, for ranks (permissions), to buy with in-game coins, or given as rewards from Crates, the Pass,
   Quests, Events or the Shop: `names admin give {player} <colour> <days>`.
-- The game's own 11 name colours to start with, any others you add, and with Pro, fades and a rainbow.
+- The game's own 11 name colours to start with. Add, change or remove colours in **/tempest → ColoredNames**: each row
+  of the colour table has a name, a colour picker, whether it is free, its price and how many days a bought one lasts
+  (up to 40 colours).
+- **A colour of their own:** players pick any colour with a colour picker in `/names`, unlocked with the permission
+  `colorednames.custom`, as a reward, or bought (25,000 coins to start with; or for everyone, as you choose). Colours
+  too dark to read, and colours close to the ones you keep for staff, are refused.
+- With Pro, fades and a rainbow.
 - A name tag over a head holds one colour: a fade moves from its first colour to its second and back there, and the
   rainbow moves through every colour. In chat both are drawn letter by letter.
 - Champions in colour: an event's prize commands for its best three can give the winner Legendary Gold for a week
   (`names admin give {player} legendarygold 7`).
+- **Colours as prizes from the start.** With ColoredNames installed, the other plugins' example content gives colours:
+  a violet name for 7 days in the example Lucky Crate (Crates), a week of Legendary Gold for the best three of the weekly
+  events (Events), a Rose name for 30 days at premium tier 25 of the example season (Battle Pass), and a Sunlit name
+  for good with the "Dedicated" achievement (Quests).
 
 ## Words in the world
 
@@ -67,6 +86,7 @@ it, and one button uses or buys it.
 pages, commands and prices behave as for anyone, because every permission check about the admin is answered as for a
 player of the default group. `/playerview` again gives everything back (it always works, even with no permissions),
 and it also ends when the admin leaves or after the minutes set in **/tempest → General → Player view** (30 to start with).
+While it is on, **Player view** shows at the top of the admin's board, so it is never forgotten.
 
 Use it to check what players really get before you open something to them: a command switched off for players,
 a shop item for a rank, a crate prize.

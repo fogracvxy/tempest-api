@@ -64,7 +64,8 @@ answers "not on this server" or "closed" was switched off by the admins.
 
 With Hytale Update 8, servers add keys to **Settings, Controls**: open the Tempest menu, ping a spot for your party,
 show land borders, trade with the player you look at, and any keys your server made. None of them come with a key
-bound, so nothing clashes: click one in Controls and press the key you want.
+bound, so nothing clashes: click one in Controls and press the key you want. `/guide` has a Keys page with every key this
+server has and what it does.
 
 Your own keys ("My key 1", "My key 2"...) run whatever you put on them in **/keybinds**: type a command you use often
 (`home`, `spawn`, `shop`) next to a key, and it is saved as you type. A key can only do what you could do by typing
