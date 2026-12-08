@@ -56,6 +56,8 @@ answers "not on this server" or "closed" was switched off by the admins.
 | `/places` | Places on the world map, and what your map shows |
 | `/mail` | Your mailbox: rewards and items kept for you when your bag was full or you were away |
 | `/names` | The colour of your name, in chat and over your head |
+| `/names try <colour>` | Wear a colour for 60 seconds before buying it |
+| `/names gift <player> <colour>` | Buy a colour for a friend |
 | `/keybinds` | The keys this server adds to Settings, Controls, and your own keys (below) |
 | `/invite` | Your invite code, to bring a friend |
 | `/serverinfo` (`/rules`) | The server's rules and info |

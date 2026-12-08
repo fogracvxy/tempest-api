@@ -100,8 +100,11 @@ A panel on the right of each player's screen with their name, world and money, t
 | Setting | What it does | Values |
 |---|---|---|
 | Show the board | The plugins' lines move from the money counter to the board. | On or off |
-| Where it starts | Players move theirs in /board. Pick a free side if another plugin has a panel there. | Right, top, Right, middle, Left, top, Left, middle |
-| Size | Players pick their own in /board. | Normal, Small |
+| Where it starts | Players move theirs in /board. Pick a free side if another plugin has a panel there. | Right, top, Right, middle, Right, bottom, Left, top, Left, middle, Left, bottom |
+| Size | Players pick their own in /board. | Small, Normal, Large |
+| Distance from the side | 0: where the place puts it. Higher moves the board towards the middle of the screen. | -12 to 1600 |
+| Move down | 0: where the place puts it. Below 0 moves it up. | -900 to 900 |
+| Players move and resize their board | Off: every board sits where and how big you set here, and /board only picks what it shows. | On or off |
 | Hide the money counter with the board | While a player's board shows their money, the counter at the top goes away. | On or off |
 | Board title | Your server's name, in the menu theme's colour. Empty: no title. | Text |
 | Line under the title | Such as your server's address or Discord. Empty: none. | Text |

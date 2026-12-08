@@ -2,6 +2,103 @@
 
 Every release of the Tempest plugins, newest first.
 
+## 2026-12-07
+
+### Holograms 1.6.1
+
+- F on a crate, block or NPC in front of a clickable hologram no longer clicks the hologram
+
+### Crates 1.9.2
+
+- the spin no longer stops while the pointer is on Skip
+
+## 2026-12-05
+
+### Core 1.12.1
+
+- the X in the corner closes the window (/names, claim map, renown, /keys, player stalls; on a trade it cancels, as Esc)
+
+### Shop 1.9.2
+
+- the X in the corner closes the window (/names, claim map, renown, /keys, player stalls; on a trade it cancels, as Esc)
+
+### Trade 1.3.1
+
+- the X in the corner closes the window (/names, claim map, renown, /keys, player stalls; on a trade it cancels, as Esc)
+
+### Claims 1.5.1
+
+- the X in the corner closes the window (/names, claim map, renown, /keys, player stalls; on a trade it cancels, as Esc)
+
+### ColoredNames 1.0.1
+
+- the X in the corner closes the window (/names, claim map, renown, /keys, player stalls; on a trade it cancels, as Esc)
+
+## 2026-12-05
+
+### Core 1.12.0
+
+- New keys for Hytale Update 8, in the game's Settings, Controls. They come without a key, so they never clash with the game's own: each player binds the ones they want.
+- Tempest menu key: opens the server guide with every Tempest menu. Admins choose what it opens, or turn it off, in /tempest, General.
+- Party ping key: look at a block and press it, and your party sees a beam in the party's colour with your name on it, and how far away it is. Only your party sees it. /tempest, Core, Party frames.
+- Server keys (Hytale Update 8): add up to 30 keys to Controls in /tempest, General, each with a name and a command ("Open shop": shop). Players see a new key at once and bind it to a key of their own; each runs its command for the player, with their own permissions.
+- Own keys: each player gets up to 10 "My key" slots (you choose how many) and picks what each runs in /keybinds, from the commands they may use anyway. You can forbid commands on them.
+- Starter keys: a new server starts with keys for the plugins it has (open shop, wallet, daily reward, quests, battle pass, jobs, land claims, name colour), each shown in the player's own language. Rename, add or remove any in /tempest, General.
+- Players find the keys: a line when they first join on Hytale Update 8 says where they are (switch it off in /tempest, General), and /guide has a Keys page with this server's keys and a button to set up their own.
+- Player view: /playerview lets an admin see and use the server exactly as a normal player does (player shops, pages, commands, prices), then /playerview again gives everything back. It also ends when they leave or after a time you set in /tempest, General. An admin in player view sees "Player view" at the top of their board.
+- Settings tables can have a colour column: a colour picker in each row (Core API 50). ColoredNames' colour table uses it.
+- /tempest Texts now has every plugin: Events, Contracts, Projects, Town, Jobs, Trade, Claims and Coloured names were missing, and the server language chosen in /tempest did not reach Projects, Town, Jobs, Trade, Claims and Coloured names.
+
+### Shop 1.9.1
+
+- Admins using /shop or /sell while the command is off for players are told so (admins may still use it, to set the shop up), with /playerview to see what players get.
+
+### Quests 1.9.1
+
+- With Tempest ColoredNames, the example achievement "Dedicated" (10 hours played) also gives a Sunlit name for good.
+- Admins opening /quests while quests are closed are told so (admins may still open them, to set them up).
+
+### Crates 1.9.1
+
+- Command prizes written "name | command", as the crate editor asks, now run only the command: the name was run with it, so the command failed.
+- With Tempest ColoredNames, the example Lucky Crate has a rare prize: a violet name for 7 days.
+
+### Pass 1.6.1
+
+- With Tempest ColoredNames, the example season's premium track has a Rose name for 30 days at tier 25.
+- The tier editor fits a server command reward: what a track gives is chosen beside its name, so the command, its name and description stay inside the panel.
+
+### Events 1.6.1
+
+- With Tempest ColoredNames, a new server's weekly events (Monster Hunt, Gold Rush) give their best three Legendary Gold names for a week.
+
+### Projects 1.6.0
+
+- Turn key (Hytale Update 8): admins placing a project bind "Turn the plot right" in Settings, Controls and turn the plot a quarter with the panel closed. Switch it off in /tempest, Projects, Placing.
+- While placing, the building's name, size and whether it can start there float over the plot (Hytale Update 8).
+
+### Trade 1.3.0
+
+- Trade key (Hytale Update 8): players bind "Trade" in Settings, Controls, look at another player and press it to ask them to trade, with no name to type. Pressed again it accepts a request, or brings back a trade under way. Switch it off in /tempest, Trade.
+
+### Claims 1.5.0
+
+- Borders key (Hytale Update 8): players bind "Show land borders" in Settings, Controls. A tap shows the land borders around them and whose land they stand on; held, the borders show only while the key is down. Switch it off in /tempest, Claims.
+- Party names float over their land when the borders show, each in its party's colour (Hytale Update 8).
+
+### ColoredNames 1.0.0
+
+- New plugin, Tempest ColoredNames: players' names in a colour, in chat and over their heads (Hytale Update 8). /names shows your name over your head and in chat as you try each colour card, and one button uses or buys it.
+- Colours for everyone, for ranks, to buy for coins, or as rewards from Crates, Pass, Quests or Shop ("/names admin give {player} <colour> <days>"). The game's own 11 name colours to start with, and any others you add.
+- Try it on: a colour for sale goes on your name, in chat and over your head, for 60 seconds, free, so you see it on yourself before buying (/names, or /names try <colour>). One try every 10 minutes and 5 a day, kept over restarts; the seconds, the wait, the daily tries, switching colours during a try and trying the own colour and styles are each set in /tempest, and tries can be switched off.
+- Gift a colour: type a player's name under the colour in /names (or /names gift <player> <colour>), pay its price, and their name takes it at once with a message saying who sent it, and everyone online hears about it (can be switched off). One gift every 30 seconds per player (set in /tempest).
+- For other plugins: `ColoredNamesAPI` draws players' coloured names, lets players try, buy or gift colours by the server's rules, gives colours as rewards, and tells listeners; buying, gifts and tries count for quests and the pass through Core's player actions.
+- Champions in colour: an event's prize commands for its best three can give the winner Legendary Gold for a week ("names admin give {player} legendarygold 7").
+- Their own colour with a colour picker: off, with a permission, bought, a reward, or for everyone. A minimum brightness keeps names readable, and colours kept for staff cannot be copied. Admins can stop one player's colour.
+- Admins add, change and remove colours in /tempest, ColoredNames, each picked with a colour picker, with whether it is free, its price and how many days a bought one lasts.
+- Pro: fades from one colour to another, and the rainbow.
+- Works on Hytale 0.7.7 too: there the colours show in chat and everything else works; /names tells players that the colour over their heads comes with Hytale 0.8.
+
 ## 2026-12-03
 
 ### Core 1.11.1

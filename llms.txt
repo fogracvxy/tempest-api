@@ -27,6 +27,7 @@
 - [Jobs](guide-jobs.md): Paid work with job levels.
 - [Trade](guide-trade.md): Safe trades between players.
 - [Claims](guide-claims.md): Land claims for parties: protection, the claim page and map, taxes and upkeep.
+- [Claims: spawn, land limits and protection](claims-howto.md): Protect spawn and towns with server land, give parties more land or none at all, and keep explosions and monsters out.
 - [Coloured names](guide-colorednames.md): Names in colour in chat and over heads: free, rank, bought and reward colours.
 - [Slot machines](guide-slots.md)
 - [Lottery](guide-lottery.md)
@@ -70,6 +71,7 @@
 - [Jobs](jobs.md): Pay job work from any mod.
 - [Town projects](projects.md): The buildings players build together, and their states.
 - [Battle pass](pass.md)
+- [Name colours](colorednames.md): Give, check and take back name colours from any mod.
 - [Lottery, slots and shop](games.md)
 
 ## More

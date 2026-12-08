@@ -1,0 +1,104 @@
+# Claims: spawn, land limits and protection
+
+Protect spawn and towns with server land, give parties more land or none at all, and keep explosions and monsters out.
+
+Tempest Claims lets parties claim land. This page explains the parts admins ask about most: protecting spawn, how much
+land a party may hold, and the zones that keep monsters out. Every command and setting is also listed on the
+[Claims](guide-claims.html) page.
+
+## Protect spawn (server land)
+
+Server land is land the server itself holds: spawn, a town square, a market. It has no limit and no price, pays no
+upkeep, and nobody can join it. Admins make it with `/claims town`:
+
+1. **Make it:** `/claims town create Spawn -`
+2. **Claim it:** stand in the middle of spawn and type `/claims town claim Spawn 5`. The number is a radius in chunks
+   (0 to 10): 0 is only the chunk you stand in, 5 covers 11 × 11 chunks around you. Only free chunks are taken. Run it
+   again somewhere else to add more.
+3. **Set its rules:** `/claims town rules Spawn -` opens the rules page. Switch off building, breaking, opening
+   chests and PvP for visitors, and switch on the zones you want (below).
+
+Make as many as you need (`/claims town create Market -`, and so on); `/claims town list - -` shows them, and
+`/claims town delete <land> -` removes one. Server land is on by default; it can be switched off in `/tempest`,
+**Claims areas**.
+
+### Plots players buy or rent
+
+Server land can have **plots**: a market stall, a house in town. Standing on server land, an admin makes one with
+`/claims town plot <plot> <radius 0-3>`, then sets its terms:
+
+| Command | What it does |
+|---|---|
+| `/claims town price <plot> <coins>` | the price to buy it |
+| `/claims town rent <plot> <coins>` | the rent, taken from the holder's wallet |
+| `/claims town days <plot> <days>` | how often rent is due |
+| `/claims town sell <plot> on` | puts it up for sale (`off` takes it off) |
+| `/claims town evict <plot> -` | frees it again |
+
+Players stand in a plot and type `/claims plot` to see its price and rent, then `/claims plotbuy <price>`. The holder
+builds there and nowhere else, sets its rules with `/claims plotrules` and lets friends build with `/claims plottrust`.
+Rent unpaid for too long frees the plot. A holder keeps the terms they agreed to; a new holder never gets the old one's
+friends or rules. Plots per player, the share of the price given back, the days a holder may owe rent and what holders
+may change are settings in **Claims areas**.
+
+## Zones: no monsters, safe from monsters, no explosions
+
+- **No-spawn zone:** no monsters spawn there. New server land starts this way.
+- **Safe zone:** monsters cannot hurt players standing there.
+- **Explosions:** claimed land is always safe from explosions: a blast breaks nothing there, whoever lit it, and
+  stops at the border. A setting lets explosions break claimed land again.
+
+Zones are rows on the rules page, or a command for party leaders: `/claims zone <area or -> <nospawn|safe> <on|off>`
+(`-` is the whole land). The server decides who may have zones: only server land (the default), every party, or
+nobody. It can also make every party's land start with no monsters spawning or safe from monsters; each party may
+still switch that off.
+
+## How much land a party may hold
+
+A party's limit adds up from:
+
+| Part | Where it comes from | Default |
+|---|---|---|
+| Base | every party | 9 chunks |
+| Members | each member after the first | 3 chunks each |
+| Party bonus | given to the party by an admin (`/claims admin giveparty <party> <chunks>`) | 0 |
+| Earned and bought | chunks players buy with `/claims buy`, get as rewards, or are given by an admin (`/claims admin give <player> <chunks>`), counted for the party they are in | 0 |
+| VIP, levels and town | ranks, leveling and town buildings, when the server sets them | 0 |
+| Renown and perks | the party's renown level | 0 |
+
+The total is held to the server's **hard limit** (200 chunks by default, in `/tempest`). When a party is full,
+players read "Your party holds 9 of 9 chunks. More members, /claims buy and rewards raise the limit."
+
+`/claims admin info <player> 0` shows all of it for one player: their party, its land, how the limit adds up, their
+earned and bought chunks, debt and plots.
+
+### Giving one party more, or no limit at all
+
+`/claims admin cap <player> <chunks>` is for the **party that player owns**:
+
+| Command | Effect |
+|---|---|
+| `/claims admin cap Steve 50` | Steve's party may go 50 chunks past the hard limit. It still needs the parts above to reach that; to hand out chunks, use `/claims admin give`. |
+| `/claims admin cap Steve -1` | **No limit at all:** Steve's party claims as much as it wants, and its page shows "unlimited". |
+| `/claims admin cap Steve 0` | Back to the server's hard limit. |
+
+Only the owner's cap counts, so a member who joins another party never brings it along.
+
+### Admins
+
+An admin is a normal player in their own party and has its limit. To claim past it, or to change anything on
+anyone's land, switch **bypass** on: `/claims admin bypass - 0` (the same again switches it off). `/claims admin
+unclaim - 0` frees the chunk you stand in.
+
+## Other protection mods
+
+Claims can have the **final say** over other protection mods: where Claims allows a player, another mod's refusal is
+undone. It is off at first; it can be on for server land and plots only, or for all claimed land (`/tempest`,
+**Claims areas**). Tempest's own guards always stand.
+
+## The map
+
+Free chunks next to a party's land show a flag on the world map (M): right-click it to claim. Each player can hide
+their flags with `/claims flags`. Flags never show in worlds where nobody may claim (add your lobby to "Worlds where
+nobody may claim"). Land where PvP is on has a red cross on the map, and entering land can show a title with the
+party, the area or a plot (title, chat or off in `/tempest`).

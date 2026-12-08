@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claims: spawn, land limits and protection · Tempest plugins docs</title>
+<meta name="description" content="Protect spawn and towns with server land, give parties more land or none at all, and keep explosions and monsters out.">
+<meta name="theme-color" content="#F1C40F">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tempest plugins for Hytale">
+<meta property="og:title" content="Claims: spawn, land limits and protection · Tempest plugins docs">
+<meta property="og:description" content="Protect spawn and towns with server land, give parties more land or none at all, and keep explosions and monsters out.">
+<meta property="og:url" content="https://fogracvxy.github.io/tempest-api/claims-howto.html">
+<meta property="og:image" content="https://fogracvxy.github.io/tempest-api/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="The Tempest plugin suite for Hytale servers">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://fogracvxy.github.io/tempest-api/assets/og-image.jpg">
+<link rel="stylesheet" href="site.css">
+<script src="site.js"></script>
+</head>
+<body>
+<header class="top">
+  <button class="icon-btn menu-btn" id="menu" type="button" aria-label="Menu">&#9776;</button>
+  <a class="brand" href="index.html"><img class="logo" src="assets/icon-192.png" alt="">Tempest Docs</a>
+  <span class="version">Core API 51</span>
+  <div class="search"><input id="q" type="search" placeholder="Search the docs" autocomplete="off" aria-label="Search"><kbd>Ctrl K</kbd><div class="results" id="results"></div></div>
+  <nav class="top-links"><a href="javadoc.html">Javadoc</a><a href="https://discord.gg/Q9PNVCMZXK" target="_blank" rel="noopener">Discord</a><a href="https://www.curseforge.com/hytale/mods/search?search=tempest" target="_blank" rel="noopener">CurseForge</a></nav>
+  <button class="icon-btn" id="theme" type="button" aria-label="Light or dark">&#9680;</button>
+</header>
+<div class="layout">
+  <aside class="side"><h4>Welcome</h4><a href="index.html">Introduction</a><a href="plugins.html">Plugins and downloads</a><a href="update-8.html">Hytale Update 8</a><h4>Server guide</h4><a href="server-guide.html">Server guide</a><a href="players.html">For players</a><a href="help.html">Help and problems</a><a href="guide-commands.html">All commands and permissions</a><a href="guide-core.html">Core</a><a href="guide-economy.html">Economy (Coins)</a><a href="guide-holograms.html">Holograms</a><a href="guide-shop.html">Shop</a><a href="guide-crates.html">Crates</a><a href="guide-quests.html">Quests</a><a href="guide-pass.html">Battle pass</a><a href="guide-events.html">Events</a><a href="guide-contracts.html">Contracts and bounties</a><a href="guide-projects.html">Town projects</a><a href="guide-town.html">Town</a><a href="guide-jobs.html">Jobs</a><a href="guide-trade.html">Trade</a><a href="guide-claims.html">Claims</a><a href="claims-howto.html" class="here">Claims: spawn and limits</a><a href="guide-colorednames.html">Coloured names</a><a href="guide-slots.html">Slot machines</a><a href="guide-lottery.html">Lottery</a><a href="guide-coinflip.html">Coinflip</a><a href="leveling-mods.html">Leveling mods</a><a href="skill-icons.html">Your own skill icons</a><a href="economies.html">Economies</a><a href="switching.html">Switching to Tempest</a><h4>Saving and networks</h4><a href="saving-and-backups.html"><span class="badge">NEW</span>Saving and backups</a><a href="networks.html"><span class="badge">NEW</span>Database and server networks</a><a href="big-servers.html"><span class="badge">NEW</span>Big servers</a><h4>Developers: start here</h4><a href="quick-start.html">Quick start</a><a href="link-your-mod.html">Link your mod to Tempest</a><a href="setup.html">Setting up a plugin</a><a href="versions.html">API versions</a><h4>Core API</h4><a href="money.html">Money</a><a href="actions.html">Player actions</a><a href="settings.html">Settings and menus</a><a href="hud.html">Boards, HUD and placeholders</a><a href="rewards.html">Rewards, mail and boosts</a><a href="claims.html">Land claims and renown</a><a href="world.html">Map, hub, town and demand</a><a href="safety.html">Safety and helpers</a><a href="storage.html"><span class="badge">NEW</span>Databases and networks</a><h4>Leveling and skills API</h4><a href="levels.html">Player levels</a><a href="skills.html">Skills (MMO Skill Tree)</a><h4>Plugin APIs</h4><a href="quests.html">Quests</a><a href="crates.html">Crates</a><a href="holograms.html">Holograms</a><a href="coinflip.html">Coinflip</a><a href="jobs.html">Jobs</a><a href="projects.html">Town projects</a><a href="pass.html">Battle pass</a><a href="colorednames.html">Name colours</a><a href="games.html">Lottery, slots and shop</a><h4>More</h4><a href="integrations.html">Integrations</a><a href="content.html">Content mods (JSON)</a><a href="rules.html">Rules of thumb</a><h4>Reference</h4><a href="javadoc.html">Javadoc</a><a href="changelog.html">Changelog</a></aside>
+  <main>
+    <div class="crumbs">Server guide</div>
+    <h1>Claims: spawn, land limits and protection</h1>
+    <p class="lead">Protect spawn and towns with server land, give parties more land or none at all, and keep explosions and monsters out.</p>
+    <article>
+<p>Tempest Claims lets parties claim land. This page explains the parts admins ask about most: protecting spawn, how much land a party may hold, and the zones that keep monsters out. Every command and setting is also listed on the <a href="guide-claims.html">Claims</a> page.</p>
+<h2 id="protect-spawn-server-land"><a class="anchor" href="#protect-spawn-server-land" aria-label="Link to this section">#</a>Protect spawn (server land)</h2>
+<p>Server land is land the server itself holds: spawn, a town square, a market. It has no limit and no price, pays no upkeep, and nobody can join it. Admins make it with <code>/claims town</code>:</p>
+<ol><li><strong>Make it:</strong> <code>/claims town create Spawn -</code></li><li><strong>Claim it:</strong> stand in the middle of spawn and type <code>/claims town claim Spawn 5</code>. The number is a radius in chunks (0 to 10): 0 is only the chunk you stand in, 5 covers 11 × 11 chunks around you. Only free chunks are taken. Run it again somewhere else to add more.</li><li><strong>Set its rules:</strong> <code>/claims town rules Spawn -</code> opens the rules page. Switch off building, breaking, opening chests and PvP for visitors, and switch on the zones you want (below).</li></ol>
+<p>Make as many as you need (<code>/claims town create Market -</code>, and so on); <code>/claims town list - -</code> shows them, and <code>/claims town delete &lt;land&gt; -</code> removes one. Server land is on by default; it can be switched off in <code>/tempest</code>, <strong>Claims areas</strong>.</p>
+<h3 id="plots-players-buy-or-rent"><a class="anchor" href="#plots-players-buy-or-rent" aria-label="Link to this section">#</a>Plots players buy or rent</h3>
+<p>Server land can have <strong>plots</strong>: a market stall, a house in town. Standing on server land, an admin makes one with <code>/claims town plot &lt;plot&gt; &lt;radius 0-3&gt;</code>, then sets its terms:</p>
+<div class="table"><table><thead><tr><th>Command</th><th>What it does</th></tr></thead><tbody><tr><td><code>/claims town price &lt;plot&gt; &lt;coins&gt;</code></td><td>the price to buy it</td></tr><tr><td><code>/claims town rent &lt;plot&gt; &lt;coins&gt;</code></td><td>the rent, taken from the holder's wallet</td></tr><tr><td><code>/claims town days &lt;plot&gt; &lt;days&gt;</code></td><td>how often rent is due</td></tr><tr><td><code>/claims town sell &lt;plot&gt; on</code></td><td>puts it up for sale (<code>off</code> takes it off)</td></tr><tr><td><code>/claims town evict &lt;plot&gt; -</code></td><td>frees it again</td></tr></tbody></table></div>
+<p>Players stand in a plot and type <code>/claims plot</code> to see its price and rent, then <code>/claims plotbuy &lt;price&gt;</code>. The holder builds there and nowhere else, sets its rules with <code>/claims plotrules</code> and lets friends build with <code>/claims plottrust</code>. Rent unpaid for too long frees the plot. A holder keeps the terms they agreed to; a new holder never gets the old one's friends or rules. Plots per player, the share of the price given back, the days a holder may owe rent and what holders may change are settings in <strong>Claims areas</strong>.</p>
+<h2 id="zones-no-monsters-safe-from-monsters-no-explosions"><a class="anchor" href="#zones-no-monsters-safe-from-monsters-no-explosions" aria-label="Link to this section">#</a>Zones: no monsters, safe from monsters, no explosions</h2>
+<ul><li><strong>No-spawn zone:</strong> no monsters spawn there. New server land starts this way.</li><li><strong>Safe zone:</strong> monsters cannot hurt players standing there.</li><li><strong>Explosions:</strong> claimed land is always safe from explosions: a blast breaks nothing there, whoever lit it, and stops at the border. A setting lets explosions break claimed land again.</li></ul>
+<p>Zones are rows on the rules page, or a command for party leaders: <code>/claims zone &lt;area or -&gt; &lt;nospawn|safe&gt; &lt;on|off&gt;</code> (<code>-</code> is the whole land). The server decides who may have zones: only server land (the default), every party, or nobody. It can also make every party's land start with no monsters spawning or safe from monsters; each party may still switch that off.</p>
+<h2 id="how-much-land-a-party-may-hold"><a class="anchor" href="#how-much-land-a-party-may-hold" aria-label="Link to this section">#</a>How much land a party may hold</h2>
+<p>A party's limit adds up from:</p>
+<div class="table"><table><thead><tr><th>Part</th><th>Where it comes from</th><th>Default</th></tr></thead><tbody><tr><td>Base</td><td>every party</td><td>9 chunks</td></tr><tr><td>Members</td><td>each member after the first</td><td>3 chunks each</td></tr><tr><td>Party bonus</td><td>given to the party by an admin (<code>/claims admin giveparty &lt;party&gt; &lt;chunks&gt;</code>)</td><td>0</td></tr><tr><td>Earned and bought</td><td>chunks players buy with <code>/claims buy</code>, get as rewards, or are given by an admin (<code>/claims admin give &lt;player&gt; &lt;chunks&gt;</code>), counted for the party they are in</td><td>0</td></tr><tr><td>VIP, levels and town</td><td>ranks, leveling and town buildings, when the server sets them</td><td>0</td></tr><tr><td>Renown and perks</td><td>the party's renown level</td><td>0</td></tr></tbody></table></div>
+<p>The total is held to the server's <strong>hard limit</strong> (200 chunks by default, in <code>/tempest</code>). When a party is full, players read "Your party holds 9 of 9 chunks. More members, /claims buy and rewards raise the limit."</p>
+<p><code>/claims admin info &lt;player&gt; 0</code> shows all of it for one player: their party, its land, how the limit adds up, their earned and bought chunks, debt and plots.</p>
+<h3 id="giving-one-party-more-or-no-limit-at-all"><a class="anchor" href="#giving-one-party-more-or-no-limit-at-all" aria-label="Link to this section">#</a>Giving one party more, or no limit at all</h3>
+<p><code>/claims admin cap &lt;player&gt; &lt;chunks&gt;</code> is for the <strong>party that player owns</strong>:</p>
+<div class="table"><table><thead><tr><th>Command</th><th>Effect</th></tr></thead><tbody><tr><td><code>/claims admin cap Steve 50</code></td><td>Steve's party may go 50 chunks past the hard limit. It still needs the parts above to reach that; to hand out chunks, use <code>/claims admin give</code>.</td></tr><tr><td><code>/claims admin cap Steve -1</code></td><td><strong>No limit at all:</strong> Steve's party claims as much as it wants, and its page shows "unlimited".</td></tr><tr><td><code>/claims admin cap Steve 0</code></td><td>Back to the server's hard limit.</td></tr></tbody></table></div>
+<p>Only the owner's cap counts, so a member who joins another party never brings it along.</p>
+<h3 id="admins"><a class="anchor" href="#admins" aria-label="Link to this section">#</a>Admins</h3>
+<p>An admin is a normal player in their own party and has its limit. To claim past it, or to change anything on anyone's land, switch <strong>bypass</strong> on: <code>/claims admin bypass - 0</code> (the same again switches it off). <code>/claims admin unclaim - 0</code> frees the chunk you stand in.</p>
+<h2 id="other-protection-mods"><a class="anchor" href="#other-protection-mods" aria-label="Link to this section">#</a>Other protection mods</h2>
+<p>Claims can have the <strong>final say</strong> over other protection mods: where Claims allows a player, another mod's refusal is undone. It is off at first; it can be on for server land and plots only, or for all claimed land (<code>/tempest</code>, <strong>Claims areas</strong>). Tempest's own guards always stand.</p>
+<h2 id="the-map"><a class="anchor" href="#the-map" aria-label="Link to this section">#</a>The map</h2>
+<p>Free chunks next to a party's land show a flag on the world map (M): right-click it to claim. Each player can hide their flags with <code>/claims flags</code>. Flags never show in worlds where nobody may claim (add your lobby to "Worlds where nobody may claim"). Land where PvP is on has a red cross on the map, and entering land can show a title with the party, the area or a plot (title, chat or off in <code>/tempest</code>).</p>
+    </article>
+    <nav class="pager"><a class="prev" href="guide-claims.html"><small>Previous</small>Claims</a><a class="next" href="guide-colorednames.html"><small>Next</small>Coloured names</a></nav>
+    <footer class="foot">Tempest plugins for Hytale by AtomicTempest. Not made or endorsed by Hypixel Studios. · <a href="claims-howto.md">This page as Markdown</a> · <a href="llms.txt">llms.txt</a></footer>
+  </main>
+  <aside class="toc"><h5>On this page</h5><a href="#protect-spawn-server-land">Protect spawn (server land)</a><a href="#plots-players-buy-or-rent" class="sub">Plots players buy or rent</a><a href="#zones-no-monsters-safe-from-monsters-no-explosions">Zones: no monsters, safe from monsters, no explosions</a><a href="#how-much-land-a-party-may-hold">How much land a party may hold</a><a href="#giving-one-party-more-or-no-limit-at-all" class="sub">Giving one party more, or no limit at all</a><a href="#admins" class="sub">Admins</a><a href="#other-protection-mods">Other protection mods</a><a href="#the-map">The map</a></aside>
+</div>
+</body>
+</html>

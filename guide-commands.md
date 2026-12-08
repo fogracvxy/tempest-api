@@ -228,8 +228,14 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | Command | Who can use it | What it does |
 |---|---|---|
 | `/claims` | Everyone | Your party and its land |
-| `/claims admin` | `tempest.admin.claims` | For admins: give chunks, disband, bypass |
+| `/claims admin` | `tempest.admin.claims` | For admins: give chunks, info <player> 0, cap <player> <chunks\|-1>, disband, bypass, rules <party\|here> 0 |
 | `/claims ally` | Everyone | Trust another party on your land |
+| `/claims area` | Everyone | Put the chunk you stand on into an area of your land: /claims area Farm (- takes it out) |
+| `/claims areadelete` | Everyone | Delete an area (its chunks follow the whole land again) |
+| `/claims areakeeper` | Everyone | Owner: make a member keeper of an area (they change its rules and trusted players); again to stop |
+| `/claims arearule` | Everyone | Change a rule in one area: /claims arearule Farm visitor doors on |
+| `/claims areatrust` | Everyone | Trust a player in one area only: /claims areatrust Farm Steve |
+| `/claims areauntrust` | Everyone | Stop trusting a player in an area |
 | `/claims auto` | Everyone | Claim while you walk, on or off |
 | `/claims bank` | Everyone | Keep the party's money in one of your /bank accounts |
 | `/claims buy` | Everyone | Buy one more chunk for your limit |
@@ -242,6 +248,7 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/claims demote` | Everyone | Make an assistant a member again |
 | `/claims deposit` | Everyone | Put money into the party bank |
 | `/claims disband` | Everyone | End your party and free its land |
+| `/claims flags` | Everyone | Show or hide the claim flags on your world map |
 | `/claims forgive` | Everyone | Forgive a member's tax debt (owner or assistant) |
 | `/claims info` | Everyone | Your party and its land in chat |
 | `/claims invite` | Everyone | Invite a player to your party |
@@ -252,6 +259,13 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/claims map` | Everyone | A map of the claims around you |
 | `/claims open` | Everyone | Let anyone join your party, on or off |
 | `/claims paytax` | Everyone | Pay what you owe your party in taxes |
+| `/claims plot` | Everyone | The plot you stand in: who holds it, its price and rent |
+| `/claims plotbuy` | Everyone | Buy the plot you stand in, for the price /claims plot shows |
+| `/claims plotleave` | Everyone | Give one of your plots up |
+| `/claims plotrules` | Everyone | Change your plot's rules and who you trust there |
+| `/claims plots` | Everyone | Plots for sale on server land, and yours |
+| `/claims plottrust` | Everyone | Trust a player in your plot: they build there too |
+| `/claims plotuntrust` | Everyone | Stop trusting a player in your plot |
 | `/claims promote` | Everyone | Make a member an assistant |
 | `/claims renown` | Everyone | Your party's renown and level |
 | `/claims rule` | Everyone | Change a rule: /claims rule visitor doors on |
@@ -259,6 +273,7 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/claims select` | Everyone | Pick a chunk to claim (the map uses this) |
 | `/claims show` | Everyone | Outline the claimed land around you |
 | `/claims tax` | Everyone | The tax each member pays the party each time (0 = none) |
+| `/claims town` | `tempest.admin.claims` | For admins: server land and its plots (create, claim, plot, price, rent, days, sell, evict, rules, delete, list) |
 | `/claims trust` | Everyone | Trust one player on your land |
 | `/claims unally` | Everyone | Stop trusting a party |
 | `/claims unclaim` | Everyone | Give back the chunk you stand in |
@@ -266,6 +281,7 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/claims untrust` | Everyone | Stop trusting a player |
 | `/claims withdraw` | Everyone | Take money out of the party bank (owner) |
 | `/claims worktax` | Everyone | The party's share of members' job pay, in percent |
+| `/claims zone` | Everyone | Leaders: no monsters spawning, or safe from monsters, on your land (-) or an area |
 
 ## Coloured names
 
@@ -275,6 +291,8 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/names admin` | `tempest.admin.colorednames` | Give, take or block a player's name colour (admins) |
 | `/names buy` | Everyone | Buy a name colour |
 | `/names custom` | Everyone | Use your own colour, like #56BDEC |
+| `/names gift` | Everyone | Buy a name colour for another player |
+| `/names try` | Everyone | Try a name colour for a moment before buying it |
 | `/names use` | Everyone | Show a name colour you have (or off) |
 
 ## Slot machines

@@ -20,6 +20,8 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 | `/names admin` | `tempest.admin.colorednames` | Give, take or block a player's name colour (admins) |
 | `/names buy` | Everyone | Buy a name colour |
 | `/names custom` | Everyone | Use your own colour, like #56BDEC |
+| `/names gift` | Everyone | Buy a name colour for another player |
+| `/names try` | Everyone | Try a name colour for a moment before buying it |
 | `/names use` | Everyone | Show a name colour you have (or off) |
 
 
@@ -40,6 +42,22 @@ Players' names in a colour, in chat and over their heads. Players pick theirs in
 | Colour the name over players' heads | Needs Hytale Update 8; this server is older, so only chat is coloured. | On or off |
 | Who may have a name colour | Admins can also stop one player: /names admin block <player> - 0. | Everyone, Only with colorednames.use |
 | Players may buy colours | In /names, for each colour's price. The coins leave the economy. | On or off |
+
+#### Try and gift
+
+Players try a colour on their own name before buying it, and buy colours for friends.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Players may try colours | A Try button in /names (and /names try <colour>): the colour in chat and over their head for a moment, free. | On or off |
+| Seconds a try lasts | They may switch colours during it to compare. | 10 to 600 |
+| Minutes between tries | From the start of one try to the next, so tries never replace buying. Kept over restarts. | 0 to 1440 |
+| Tries a day | For each player; 0: no limit. Starts again at midnight, kept over restarts. | 0 to 1000 |
+| Switch colours during a try | To compare colours. The try still ends at the same time. | On or off |
+| Own colour and styles can be tried | The own colour (with the picker's colour), not only the colours in the table. | On or off |
+| Players may gift colours | In /names (and /names gift <player> <colour>): they pay the price, an online player gets the colour. | On or off |
+| Seconds between gifts | For each giver, so nobody is flooded with gifts. 0: no wait. | 0 to 86400 |
+| Tell everyone about gifts | A chat line to everyone online: who gave whom which colour, the name shown in it. | On or off |
 
 #### Their own colour
 

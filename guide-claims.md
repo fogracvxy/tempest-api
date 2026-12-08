@@ -22,6 +22,14 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - A party may hold more land with more members, with chunks you buy (/claims buy) or earn as rewards, and with what the server gives for levels, ranks and town buildings. Where the server asks for upkeep, keep money in the party bank with /claims deposit.
 
+**Areas**
+
+- Give parts of your land their own rules: a farm friends may harvest, a shop visitors may open, a base only members enter. Select your chunks on the claim map and type an area name, or stand in one and type /claims area <name>. In /claims rules pick the area and click the cells; trust a player there and they have a member's rights in that area only. The owner chooses what assistants may change (Who may change) and can make a member keeper of one area.
+
+**Plots**
+
+- The server's own land can have plots for players: a market stall, a house in town. Stand in one and type /claims plot to see its price and rent, then /claims plotbuy <price>. The holder builds there and nowhere else, changes its rules with /claims plotrules and lets friends build with /claims plottrust <player>. Rent is taken from your wallet when due; unpaid for too long, the plot is free again. /claims plots lists the plots for sale.
+
 **Party renown**
 
 - Everything your party does gives it renown: quests, contracts, job pay, events, town projects and the land it holds. Renown raises the party's level, which never goes down and brings more land and the perks the server chose. /claims renown shows your level, perks, what comes next and your party's story.
@@ -33,8 +41,14 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 | Command | Who can use it | What it does |
 |---|---|---|
 | `/claims` | Everyone | Your party and its land |
-| `/claims admin` | `tempest.admin.claims` | For admins: give chunks, disband, bypass |
+| `/claims admin` | `tempest.admin.claims` | For admins: give chunks, info <player> 0, cap <player> <chunks\|-1>, disband, bypass, rules <party\|here> 0 |
 | `/claims ally` | Everyone | Trust another party on your land |
+| `/claims area` | Everyone | Put the chunk you stand on into an area of your land: /claims area Farm (- takes it out) |
+| `/claims areadelete` | Everyone | Delete an area (its chunks follow the whole land again) |
+| `/claims areakeeper` | Everyone | Owner: make a member keeper of an area (they change its rules and trusted players); again to stop |
+| `/claims arearule` | Everyone | Change a rule in one area: /claims arearule Farm visitor doors on |
+| `/claims areatrust` | Everyone | Trust a player in one area only: /claims areatrust Farm Steve |
+| `/claims areauntrust` | Everyone | Stop trusting a player in an area |
 | `/claims auto` | Everyone | Claim while you walk, on or off |
 | `/claims bank` | Everyone | Keep the party's money in one of your /bank accounts |
 | `/claims buy` | Everyone | Buy one more chunk for your limit |
@@ -47,6 +61,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 | `/claims demote` | Everyone | Make an assistant a member again |
 | `/claims deposit` | Everyone | Put money into the party bank |
 | `/claims disband` | Everyone | End your party and free its land |
+| `/claims flags` | Everyone | Show or hide the claim flags on your world map |
 | `/claims forgive` | Everyone | Forgive a member's tax debt (owner or assistant) |
 | `/claims info` | Everyone | Your party and its land in chat |
 | `/claims invite` | Everyone | Invite a player to your party |
@@ -57,6 +72,13 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 | `/claims map` | Everyone | A map of the claims around you |
 | `/claims open` | Everyone | Let anyone join your party, on or off |
 | `/claims paytax` | Everyone | Pay what you owe your party in taxes |
+| `/claims plot` | Everyone | The plot you stand in: who holds it, its price and rent |
+| `/claims plotbuy` | Everyone | Buy the plot you stand in, for the price /claims plot shows |
+| `/claims plotleave` | Everyone | Give one of your plots up |
+| `/claims plotrules` | Everyone | Change your plot's rules and who you trust there |
+| `/claims plots` | Everyone | Plots for sale on server land, and yours |
+| `/claims plottrust` | Everyone | Trust a player in your plot: they build there too |
+| `/claims plotuntrust` | Everyone | Stop trusting a player in your plot |
 | `/claims promote` | Everyone | Make a member an assistant |
 | `/claims renown` | Everyone | Your party's renown and level |
 | `/claims rule` | Everyone | Change a rule: /claims rule visitor doors on |
@@ -64,6 +86,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 | `/claims select` | Everyone | Pick a chunk to claim (the map uses this) |
 | `/claims show` | Everyone | Outline the claimed land around you |
 | `/claims tax` | Everyone | The tax each member pays the party each time (0 = none) |
+| `/claims town` | `tempest.admin.claims` | For admins: server land and its plots (create, claim, plot, price, rent, days, sell, evict, rules, delete, list) |
 | `/claims trust` | Everyone | Trust one player on your land |
 | `/claims unally` | Everyone | Stop trusting a party |
 | `/claims unclaim` | Everyone | Give back the chunk you stand in |
@@ -71,6 +94,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 | `/claims untrust` | Everyone | Stop trusting a player |
 | `/claims withdraw` | Everyone | Take money out of the party bank (owner) |
 | `/claims worktax` | Everyone | The party's share of members' job pay, in percent |
+| `/claims zone` | Everyone | Leaders: no monsters spawning, or safe from monsters, on your land (-) or an area |
 
 
 ## Settings
@@ -127,15 +151,17 @@ Messages, the map and creatures.
 
 | Setting | What it does | Values |
 |---|---|---|
-| Tell players whose land they enter |  | On or off |
+| Tell players whose land they enter | The party's name, or Wilderness; a plot shows its name and whether it is for sale. | Title on screen, Line in chat, Not at all |
 | Borders key | "Show land borders" in the game's Settings, Controls: players bind it to a key of their own. A tap shows the borders around them for 20 seconds and whose land they stand on; held, only while it is down. Needs Hytale Update 8. | On or off |
 | Party names on the borders | When borders show (/claims show or the borders key), each party's name floats over its land nearest the player, in its colour. Needs Hytale Update 8. | On or off |
 | Parties on the world map | One marker per party, in the middle of its land. | On or off |
 | Land coloured on the world map | Claimed chunks tinted in their party's colour, with a border where the land ends. Painted over the game's own map when a player opens it (M). Worlds that use another mod's map are left alone. | On or off |
-| Claim from the world map | Flags on the free chunks a player could claim next; right-click one on the map (M) to claim it. | On or off |
+| Mark land where PvP is on | A red cross on every chunk where players can hurt each other: party land, areas and plots with PvP on. | On or off |
+| Claim from the world map | Flags on the free chunks a player could claim next; right-click one on the map (M) to claim it. Each player can hide theirs with /claims flags. No flags in the worlds where nobody may claim. | On or off |
 | Map menu command starts with / | Off (the default): the game adds the / itself. Switch on only if claiming from the map says the command is unknown. | On or off |
 | Claiming asks to confirm | /claims claim outlines the chunk and its cost first; /claims confirm claims it. | On or off |
 | Creatures may change claimed land | Off: blocks broken or placed by anything that is not a player are stopped on claimed land. | On or off |
+| Explosions break claimed land | Off: blasts break nothing on claimed land, whoever lit them. They still break the wilderness and stop at the border. Players and creatures standing in the blast are still hurt as the game decides; PvP rules decide whether players hurt each other. | On or off |
 | Release land after days without a member online | 0 = never. The land of a party is released when none of its members was online for this many days. The party itself stays. | 0 to 3650 |
 
 
@@ -188,7 +214,7 @@ Parties set their own taxes with /claims tax and /claims worktax, up to these ca
 | Highest work tax (%) | A share of what members earn in Tempest Jobs. 0 = off. Taken from the member's wallet right after a job pays them, into the party bank. Needs Tempest Jobs. | 0 to 50 |
 | Collect taxes every (hours) | Members pay the party's tax automatically this often, from their wallets. 24 = once a day. | 1 to 336 |
 | Missed payments before the party acts | Missed in a row. 0 = never: the debt only grows. A member who cannot pay owes the tax and is told how many payments they missed. Paying the debt (/claims paytax) starts the count again. | 0 to 100 |
-| Then the member | Suspended members stay in the party but have a visitor's rights on its land until they pay their debt with /claims paytax, or a leader forgives them (/claims forgive). | Is suspended (visitor rights until they pay), Is removed from the party, Only owes more |
+| Then the member | Suspended members stay in the party but have a visitor's rights on its land until they pay their debt with /claims paytax, or a leader forgives them (/claims forgive). | Is suspended, Is removed, Only owes more |
 
 #### Party money in /bank
 
@@ -650,3 +676,116 @@ On: parties cannot change this cell; the server's default always applies.
 | Visitors: pick up items |  | On or off |
 | Visitors: hurt animals |  | On or off |
 | Visitors: PvP is on |  | On or off |
+
+
+### Claims areas
+
+`/tempest` → Claims areas. Who can change it: `tempest.admin` or `tempest.admin.claims`.
+
+#### Who changes the rules
+
+Inside each party. The owner always may; admins may for any party with /claims admin rules.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Rules and areas are changed by | With assistants: the owner decides in /claims rules (Who may change) whether assistants change the whole land's rules, the areas, and who is trusted in them. Owner only: assistants change none of it, whatever the owner chose. | Owner and assistants, The owner only |
+
+#### Areas
+
+Parties name parts of their land (a farm, a shop, an arena) and give each its own rules and trusted players. One chunk can be an area of its own.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Parties may make areas | Off: every chunk follows the whole land's rules again; areas are kept for when it is back on. Leaders select their chunks on the claim map and type an area name, or stand in a chunk and use /claims area <name>. In /claims rules each area has its own grid, which starts as the whole land's. The server's rule locks apply in every area; Claims area locks keeps cells the same as the whole land. | On or off |
+| Most areas of a party |  | 1 to 50 |
+| Most chunks in an area | 0 = any number. 1 = every area is one chunk (rules chunk by chunk). | 0 to 10000 |
+| Parties may trust players in one area | A trusted player has a member's rights in that area and nowhere else. Off: players trusted in areas lose those rights at once (the lists are kept for when it is back on). Allies and /claims trust are not touched. | On or off |
+| Most trusted players in an area |  | 0 to 100 |
+| Owners may name area keepers | A keeper is a member who changes one area's rules and trusted players, nothing else. For a shop run by one member, or a farm a friend looks after. Only the party's owner names keepers. Off: keepers lose those rights at once. | On or off |
+| Parties may change their rules | Off: every party's land and areas follow Claims rules (the server's grid) only, as if every cell were locked. To lock only some cells, leave this on and use Claims rule locks. Admins still change any party's rules with /claims admin rules. | On or off |
+
+#### Server land and plots
+
+Land admins claim for the server (a town, spawn, a market): protected like a party's land, with no limit or price. Parts of it can be plots that players buy or rent and build in.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Server land | /claims town create <name> -, then /claims town claim <name> <radius> where you stand. Server land pays no upkeep or taxes, earns no renown, never falls to ruins and nobody joins it. Off: its land stays protected by its whole-land rules, its plots follow those rules too and rent waits. | On or off |
+| Plots players buy or rent | /claims town plot <plot> <radius> makes a plot where you stand; /claims town price, rent and sell set its terms. A player standing in a plot sees its terms with /claims plot and buys it with /claims plotbuy <price>. Its holder builds there like a member and nowhere else. Off: holders keep their plots but lose the rights to build in them, and rent waits. | On or off |
+| Plots one player may hold |  | 1 to 50 |
+| Price given back on leaving (%) | Of the price the holder paid. Rent paid ahead is never given back. | 0 to 100 |
+| Days a holder may owe rent | Then the plot is free again. Rent is taken from the holder's wallet when due, online or not. | 0 to 30 |
+| Holders may change their plot's rules | Only cells not locked in Claims rule locks or Claims area locks, and never PvP. | On or off |
+| Holders may trust players in their plot | Trusted players build there too. Everyone trusted loses it when the plot changes hands. | On or off |
+| Most trusted players in a plot |  | 0 to 100 |
+
+#### Zones
+
+Parts of the land where no monsters spawn, or where monsters cannot hurt players. Set per land and per area on the rules page (or /claims zone).
+
+| Setting | What it does | Values |
+|---|---|---|
+| No-spawn zones on | Monsters the world spawns are taken away as they appear there. Monsters that walk in, or come from commands, eggs or markers, stay. New server land starts with no monsters spawning. Off (Nowhere): monsters spawn everywhere again; the switches are kept. | Server land only, All claimed land, Nowhere |
+| Safe zones on | Monsters (and their arrows) cannot hurt players standing there. Falls, fire and drowning still do; PvP follows its own rule. All claimed land lets every party make its land a refuge: think about it on a survival server. | Server land only, All claimed land, Nowhere |
+| Party land starts with no monsters spawning | Each party may still switch it off (a monster farm); one it switched keeps its choice. | On or off |
+| Party land starts safe from monsters | Each party may still switch it off; one it switched keeps its choice. | On or off |
+
+#### Other protection mods
+
+When another mod also protects the same place, a player Claims allows may still be stopped by it.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Claims has the final say | When Claims allows a player to break, place, use or pick up there, a refusal by another protection mod is undone. Tempest's own guards always stand (project sites, stalls, ATMs, crates, machines, the hub). It also undoes the game's own no-build zones (trigger volumes) on claimed land, and works only on mods that refuse through the game's events. | No, Server land and plots, All claimed land |
+
+
+### Claims area locks
+
+`/tempest` → Claims area locks. Who can change it: `tempest.admin` or `tempest.admin.claims`.
+
+#### Area locks
+
+On: areas cannot change this cell; it is always the same as the party's whole land. Claims rule locks still decide the whole land (a cell locked there is the server's in every area too).
+
+#### Members
+
+| Setting | What it does | Values |
+|---|---|---|
+| Members in areas: place blocks |  | On or off |
+| Members in areas: break blocks |  | On or off |
+| Members in areas: use blocks |  | On or off |
+| Members in areas: open chests |  | On or off |
+| Members in areas: open doors |  | On or off |
+| Members in areas: use benches |  | On or off |
+| Members in areas: sit and sleep |  | On or off |
+| Members in areas: pick up items |  | On or off |
+| Members in areas: hurt animals |  | On or off |
+
+#### Allies
+
+| Setting | What it does | Values |
+|---|---|---|
+| Allies in areas: place blocks |  | On or off |
+| Allies in areas: break blocks |  | On or off |
+| Allies in areas: use blocks |  | On or off |
+| Allies in areas: open chests |  | On or off |
+| Allies in areas: open doors |  | On or off |
+| Allies in areas: use benches |  | On or off |
+| Allies in areas: sit and sleep |  | On or off |
+| Allies in areas: pick up items |  | On or off |
+| Allies in areas: hurt animals |  | On or off |
+
+#### Visitors
+
+| Setting | What it does | Values |
+|---|---|---|
+| Visitors in areas: place blocks |  | On or off |
+| Visitors in areas: break blocks |  | On or off |
+| Visitors in areas: use blocks |  | On or off |
+| Visitors in areas: open chests |  | On or off |
+| Visitors in areas: open doors |  | On or off |
+| Visitors in areas: use benches |  | On or off |
+| Visitors in areas: sit and sleep |  | On or off |
+| Visitors in areas: pick up items |  | On or off |
+| Visitors in areas: hurt animals |  | On or off |
+| Visitors in areas: PvP is on |  | On or off |

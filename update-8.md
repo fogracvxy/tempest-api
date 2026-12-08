@@ -64,6 +64,11 @@ it, and one button uses or buys it.
 - **A colour of their own:** players pick any colour with a colour picker in `/names`, unlocked with the permission
   `colorednames.custom`, as a reward, or bought (25,000 coins to start with; or for everyone, as you choose). Colours
   too dark to read, and colours close to the ones you keep for staff, are refused.
+- **Try it on before buying:** one click wears a colour for sale on your own name, in chat and over your head, for
+  60 seconds, free (`/names try <colour>`). One try every 10 minutes and 5 a day, kept over restarts; every number and
+  switch is in /tempest.
+- **Gift a colour:** type a player's name under the colour and pay its price (`/names gift <player> <colour>`); their
+  name takes it at once, with a message saying who sent it.
 - With Pro, fades and a rainbow.
 - A name tag over a head holds one colour: a fade moves from its first colour to its second and back there, and the
   rainbow moves through every colour. In chat both are drawn letter by letter.
