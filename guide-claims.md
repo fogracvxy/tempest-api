@@ -157,7 +157,10 @@ Messages, the map and creatures.
 | Parties on the world map | One marker per party, in the middle of its land. | On or off |
 | Land coloured on the world map | Claimed chunks tinted in their party's colour, with a border where the land ends. Painted over the game's own map when a player opens it (M). Worlds that use another mod's map are left alone. | On or off |
 | Mark land where PvP is on | A red cross on every chunk where players can hurt each other: party land, areas and plots with PvP on. | On or off |
+| Real land on the claim page | The claim page (/claims) shows the land as on the world map, with a dot where the player stands. Each player is sent a small picture of the land around them when they open or move the page. Off: plain squares. | On or off |
 | Claim from the world map | Flags on the free chunks a player could claim next; right-click one on the map (M) to claim it. Each player can hide theirs with /claims flags. No flags in the worlds where nobody may claim. | On or off |
+| Most flags at once | The free chunks nearest the player get a flag. | 1 to 100 |
+| Flags on the compass too | Off: the flags show on the map (M) only, not on the compass at the top of the screen. | On or off |
 | Map menu command starts with / | Off (the default): the game adds the / itself. Switch on only if claiming from the map says the command is unknown. | On or off |
 | Claiming asks to confirm | /claims claim outlines the chunk and its cost first; /claims confirm claims it. | On or off |
 | Creatures may change claimed land | Off: blocks broken or placed by anything that is not a player are stopped on claimed land. | On or off |
@@ -300,221 +303,19 @@ The renown for a level is base × (level - 1) ^ power.
 
 #### Perks for party levels
 
-Pick what each perk gives; its fields follow what you pick ("How much" is a percent for upkeep and boosts). Three empty rows show under the last perk; save to get more.
+A table for each kind of perk: "+ Add" a row, pick its party level and what it gives.
 
 | Setting | What it does | Values |
 |---|---|---|
 | Members who join later get past levels' rewards | Off: items, coins and commands go to the members a party has when it reaches the level. On: members who join later get them too, once they are past the new-member wait. Either way a player gets each level's rewards once, whatever party they are in. | On or off |
-| Perk 1 | Land and member slots add up over the levels. Upkeep and each boost: the highest level reached counts. Items, coins and commands go to every member once, through /mail. The title shows on the party frames. Empty rows are left out; saving moves the rows up so no gaps stay. Games of chance are never boosted. | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 1, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 1, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 1, item |  | A list |
-| Perk 1, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 1, title |  | Text |
-| Perk 2 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 2, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 2, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 2, item |  | A list |
-| Perk 2, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 2, title |  | Text |
-| Perk 3 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 3, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 3, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 3, item |  | A list |
-| Perk 3, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 3, title |  | Text |
-| Perk 4 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 4, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 4, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 4, item |  | A list |
-| Perk 4, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 4, title |  | Text |
-| Perk 5 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 5, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 5, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 5, item |  | A list |
-| Perk 5, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 5, title |  | Text |
-| Perk 6 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 6, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 6, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 6, item |  | A list |
-| Perk 6, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 6, title |  | Text |
-| Perk 7 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 7, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 7, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 7, item |  | A list |
-| Perk 7, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 7, title |  | Text |
-| Perk 8 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 8, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 8, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 8, item |  | A list |
-| Perk 8, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 8, title |  | Text |
-| Perk 9 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 9, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 9, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 9, item |  | A list |
-| Perk 9, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 9, title |  | Text |
-| Perk 10 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 10, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 10, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 10, item |  | A list |
-| Perk 10, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 10, title |  | Text |
-| Perk 11 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 11, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 11, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 11, item |  | A list |
-| Perk 11, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 11, title |  | Text |
-| Perk 12 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 12, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 12, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 12, item |  | A list |
-| Perk 12, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 12, title |  | Text |
-| Perk 13 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 13, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 13, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 13, item |  | A list |
-| Perk 13, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 13, title |  | Text |
-| Perk 14 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 14, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 14, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 14, item |  | A list |
-| Perk 14, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 14, title |  | Text |
-| Perk 15 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 15, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 15, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 15, item |  | A list |
-| Perk 15, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 15, title |  | Text |
-| Perk 16 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 16, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 16, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 16, item |  | A list |
-| Perk 16, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 16, title |  | Text |
-| Perk 17 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 17, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 17, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 17, item |  | A list |
-| Perk 17, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 17, title |  | Text |
-| Perk 18 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 18, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 18, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 18, item |  | A list |
-| Perk 18, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 18, title |  | Text |
-| Perk 19 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 19, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 19, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 19, item |  | A list |
-| Perk 19, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 19, title |  | Text |
-| Perk 20 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 20, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 20, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 20, item |  | A list |
-| Perk 20, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 20, title |  | Text |
-| Perk 21 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 21, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 21, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 21, item |  | A list |
-| Perk 21, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 21, title |  | Text |
-| Perk 22 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 22, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 22, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 22, item |  | A list |
-| Perk 22, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 22, title |  | Text |
-| Perk 23 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 23, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 23, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 23, item |  | A list |
-| Perk 23, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 23, title |  | Text |
-| Perk 24 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 24, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 24, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 24, item |  | A list |
-| Perk 24, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 24, title |  | Text |
-| Perk 25 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 25, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 25, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 25, item |  | A list |
-| Perk 25, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 25, title |  | Text |
-| Perk 26 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 26, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 26, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 26, item |  | A list |
-| Perk 26, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 26, title |  | Text |
-| Perk 27 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 27, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 27, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 27, item |  | A list |
-| Perk 27, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 27, title |  | Text |
-| Perk 28 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 28, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 28, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 28, item |  | A list |
-| Perk 28, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 28, title |  | Text |
-| Perk 29 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 29, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 29, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 29, item |  | A list |
-| Perk 29, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 29, title |  | Text |
-| Perk 30 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 30, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 30, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 30, item |  | A list |
-| Perk 30, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 30, title |  | Text |
+| More land | Chunks a party can claim on top of its limit; they add up over the levels. Each row gives a party its perk from that level on. Land and member slots add up over the levels; upkeep and each boost: the highest level reached counts. Items, coins and commands go to every member once, through /mail. The title shows on the party frames. At most 30 rows in all. | Text |
+| More member slots | Members a party can have on top of the limit; they add up over the levels. | Text |
+| Cheaper upkeep | The highest level reached counts. | Text |
+| Coins for every member | Sent once to each member through /mail. | Text |
+| Boosts for every member | Boosts: mob_coins, ore_coins, daily_reward, quest_reward, pass_xp, shop_sell, shop_discount, contract_pay, jobs_pay. Games of chance are never boosted. A boost adds this percent to what every member earns of that kind. The highest level reached counts. | Text |
+| Items for every member | Sent once to each member through /mail at that level. | Text |
+| Commands for every member | Run by the console once for each member; {player} is their name. | Text |
+| Party titles | Shown on the party frames; the highest level reached counts. | Text |
 
 
 ### Claims seasons
@@ -523,42 +324,22 @@ Pick what each perk gives; its fields follow what you pick ("How much" is a perc
 
 #### The end of a season
 
-When a season ends, the three parties with the most renown that season get bonus renown (to their level, not the new season) and a reward for each member, through /mail.
+When a season ends, the three parties with the most renown that season get bonus renown (to their level, not the new season) and rewards for each member, through /mail.
 
 | Setting | What it does | Values |
 |---|---|---|
 | Season prizes |  | On or off |
 | Tell the whole server who won |  | On or off |
 
-#### 1st place
+#### Prizes
+
+What the 1st, 2nd and 3rd party get. A place can get items, coins and a command at once.
 
 | Setting | What it does | Values |
 |---|---|---|
-| 1st place: bonus renown |  | 0 to 1000000 |
-| 1st place: reward for each member | Members who joined in the season's last day (the new-member wait) get none, so nobody joins a winning party just for the prize. | Nothing, Items, Coins, A command |
-| 1st place: item |  | A list |
-| 1st place: how many | Items: up to 1,000. Coins: up to 1,000,000. | 1 to 1000000 |
-| 1st place: command | Run by the console for each member; {player} is their name. | Text |
-
-#### 2nd place
-
-| Setting | What it does | Values |
-|---|---|---|
-| 2nd place: bonus renown |  | 0 to 1000000 |
-| 2nd place: reward for each member | Members who joined in the season's last day (the new-member wait) get none, so nobody joins a winning party just for the prize. | Nothing, Items, Coins, A command |
-| 2nd place: item |  | A list |
-| 2nd place: how many | Items: up to 1,000. Coins: up to 1,000,000. | 1 to 1000000 |
-| 2nd place: command | Run by the console for each member; {player} is their name. | Text |
-
-#### 3rd place
-
-| Setting | What it does | Values |
-|---|---|---|
-| 3rd place: bonus renown |  | 0 to 1000000 |
-| 3rd place: reward for each member | Members who joined in the season's last day (the new-member wait) get none, so nobody joins a winning party just for the prize. | Nothing, Items, Coins, A command |
-| 3rd place: item |  | A list |
-| 3rd place: how many | Items: up to 1,000. Coins: up to 1,000,000. | 1 to 1000000 |
-| 3rd place: command | Run by the console for each member; {player} is their name. | Text |
+| Bonus renown and coins | Bonus renown goes to the party's level; coins to each member, through /mail. 0 = none. Members who joined in the season's last day (the new-member wait) get no rewards, so nobody joins a winning party just for the prize. | Text |
+| Items for each member | How many of each item every member of the 1st, 2nd and 3rd party gets. 0 = none. | Text |
+| Commands for each member | Run by the console for each member; {player} is their name. Empty = none. | Text |
 
 #### Rivals
 

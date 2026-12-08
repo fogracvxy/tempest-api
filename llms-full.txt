@@ -36,7 +36,7 @@ Core's `Claims` hides which.
 Every API class has a version constant that goes up when something is added. Everything in these APIs is safe to call
 from any thread unless it says otherwise.
 
-**Javadoc:** [Coinflip 1.1.0](javadoc/coinflip/) · [Coins 2.9.0](javadoc/coins/) · [Core 1.11.1](javadoc/core/) · [Holograms 1.6.0](javadoc/holograms/) · [Jobs 1.4.0](javadoc/jobs/) · [Lottery 1.1.5](javadoc/lottery/) · [Pass 1.6.0](javadoc/pass/) · [Projects 1.5.0](javadoc/projects/) · [Quests 1.9.0](javadoc/quests/) · [Shop 1.9.0](javadoc/shop/) · [SlotMachine 1.4.0](javadoc/slotmachine/)
+**Javadoc:** [Coinflip 1.1.0](javadoc/coinflip/) · [Coins 2.9.1](javadoc/coins/) · [Colorednames 1.0.1](javadoc/colorednames/) · [Core 1.13.1](javadoc/core/) · [Holograms 1.6.2](javadoc/holograms/) · [Jobs 1.4.0](javadoc/jobs/) · [Lottery 1.1.5](javadoc/lottery/) · [Pass 1.6.1](javadoc/pass/) · [Projects 1.6.1](javadoc/projects/) · [Quests 1.9.1](javadoc/quests/) · [Shop 1.9.3](javadoc/shop/) · [SlotMachine 1.4.1](javadoc/slotmachine/)
 
 **Jars:** from the plugins' CurseForge pages; compile against them with `compileOnly`. **Questions and help:** [Discord](https://discord.gg/Q9PNVCMZXK)
 
@@ -437,12 +437,15 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/keybinds list` | Everyone | Lists the keys in chat |
 | `/keybinds set` | Everyone | Puts a command on one of your own keys |
 | `/mail` (/mailbox) | Everyone | Open your mailbox: rewards and items kept for you |
-| `/partyhud` (/pframes) | Everyone | Show or hide your party frames (/partyhud left, right, compact, self...) |
+| `/partyhud` (/pframes) | Everyone | Show or hide your party frames (/partyhud move, left, right, compact, self...) |
 | `/partyhud compact` | Everyone | Pick the style of your party frames |
 | `/partyhud full` | Everyone | Pick the style of your party frames |
 | `/partyhud left` | Everyone | Move your party frames here |
+| `/partyhud leftbottom` | Everyone | Move your party frames here |
 | `/partyhud leftmiddle` | Everyone | Move your party frames here |
+| `/partyhud move` | Everyone | Move your party frames with arrows, and pick their place and style |
 | `/partyhud right` | Everyone | Move your party frames here |
+| `/partyhud rightbottom` | Everyone | Move your party frames here |
 | `/partyhud rightmiddle` | Everyone | Move your party frames here |
 | `/partyhud self` | Everyone | Show or hide your own frame among your party |
 | `/places` | Everyone | Places on the world map, and what your map shows |
@@ -776,12 +779,15 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 | `/keybinds list` | Everyone | Lists the keys in chat |
 | `/keybinds set` | Everyone | Puts a command on one of your own keys |
 | `/mail` (/mailbox) | Everyone | Open your mailbox: rewards and items kept for you |
-| `/partyhud` (/pframes) | Everyone | Show or hide your party frames (/partyhud left, right, compact, self...) |
+| `/partyhud` (/pframes) | Everyone | Show or hide your party frames (/partyhud move, left, right, compact, self...) |
 | `/partyhud compact` | Everyone | Pick the style of your party frames |
 | `/partyhud full` | Everyone | Pick the style of your party frames |
 | `/partyhud left` | Everyone | Move your party frames here |
+| `/partyhud leftbottom` | Everyone | Move your party frames here |
 | `/partyhud leftmiddle` | Everyone | Move your party frames here |
+| `/partyhud move` | Everyone | Move your party frames with arrows, and pick their place and style |
 | `/partyhud right` | Everyone | Move your party frames here |
+| `/partyhud rightbottom` | Everyone | Move your party frames here |
 | `/partyhud rightmiddle` | Everyone | Move your party frames here |
 | `/partyhud self` | Everyone | Show or hide your own frame among your party |
 | `/places` | Everyone | Places on the world map, and what your map shows |
@@ -1013,13 +1019,16 @@ A zip of every Tempest plugin's data every few hours, with the shared tables whe
 
 `/tempest` → Party frames. Who can change it: `tempest.admin` or `tempest.admin.core`.
 
-Each member of the player's party on the side of the screen: name, health, stamina and how far away. Shown when a plugin gives parties (Tempest Claims). Players hide, move and resize theirs with /partyhud.
+Each member of the player's party on the side of the screen: name, health, stamina and how far away. Shown when a plugin gives parties (Tempest Claims). Players hide theirs with /partyhud and move them with /partyhud move.
 
 | Setting | What it does | Values |
 |---|---|---|
 | Show party frames | Only players in a party see them. | On or off |
-| Party frames start at | Players move theirs with /partyhud. The board starts at the right, top. | Left, middle, Left, top, Right, middle, Right, top |
+| Party frames start at | Players move theirs with /partyhud move. The board starts at the right, top. | Left, middle, Left, top, Left, bottom, Right, middle, Right, top, Right, bottom |
 | Party frame style |  | Full: bigger names and bars, Compact: small, for big parties |
+| Party frames: distance from the side | 0: where the place puts them. Higher moves them towards the middle of the screen. | -12 to 1600 |
+| Party frames: move down | 0: where the place puts them. Below 0 moves them up. | -900 to 900 |
+| Players move their party frames | Off: every player's frames sit where and how you set here. | On or off |
 | Most members shown | Online members first. | 1 to 8 |
 | Show offline members |  | On or off |
 | Show the stamina bar |  | On or off |
@@ -3372,7 +3381,10 @@ Messages, the map and creatures.
 | Parties on the world map | One marker per party, in the middle of its land. | On or off |
 | Land coloured on the world map | Claimed chunks tinted in their party's colour, with a border where the land ends. Painted over the game's own map when a player opens it (M). Worlds that use another mod's map are left alone. | On or off |
 | Mark land where PvP is on | A red cross on every chunk where players can hurt each other: party land, areas and plots with PvP on. | On or off |
+| Real land on the claim page | The claim page (/claims) shows the land as on the world map, with a dot where the player stands. Each player is sent a small picture of the land around them when they open or move the page. Off: plain squares. | On or off |
 | Claim from the world map | Flags on the free chunks a player could claim next; right-click one on the map (M) to claim it. Each player can hide theirs with /claims flags. No flags in the worlds where nobody may claim. | On or off |
+| Most flags at once | The free chunks nearest the player get a flag. | 1 to 100 |
+| Flags on the compass too | Off: the flags show on the map (M) only, not on the compass at the top of the screen. | On or off |
 | Map menu command starts with / | Off (the default): the game adds the / itself. Switch on only if claiming from the map says the command is unknown. | On or off |
 | Claiming asks to confirm | /claims claim outlines the chunk and its cost first; /claims confirm claims it. | On or off |
 | Creatures may change claimed land | Off: blocks broken or placed by anything that is not a player are stopped on claimed land. | On or off |
@@ -3515,221 +3527,19 @@ The renown for a level is base × (level - 1) ^ power.
 
 #### Perks for party levels
 
-Pick what each perk gives; its fields follow what you pick ("How much" is a percent for upkeep and boosts). Three empty rows show under the last perk; save to get more.
+A table for each kind of perk: "+ Add" a row, pick its party level and what it gives.
 
 | Setting | What it does | Values |
 |---|---|---|
 | Members who join later get past levels' rewards | Off: items, coins and commands go to the members a party has when it reaches the level. On: members who join later get them too, once they are past the new-member wait. Either way a player gets each level's rewards once, whatever party they are in. | On or off |
-| Perk 1 | Land and member slots add up over the levels. Upkeep and each boost: the highest level reached counts. Items, coins and commands go to every member once, through /mail. The title shows on the party frames. Empty rows are left out; saving moves the rows up so no gaps stay. Games of chance are never boosted. | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 1, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 1, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 1, item |  | A list |
-| Perk 1, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 1, title |  | Text |
-| Perk 2 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 2, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 2, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 2, item |  | A list |
-| Perk 2, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 2, title |  | Text |
-| Perk 3 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 3, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 3, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 3, item |  | A list |
-| Perk 3, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 3, title |  | Text |
-| Perk 4 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 4, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 4, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 4, item |  | A list |
-| Perk 4, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 4, title |  | Text |
-| Perk 5 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 5, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 5, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 5, item |  | A list |
-| Perk 5, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 5, title |  | Text |
-| Perk 6 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 6, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 6, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 6, item |  | A list |
-| Perk 6, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 6, title |  | Text |
-| Perk 7 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 7, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 7, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 7, item |  | A list |
-| Perk 7, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 7, title |  | Text |
-| Perk 8 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 8, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 8, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 8, item |  | A list |
-| Perk 8, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 8, title |  | Text |
-| Perk 9 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 9, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 9, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 9, item |  | A list |
-| Perk 9, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 9, title |  | Text |
-| Perk 10 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 10, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 10, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 10, item |  | A list |
-| Perk 10, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 10, title |  | Text |
-| Perk 11 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 11, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 11, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 11, item |  | A list |
-| Perk 11, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 11, title |  | Text |
-| Perk 12 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 12, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 12, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 12, item |  | A list |
-| Perk 12, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 12, title |  | Text |
-| Perk 13 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 13, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 13, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 13, item |  | A list |
-| Perk 13, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 13, title |  | Text |
-| Perk 14 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 14, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 14, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 14, item |  | A list |
-| Perk 14, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 14, title |  | Text |
-| Perk 15 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 15, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 15, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 15, item |  | A list |
-| Perk 15, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 15, title |  | Text |
-| Perk 16 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 16, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 16, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 16, item |  | A list |
-| Perk 16, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 16, title |  | Text |
-| Perk 17 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 17, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 17, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 17, item |  | A list |
-| Perk 17, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 17, title |  | Text |
-| Perk 18 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 18, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 18, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 18, item |  | A list |
-| Perk 18, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 18, title |  | Text |
-| Perk 19 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 19, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 19, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 19, item |  | A list |
-| Perk 19, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 19, title |  | Text |
-| Perk 20 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 20, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 20, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 20, item |  | A list |
-| Perk 20, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 20, title |  | Text |
-| Perk 21 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 21, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 21, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 21, item |  | A list |
-| Perk 21, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 21, title |  | Text |
-| Perk 22 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 22, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 22, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 22, item |  | A list |
-| Perk 22, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 22, title |  | Text |
-| Perk 23 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 23, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 23, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 23, item |  | A list |
-| Perk 23, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 23, title |  | Text |
-| Perk 24 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 24, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 24, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 24, item |  | A list |
-| Perk 24, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 24, title |  | Text |
-| Perk 25 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 25, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 25, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 25, item |  | A list |
-| Perk 25, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 25, title |  | Text |
-| Perk 26 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 26, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 26, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 26, item |  | A list |
-| Perk 26, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 26, title |  | Text |
-| Perk 27 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 27, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 27, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 27, item |  | A list |
-| Perk 27, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 27, title |  | Text |
-| Perk 28 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 28, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 28, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 28, item |  | A list |
-| Perk 28, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 28, title |  | Text |
-| Perk 29 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 29, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 29, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 29, item |  | A list |
-| Perk 29, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 29, title |  | Text |
-| Perk 30 |  | (empty), More land (chunks), More member slots, Cheaper upkeep (% off), A boost for every member (%), Items for every member, Coins for every member, A command for every member, A party title |
-| Perk 30, level | At party level | 2 to 100 |
-| How much |  | 1 to 1000000 |
-| Perk 30, boost |  | Mob coins, Ore coins, Daily reward, Quest reward, Pass xp, Shop sell, Shop discount, Contract pay, Jobs pay |
-| Perk 30, item |  | A list |
-| Perk 30, command | Run by the console for each member; {player} is their name. | Text |
-| Perk 30, title |  | Text |
+| More land | Chunks a party can claim on top of its limit; they add up over the levels. Each row gives a party its perk from that level on. Land and member slots add up over the levels; upkeep and each boost: the highest level reached counts. Items, coins and commands go to every member once, through /mail. The title shows on the party frames. At most 30 rows in all. | Text |
+| More member slots | Members a party can have on top of the limit; they add up over the levels. | Text |
+| Cheaper upkeep | The highest level reached counts. | Text |
+| Coins for every member | Sent once to each member through /mail. | Text |
+| Boosts for every member | Boosts: mob_coins, ore_coins, daily_reward, quest_reward, pass_xp, shop_sell, shop_discount, contract_pay, jobs_pay. Games of chance are never boosted. A boost adds this percent to what every member earns of that kind. The highest level reached counts. | Text |
+| Items for every member | Sent once to each member through /mail at that level. | Text |
+| Commands for every member | Run by the console once for each member; {player} is their name. | Text |
+| Party titles | Shown on the party frames; the highest level reached counts. | Text |
 
 
 ### Claims seasons
@@ -3738,42 +3548,22 @@ Pick what each perk gives; its fields follow what you pick ("How much" is a perc
 
 #### The end of a season
 
-When a season ends, the three parties with the most renown that season get bonus renown (to their level, not the new season) and a reward for each member, through /mail.
+When a season ends, the three parties with the most renown that season get bonus renown (to their level, not the new season) and rewards for each member, through /mail.
 
 | Setting | What it does | Values |
 |---|---|---|
 | Season prizes |  | On or off |
 | Tell the whole server who won |  | On or off |
 
-#### 1st place
+#### Prizes
+
+What the 1st, 2nd and 3rd party get. A place can get items, coins and a command at once.
 
 | Setting | What it does | Values |
 |---|---|---|
-| 1st place: bonus renown |  | 0 to 1000000 |
-| 1st place: reward for each member | Members who joined in the season's last day (the new-member wait) get none, so nobody joins a winning party just for the prize. | Nothing, Items, Coins, A command |
-| 1st place: item |  | A list |
-| 1st place: how many | Items: up to 1,000. Coins: up to 1,000,000. | 1 to 1000000 |
-| 1st place: command | Run by the console for each member; {player} is their name. | Text |
-
-#### 2nd place
-
-| Setting | What it does | Values |
-|---|---|---|
-| 2nd place: bonus renown |  | 0 to 1000000 |
-| 2nd place: reward for each member | Members who joined in the season's last day (the new-member wait) get none, so nobody joins a winning party just for the prize. | Nothing, Items, Coins, A command |
-| 2nd place: item |  | A list |
-| 2nd place: how many | Items: up to 1,000. Coins: up to 1,000,000. | 1 to 1000000 |
-| 2nd place: command | Run by the console for each member; {player} is their name. | Text |
-
-#### 3rd place
-
-| Setting | What it does | Values |
-|---|---|---|
-| 3rd place: bonus renown |  | 0 to 1000000 |
-| 3rd place: reward for each member | Members who joined in the season's last day (the new-member wait) get none, so nobody joins a winning party just for the prize. | Nothing, Items, Coins, A command |
-| 3rd place: item |  | A list |
-| 3rd place: how many | Items: up to 1,000. Coins: up to 1,000,000. | 1 to 1000000 |
-| 3rd place: command | Run by the console for each member; {player} is their name. | Text |
+| Bonus renown and coins | Bonus renown goes to the party's level; coins to each member, through /mail. 0 = none. Members who joined in the season's last day (the new-member wait) get no rewards, so nobody joins a winning party just for the prize. | Text |
+| Items for each member | How many of each item every member of the 1st, 2nd and 3rd party gets. 0 = none. | Text |
+| Commands for each member | Run by the console for each member; {player} is their name. Empty = none. | Text |
 
 #### Rivals
 
@@ -5945,6 +5735,7 @@ code in a class of its own.
 | 39 | `PlayerHealth.activeMinutes` and `firstDay`: minutes really played and each player's first day (player health, /tempest players; the rewards for playing) |
 | 40 | `storage.Storage` and `Storage.Target`: files or a MySQL or MariaDB database (/tempest, Saving), connections to it, a connection test |
 | 50 | `TableRows.Column.color(name)`: a table column whose cells are colour pickers, kept as "#RRGGBB"; a new row starts white (ColoredNames' colours). `Column.isColor()` |
+| 52 | `Setting.checked(check)`: one more check of a setting's value after its own, returning why it is refused or null, such as a table's command column that Core's Rewards must accept (Claims' perk tables) |
 | 51 | `Claims.firm(event)` and `Claims.isFirm(event)`: a plugin that cancels a game event for its own reasons (a guarded block, an aiming click) marks it firm, so a claims plugin with the final say over other protection mods never lets it through. Call it right after `setCancelled(true)`, behind `CoreAPI.runningVersion() >= 51` |
 | 49 | `WorldText.show(viewer, x, y, z, text, "#RRGGBB", size, seconds)`, `available()`, `NORMAL`: words floating in the world for one player, facing them, fading after their time (Hytale 0.8's text shape: names on borders, progress over plots). Nothing on Hytale 0.7 |
 | 48 | `InputKeys.onPress(plugin, id, player -> ...)`, `onRelease`, `available()`: keys a plugin adds to the game's Controls on Hytale 0.8 (server input actions; the key is an asset, `Server/InputActions/<id>.json`, in the plugin's jar). Called on the player's world thread; nothing on Hytale 0.7 |
@@ -6144,7 +5935,7 @@ a list of items is `ItemLists` and a list of console commands is `CommandLists` 
 group with a row per entry and one "add" dropdown, and `change(...)` turns the page's events into the new line, kept
 as before ("Food_Bread x5, Rock_Gem_Diamond"; commands as "cmd ; cmd" with `CommandLists.split` and `join`). For what a goal counts, `Targets.entries(Targets.Kind.BLOCK, "Ore_", current)` gives a searchable dropdown: "Any
 block", families ("Any Ore Iron (5 kinds)") and every block, item or monster of the game (API 30). A list of names kept as text with commas ("Chicken, Dummy") gets a picker with
-`Setting.adder("Add a mob that never pays", "Add a mob...", choices, c::getMobs, c::setMobs)` above its text field (API 31). Rows of the same few numbers and tick boxes (levels, tiers) are one `Setting.table("Levels", "Level", 2, 10, columns, c::getLevels, c::setLevels)` with `TableRows.Column.number("Price", 0, 1_000_000, 0)` and `TableRows.Column.check("Featured")` (API 45): the admin adds a row with "+ Add level" (a copy of the last one), changes its fields in place and takes it out with an X; the value stays one text, "2000 1000 1; 6000 10000 0", read with `TableRows.read(text, columns)`. Columns of words are `TableRows.Column.text("Command", 300, true)` (wide) or `("Name", 24, false)`, read with `TableRows.cells(text, columns)` (each field as a String; spaces and ";" are written as %20 and %3B, "_" for none); `.fixedRows()` keeps a set number of rows (no "+ Add", no X), as Contracts' five ranks. Rules per item are `Setting.itemTable("Rules per item", 50, columns, c::getRules, c::setRules)` (API 47): the admin picks an item from a searchable dropdown, its row shows the item's icon and name with your columns beside it, one row per item; the item's id is field 0 of `TableRows.cells`. Staff with
+`Setting.adder("Add a mob that never pays", "Add a mob...", choices, c::getMobs, c::setMobs)` above its text field (API 31). Rows of the same few numbers and tick boxes (levels, tiers) are one `Setting.table("Levels", "Level", 2, 10, columns, c::getLevels, c::setLevels)` with `TableRows.Column.number("Price", 0, 1_000_000, 0)` and `TableRows.Column.check("Featured")` (API 45): the admin adds a row with "+ Add level" (a copy of the last one), changes its fields in place and takes it out with an X; the value stays one text, "2000 1000 1; 6000 10000 0", read with `TableRows.read(text, columns)`. Columns of words are `TableRows.Column.text("Command", 300, true)` (wide) or `("Name", 24, false)`, read with `TableRows.cells(text, columns)` (each field as a String; spaces and ";" are written as %20 and %3B, "_" for none); `.fixedRows()` keeps a set number of rows (no "+ Add", no X), as Contracts' five ranks. `.checked(value -> ...)` adds your own check to a table or text (API 52), such as commands Core's `Rewards.commandProblem` must accept. Rules per item are `Setting.itemTable("Rules per item", 50, columns, c::getRules, c::setRules)` (API 47): the admin picks an item from a searchable dropdown, its row shows the item's icon and name with your columns beside it, one row per item; the item's id is field 0 of `TableRows.cells`. Staff with
 `tempest.admin.<group>` see only that group's tabs. The group is the title in lower case without spaces
 (`tempest.admin.dragons`); give it yourself when your plugin has more than one tab, so one permission covers them all
 (API 2): `new SettingsTab("Dragon Loot", "dragons", settings, config::save)`.
@@ -7597,16 +7388,17 @@ Every class and method of each plugin's API.
 The javadoc lists every public class and method of each plugin's API, for the newest version published here:
 
 - [Coinflip 1.1.0](javadoc/coinflip/)
-- [Coins 2.9.0](javadoc/coins/)
-- [Core 1.11.1](javadoc/core/)
-- [Holograms 1.6.0](javadoc/holograms/)
+- [Coins 2.9.1](javadoc/coins/)
+- [Colorednames 1.0.1](javadoc/colorednames/)
+- [Core 1.13.1](javadoc/core/)
+- [Holograms 1.6.2](javadoc/holograms/)
 - [Jobs 1.4.0](javadoc/jobs/)
 - [Lottery 1.1.5](javadoc/lottery/)
-- [Pass 1.6.0](javadoc/pass/)
-- [Projects 1.5.0](javadoc/projects/)
-- [Quests 1.9.0](javadoc/quests/)
-- [Shop 1.9.0](javadoc/shop/)
-- [SlotMachine 1.4.0](javadoc/slotmachine/)
+- [Pass 1.6.1](javadoc/pass/)
+- [Projects 1.6.1](javadoc/projects/)
+- [Quests 1.9.1](javadoc/quests/)
+- [Shop 1.9.3](javadoc/shop/)
+- [SlotMachine 1.4.1](javadoc/slotmachine/)
 
 Core's stable API is `com.atomictempest.core` (except `Main`) and its `economy`, `help` and `settings` packages; each other plugin's is its `api` package.
 
@@ -7614,6 +7406,74 @@ Core's stable API is `com.atomictempest.core` (except `Main`) and its `economy`,
 # Changelog
 
 Every release of the Tempest plugins, newest first.
+
+## 2026-12-08
+
+### Core 1.13.1
+
+- Fixed: moving your party frames, board or coin counter could disconnect you ("#Party.Visible not found").
+- /board, /mail, /keys, /places, /players, /tempest doctor, the setup wizard, the help pages and the move pages now use the painted menu skin too, so they match the rest of the menus with any skin.
+- Settings tables can refuse a wrong value in a cell (for plugin makers: `Setting.checked`).
+- The server setup page is in every language the plugins speak, Italian included.
+
+## 2026-12-08
+
+### Core 1.13.0
+
+- Put your board anywhere: /board now has six places (left or right, top, middle or bottom), three sizes, and arrows that nudge it a little at a time, with Reset. Admins set where boards start and can stop players moving them.
+- Put your party frames anywhere too: /partyhud move opens the same page with arrows, six places (now also left and right at the bottom), full or compact, and Reset; without a party it shows a sample party to place. Admins set where frames start (Party frames tab) and can stop players moving them.
+
+### Holograms 1.6.2
+
+- plugins mark their own refusals firm, so a claims plugin's final say never undoes them (Core API 51)
+
+### Coins 2.9.1
+
+- plugins mark their own refusals firm, so a claims plugin's final say never undoes them (Core API 51)
+
+### SlotMachine 1.4.1
+
+- plugins mark their own refusals firm, so a claims plugin's final say never undoes them (Core API 51)
+
+### Shop 1.9.3
+
+- plugins mark their own refusals firm, so a claims plugin's final say never undoes them (Core API 51)
+
+### Crates 1.9.3
+
+- plugins mark their own refusals firm, so a claims plugin's final say never undoes them (Core API 51)
+
+### Projects 1.6.1
+
+- plugins mark their own refusals firm, so a claims plugin's final say never undoes them (Core API 51)
+
+### Claims 1.6.0
+
+- Areas: give parts of your land their own rules. Name a farm, a shop or a base, and set who may build, break, open chests, use doors and more there, apart from the rest of your land.
+- /claims rules is now a page: a grid of members, allies and visitors by action. Click a cell to allow or refuse it. The list on the left picks the whole land or one of its areas.
+- Trust a player in one area only: they get a member's rights there and are a visitor everywhere else.
+- PvP can be on in one area (an arena) and off on the rest of your land.
+- On the claim map, select your chunks, type an area name and press Put in area. Your chunks show their area's first letter. Or stand in a chunk and type /claims area <name>.
+- New commands: /claims area, /claims arearule, /claims areatrust, /claims areauntrust and /claims areadelete.
+- Who may change what: the owner chooses whether assistants change the whole land's rules, the areas, and who is trusted in them (Who may change, on the rules page).
+- Area keepers: the owner makes a member keeper of one area, for a shop one member runs or a farm a friend looks after. Keepers change that area's rules and trusted players, nothing else (/claims areakeeper).
+- New /tempest tabs Claims areas and Claims area locks: switch areas, trust in areas and keepers on or off; the most areas (8), chunks in an area (any; 1 means rules chunk by chunk) and trusted players (10); whether assistants may ever change rules ("owner only"); and cells areas may never change. The rule locks still hold everywhere.
+- Admins open any party's rules page with /claims admin rules <party> 0, or /claims admin rules here 0 on its land. Every change there is written to the admin log.
+- Safer: players lose area trust when they join the party, and keepers lose their area when they leave or are kicked.
+- Server land: admins claim land for the server itself (a town, spawn, a market) with /claims town, with no limit or price. It pays no upkeep, earns no renown and nobody joins it.
+- Plots: parts of server land players buy or rent. Stand in one and type /claims plot to see its price and rent, then /claims plotbuy. The holder builds there and nowhere else, changes its rules (/claims plotrules) and lets friends build (/claims plottrust). Rent comes from the holder's wallet; unpaid for too long, the plot is free again.
+- Admins set each plot's price, rent and days, put it up for sale, and free it. A holder keeps the terms they agreed to, and a new holder never gets the old one's trusted players or rules.
+- New settings in Claims areas: server land and plots on or off, plots per player, the share of the price given back, days a holder may owe rent, what holders may change, and "Parties may change their rules" (off: the server's grid only).
+- Claimed land is safe from explosions: a blast breaks nothing there, whoever lit it, and stops at the border. A setting lets explosions break claimed land again.
+- No-spawn zones: no monsters spawn on a land or area where it is switched on (new server land starts that way).
+- Safe zones: monsters cannot hurt players standing there. Both are rows on the rules page, or /claims zone; the server decides whether only server land or every party may have them.
+- The server can make every party's land start with no monsters spawning, or safe from monsters; each party may still switch it off.
+- Entering land can show a title across the screen: the party's name, the area, or a plot with its price or holder. Choose title, chat or off in /tempest.
+- The world map marks land where PvP is on with a red cross, for party land, areas and plots.
+- /claims admin info <player> 0: a player's party, land, how their limit adds up, earned and bought chunks, debt and plots. /claims admin cap <player> <chunks> gives the party a player owns room above the hard limit; -1 means no limit at all (it showed 9 of 9 before), and the party's page says "unlimited".
+- Claims can have the final say over other protection mods: where Claims allows a player, another mod's refusal is undone (off at first; on server land and plots, or on all claimed land). Tempest's own guards always stand.
+- Admins with bypass on (/claims admin bypass) claim past their party's limit.
+- /claims flags hides or shows the claim flags on your own world map. Flags no longer show in worlds where nobody may claim (add your lobby to "Worlds where nobody may claim").
 
 ## 2026-12-07
 

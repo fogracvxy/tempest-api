@@ -21,12 +21,15 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/keybinds list` | Everyone | Lists the keys in chat |
 | `/keybinds set` | Everyone | Puts a command on one of your own keys |
 | `/mail` (/mailbox) | Everyone | Open your mailbox: rewards and items kept for you |
-| `/partyhud` (/pframes) | Everyone | Show or hide your party frames (/partyhud left, right, compact, self...) |
+| `/partyhud` (/pframes) | Everyone | Show or hide your party frames (/partyhud move, left, right, compact, self...) |
 | `/partyhud compact` | Everyone | Pick the style of your party frames |
 | `/partyhud full` | Everyone | Pick the style of your party frames |
 | `/partyhud left` | Everyone | Move your party frames here |
+| `/partyhud leftbottom` | Everyone | Move your party frames here |
 | `/partyhud leftmiddle` | Everyone | Move your party frames here |
+| `/partyhud move` | Everyone | Move your party frames with arrows, and pick their place and style |
 | `/partyhud right` | Everyone | Move your party frames here |
+| `/partyhud rightbottom` | Everyone | Move your party frames here |
 | `/partyhud rightmiddle` | Everyone | Move your party frames here |
 | `/partyhud self` | Everyone | Show or hide your own frame among your party |
 | `/places` | Everyone | Places on the world map, and what your map shows |

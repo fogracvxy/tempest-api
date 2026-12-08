@@ -34,12 +34,15 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 | `/keybinds list` | Everyone | Lists the keys in chat |
 | `/keybinds set` | Everyone | Puts a command on one of your own keys |
 | `/mail` (/mailbox) | Everyone | Open your mailbox: rewards and items kept for you |
-| `/partyhud` (/pframes) | Everyone | Show or hide your party frames (/partyhud left, right, compact, self...) |
+| `/partyhud` (/pframes) | Everyone | Show or hide your party frames (/partyhud move, left, right, compact, self...) |
 | `/partyhud compact` | Everyone | Pick the style of your party frames |
 | `/partyhud full` | Everyone | Pick the style of your party frames |
 | `/partyhud left` | Everyone | Move your party frames here |
+| `/partyhud leftbottom` | Everyone | Move your party frames here |
 | `/partyhud leftmiddle` | Everyone | Move your party frames here |
+| `/partyhud move` | Everyone | Move your party frames with arrows, and pick their place and style |
 | `/partyhud right` | Everyone | Move your party frames here |
+| `/partyhud rightbottom` | Everyone | Move your party frames here |
 | `/partyhud rightmiddle` | Everyone | Move your party frames here |
 | `/partyhud self` | Everyone | Show or hide your own frame among your party |
 | `/places` | Everyone | Places on the world map, and what your map shows |
@@ -271,13 +274,16 @@ A zip of every Tempest plugin's data every few hours, with the shared tables whe
 
 `/tempest` → Party frames. Who can change it: `tempest.admin` or `tempest.admin.core`.
 
-Each member of the player's party on the side of the screen: name, health, stamina and how far away. Shown when a plugin gives parties (Tempest Claims). Players hide, move and resize theirs with /partyhud.
+Each member of the player's party on the side of the screen: name, health, stamina and how far away. Shown when a plugin gives parties (Tempest Claims). Players hide theirs with /partyhud and move them with /partyhud move.
 
 | Setting | What it does | Values |
 |---|---|---|
 | Show party frames | Only players in a party see them. | On or off |
-| Party frames start at | Players move theirs with /partyhud. The board starts at the right, top. | Left, middle, Left, top, Right, middle, Right, top |
+| Party frames start at | Players move theirs with /partyhud move. The board starts at the right, top. | Left, middle, Left, top, Left, bottom, Right, middle, Right, top, Right, bottom |
 | Party frame style |  | Full: bigger names and bars, Compact: small, for big parties |
+| Party frames: distance from the side | 0: where the place puts them. Higher moves them towards the middle of the screen. | -12 to 1600 |
+| Party frames: move down | 0: where the place puts them. Below 0 moves them up. | -900 to 900 |
+| Players move their party frames | Off: every player's frames sit where and how you set here. | On or off |
 | Most members shown | Online members first. | 1 to 8 |
 | Show offline members |  | On or off |
 | Show the stamina bar |  | On or off |

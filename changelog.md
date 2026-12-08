@@ -2,6 +2,74 @@
 
 Every release of the Tempest plugins, newest first.
 
+## 2026-12-08
+
+### Core 1.13.1
+
+- Fixed: moving your party frames, board or coin counter could disconnect you ("#Party.Visible not found").
+- /board, /mail, /keys, /places, /players, /tempest doctor, the setup wizard, the help pages and the move pages now use the painted menu skin too, so they match the rest of the menus with any skin.
+- Settings tables can refuse a wrong value in a cell (for plugin makers: `Setting.checked`).
+- The server setup page is in every language the plugins speak, Italian included.
+
+## 2026-12-08
+
+### Core 1.13.0
+
+- Put your board anywhere: /board now has six places (left or right, top, middle or bottom), three sizes, and arrows that nudge it a little at a time, with Reset. Admins set where boards start and can stop players moving them.
+- Put your party frames anywhere too: /partyhud move opens the same page with arrows, six places (now also left and right at the bottom), full or compact, and Reset; without a party it shows a sample party to place. Admins set where frames start (Party frames tab) and can stop players moving them.
+
+### Holograms 1.6.2
+
+- plugins mark their own refusals firm, so a claims plugin's final say never undoes them (Core API 51)
+
+### Coins 2.9.1
+
+- plugins mark their own refusals firm, so a claims plugin's final say never undoes them (Core API 51)
+
+### SlotMachine 1.4.1
+
+- plugins mark their own refusals firm, so a claims plugin's final say never undoes them (Core API 51)
+
+### Shop 1.9.3
+
+- plugins mark their own refusals firm, so a claims plugin's final say never undoes them (Core API 51)
+
+### Crates 1.9.3
+
+- plugins mark their own refusals firm, so a claims plugin's final say never undoes them (Core API 51)
+
+### Projects 1.6.1
+
+- plugins mark their own refusals firm, so a claims plugin's final say never undoes them (Core API 51)
+
+### Claims 1.6.0
+
+- Areas: give parts of your land their own rules. Name a farm, a shop or a base, and set who may build, break, open chests, use doors and more there, apart from the rest of your land.
+- /claims rules is now a page: a grid of members, allies and visitors by action. Click a cell to allow or refuse it. The list on the left picks the whole land or one of its areas.
+- Trust a player in one area only: they get a member's rights there and are a visitor everywhere else.
+- PvP can be on in one area (an arena) and off on the rest of your land.
+- On the claim map, select your chunks, type an area name and press Put in area. Your chunks show their area's first letter. Or stand in a chunk and type /claims area <name>.
+- New commands: /claims area, /claims arearule, /claims areatrust, /claims areauntrust and /claims areadelete.
+- Who may change what: the owner chooses whether assistants change the whole land's rules, the areas, and who is trusted in them (Who may change, on the rules page).
+- Area keepers: the owner makes a member keeper of one area, for a shop one member runs or a farm a friend looks after. Keepers change that area's rules and trusted players, nothing else (/claims areakeeper).
+- New /tempest tabs Claims areas and Claims area locks: switch areas, trust in areas and keepers on or off; the most areas (8), chunks in an area (any; 1 means rules chunk by chunk) and trusted players (10); whether assistants may ever change rules ("owner only"); and cells areas may never change. The rule locks still hold everywhere.
+- Admins open any party's rules page with /claims admin rules <party> 0, or /claims admin rules here 0 on its land. Every change there is written to the admin log.
+- Safer: players lose area trust when they join the party, and keepers lose their area when they leave or are kicked.
+- Server land: admins claim land for the server itself (a town, spawn, a market) with /claims town, with no limit or price. It pays no upkeep, earns no renown and nobody joins it.
+- Plots: parts of server land players buy or rent. Stand in one and type /claims plot to see its price and rent, then /claims plotbuy. The holder builds there and nowhere else, changes its rules (/claims plotrules) and lets friends build (/claims plottrust). Rent comes from the holder's wallet; unpaid for too long, the plot is free again.
+- Admins set each plot's price, rent and days, put it up for sale, and free it. A holder keeps the terms they agreed to, and a new holder never gets the old one's trusted players or rules.
+- New settings in Claims areas: server land and plots on or off, plots per player, the share of the price given back, days a holder may owe rent, what holders may change, and "Parties may change their rules" (off: the server's grid only).
+- Claimed land is safe from explosions: a blast breaks nothing there, whoever lit it, and stops at the border. A setting lets explosions break claimed land again.
+- No-spawn zones: no monsters spawn on a land or area where it is switched on (new server land starts that way).
+- Safe zones: monsters cannot hurt players standing there. Both are rows on the rules page, or /claims zone; the server decides whether only server land or every party may have them.
+- The server can make every party's land start with no monsters spawning, or safe from monsters; each party may still switch it off.
+- Entering land can show a title across the screen: the party's name, the area, or a plot with its price or holder. Choose title, chat or off in /tempest.
+- The world map marks land where PvP is on with a red cross, for party land, areas and plots.
+- /claims admin info <player> 0: a player's party, land, how their limit adds up, earned and bought chunks, debt and plots. /claims admin cap <player> <chunks> gives the party a player owns room above the hard limit; -1 means no limit at all (it showed 9 of 9 before), and the party's page says "unlimited".
+- Claims can have the final say over other protection mods: where Claims allows a player, another mod's refusal is undone (off at first; on server land and plots, or on all claimed land). Tempest's own guards always stand.
+- Admins with bypass on (/claims admin bypass) claim past their party's limit.
+- /claims flags hides or shows the claim flags on your own world map. Flags no longer show in worlds where nobody may claim (add your lobby to "Worlds where nobody may claim").
+
 ## 2026-12-07
 
 ### Holograms 1.6.1
