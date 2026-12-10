@@ -436,6 +436,7 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/keybinds clear` | Everyone | Takes the command off one of your own keys |
 | `/keybinds list` | Everyone | Lists the keys in chat |
 | `/keybinds set` | Everyone | Puts a command on one of your own keys |
+| `/language` | Everyone | Pick the language of this server's menus and messages |
 | `/mail` (/mailbox) | Everyone | Open your mailbox: rewards and items kept for you |
 | `/partyhud` (/pframes) | Everyone | Show or hide your party frames (/partyhud move, left, right, compact, self...) |
 | `/partyhud compact` | Everyone | Pick the style of your party frames |
@@ -507,6 +508,26 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/leaderboards` (/leaderboard, /ranks) | Everyone | The richest players, biggest winners and best traders |
 | `/pay` | Everyone | Send money from your wallet to another player |
 | `/wallet` (/balance, /bal) | Everyone | Open your wallet: balance, coins, payments and history |
+
+## Holograms
+
+| Command | Who can use it | What it does |
+|---|---|---|
+| `/holo` (/hologram, /holograms) | `holograms.admin` | Floating text: list, create, edit, move or delete holograms |
+| `/holo boards` (/tops) | `holograms.admin` | List the top lists a hologram can show |
+| `/holo clicktest` | `holograms.admin` | Put up three click boxes to test the F prompt |
+| `/holo copy` | `holograms.admin` | Copy a hologram to where you stand |
+| `/holo create` | `holograms.admin` | Make a hologram where you stand |
+| `/holo delete` (/remove) | `holograms.admin` | Delete a hologram |
+| `/holo deletepicture` | `holograms.admin` | Delete a picture no hologram shows |
+| `/holo download` (/fetch) | `holograms.admin` | Fetch a picture from an https link |
+| `/holo edit` | `holograms.admin` | Change a hologram's text |
+| `/holo menu` (/gui) | `holograms.admin` | Open the hologram menu: teleport to, edit and delete holograms |
+| `/holo move` | `holograms.admin` | Move a hologram to where you stand |
+| `/holo picture` (/image) | `holograms.admin` | Show a picture where you stand |
+| `/holo pictures` (/images) | `holograms.admin` | List the pictures holograms can show |
+| `/holo renamepicture` | `holograms.admin` | Give a picture a new name (holograms that show it follow) |
+| `/holo stats` | `holograms.admin` | Show how holograms are doing: pieces, sendings, drawing time |
 
 ## Shop
 
@@ -761,6 +782,19 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - It is shown, in the "top" position.
 - /hud hides or shows it. /hud top, /hud left and /hud low move it.
 
+### Keys
+
+- This server adds keys to the game's Settings, Controls. None of them comes with a key bound, so nothing clashes with the game's own: click one there, then press the key you want.
+
+**Tempest keys**
+
+- Tempest menu: opens /guide
+- Ping for your party: look at a block and press it, and your party sees where you mean
+
+**Your own keys**
+
+- You have 3 keys of your own in Controls ("My key 1"...). Choose what each one runs in /keybinds.
+
 
 ## Commands
 
@@ -778,6 +812,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 | `/keybinds clear` | Everyone | Takes the command off one of your own keys |
 | `/keybinds list` | Everyone | Lists the keys in chat |
 | `/keybinds set` | Everyone | Puts a command on one of your own keys |
+| `/language` | Everyone | Pick the language of this server's menus and messages |
 | `/mail` (/mailbox) | Everyone | Open your mailbox: rewards and items kept for you |
 | `/partyhud` (/pframes) | Everyone | Show or hide your party frames (/partyhud move, left, right, compact, self...) |
 | `/partyhud compact` | Everyone | Pick the style of your party frames |
@@ -872,7 +907,7 @@ The look of every Tempest menu, for every player.
 | Your own: background | With "Your own colours": laid over each menu. | A colour |
 | Menu skin | The painted buttons, tabs and panels of every Tempest menu. A new skin shows after a restart. Your own skin: a folder in universe/mods/atomictempest/skins with pictures named as in Core's Skin folder (Button@2x.png...). A picture it does not have stays gold. | Tempest gold, Frostbite, Dark crimson |
 | Painted icons | Painted pictures on this menu's tabs and buttons, and on an empty mailbox or map list. Off: game items, as before. | On or off |
-| Menu key | "Tempest menu" in the game's Controls: each player binds it to a key of their own, then presses it instead of typing a command. Needs Hytale Update 8; this server is older, so there is no key yet. Hytale 0.8 lets servers add keys to the game's Controls. Tempest's come without a key, so they never clash with the game's own: each player picks one. Off: pressing it does nothing (the key still shows in Controls until a restart without Tempest). | On or off |
+| Menu key | "Tempest menu" in the game's Controls: each player binds it to a key of their own, then presses it instead of typing a command. Players pick the key in Settings, Controls. Hytale 0.8 lets servers add keys to the game's Controls. Tempest's come without a key, so they never clash with the game's own: each player picks one. Off: pressing it does nothing (the key still shows in Controls until a restart without Tempest). | On or off |
 | Menu key opens | The command the key runs for the player, without the /. guide: the help screen with every Tempest menu. | Text |
 
 #### Keys in Controls
@@ -913,11 +948,21 @@ Admins test the server as a normal player sees it: player shops, pages, commands
 
 #### Language
 
-Players see these plugins in the language their game is set to. Hytale does not offer German, Italian or Polish yet: pick one language here and every player gets the plugins in it.
+Players see these plugins in the language their game is set to. Hytale does not offer German, Italian or Polish yet: pick one language here and every player gets the plugins in it. Players can still pick their own with /language.
 
 | Setting | What it does | Values |
 |---|---|---|
 | Language | Or the language of each player's game. | Each player's own, English, Deutsch, Español, Français, Italiano, Polski, Português (Brasil), Русский |
+| Players pick their own language | With /language. Until they pick, they get the language above. | On or off |
+| Admin screens in the admin's language | /tempest, the setup wizard, the doctor and the help screens. Commands stay English. Off: all English. | On or off |
+
+#### Fishing mods
+
+Catches from Cozy Tales: Fishing, Anglers' Almanac and Gone Fishing, whichever this server runs: Jobs pays fishers, Quests counts fish, and every Tempest plugin can use them.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Count catches from fishing mods |  | On or off |
 
 #### Games of chance
 
@@ -1057,7 +1102,7 @@ Give a rank a perk's permission in your ranks plugin (LuckPerms, or Hytale's own
 | Sell bonus (%) | Players with this perk get this much more when they sell to the shop. A sale never pays more than the item costs to buy, so it cannot be turned into a money loop. | 0 to 1000 |
 | Payment fee cut (%) | 100 = this rank pays no fee when paying other players. | 0 to 100 |
 | Pass XP (%) | Tempest Pass, Pro edition: more pass XP for this rank. | 0 to 1000 |
-| Leveling XP (%) | More XP in the leveling mod (Endless Leveling, RPG Leveling, MMO Skill Tree) for this rank. Adds to the Leveling XP boost, with events and boosters, up to the highest boost set on the Leveling tab. Does nothing without a leveling mod. | 0 to 1000 |
+| Leveling XP (%) | More XP in the leveling mod (Endless Leveling, RPG Leveling, MMO Skill Tree, LevelingCore) for this rank. Adds to the Leveling XP boost, with events and boosters, up to the highest boost set on the Leveling tab. Does nothing without a leveling mod. | 0 to 1000 |
 | Perk 2 | Name | Text |
 | Permission | The permission that gives this perk, such as tempest.perk.vip. Give it to a rank in your ranks plugin (LuckPerms or Hytale's own permissions). Empty: this perk is off. A player with several perks gets the best of each bonus. | Text |
 | Daily rewards | Bonus (%) | 0 to 1000 |
@@ -1066,7 +1111,7 @@ Give a rank a perk's permission in your ranks plugin (LuckPerms, or Hytale's own
 | Sell bonus (%) | Players with this perk get this much more when they sell to the shop. A sale never pays more than the item costs to buy, so it cannot be turned into a money loop. | 0 to 1000 |
 | Payment fee cut (%) | 100 = this rank pays no fee when paying other players. | 0 to 100 |
 | Pass XP (%) | Tempest Pass, Pro edition: more pass XP for this rank. | 0 to 1000 |
-| Leveling XP (%) | More XP in the leveling mod (Endless Leveling, RPG Leveling, MMO Skill Tree) for this rank. Adds to the Leveling XP boost, with events and boosters, up to the highest boost set on the Leveling tab. Does nothing without a leveling mod. | 0 to 1000 |
+| Leveling XP (%) | More XP in the leveling mod (Endless Leveling, RPG Leveling, MMO Skill Tree, LevelingCore) for this rank. Adds to the Leveling XP boost, with events and boosters, up to the highest boost set on the Leveling tab. Does nothing without a leveling mod. | 0 to 1000 |
 | Perk 3 | Name | Text |
 | Permission | The permission that gives this perk, such as tempest.perk.vip. Give it to a rank in your ranks plugin (LuckPerms or Hytale's own permissions). Empty: this perk is off. A player with several perks gets the best of each bonus. | Text |
 | Daily rewards | Bonus (%) | 0 to 1000 |
@@ -1075,7 +1120,7 @@ Give a rank a perk's permission in your ranks plugin (LuckPerms, or Hytale's own
 | Sell bonus (%) | Players with this perk get this much more when they sell to the shop. A sale never pays more than the item costs to buy, so it cannot be turned into a money loop. | 0 to 1000 |
 | Payment fee cut (%) | 100 = this rank pays no fee when paying other players. | 0 to 100 |
 | Pass XP (%) | Tempest Pass, Pro edition: more pass XP for this rank. | 0 to 1000 |
-| Leveling XP (%) | More XP in the leveling mod (Endless Leveling, RPG Leveling, MMO Skill Tree) for this rank. Adds to the Leveling XP boost, with events and boosters, up to the highest boost set on the Leveling tab. Does nothing without a leveling mod. | 0 to 1000 |
+| Leveling XP (%) | More XP in the leveling mod (Endless Leveling, RPG Leveling, MMO Skill Tree, LevelingCore) for this rank. Adds to the Leveling XP boost, with events and boosters, up to the highest boost set on the Leveling tab. Does nothing without a leveling mod. | 0 to 1000 |
 | Perk 4 | Name | Text |
 | Permission | The permission that gives this perk, such as tempest.perk.vip. Give it to a rank in your ranks plugin (LuckPerms or Hytale's own permissions). Empty: this perk is off. A player with several perks gets the best of each bonus. | Text |
 | Daily rewards | Bonus (%) | 0 to 1000 |
@@ -1084,7 +1129,7 @@ Give a rank a perk's permission in your ranks plugin (LuckPerms, or Hytale's own
 | Sell bonus (%) | Players with this perk get this much more when they sell to the shop. A sale never pays more than the item costs to buy, so it cannot be turned into a money loop. | 0 to 1000 |
 | Payment fee cut (%) | 100 = this rank pays no fee when paying other players. | 0 to 100 |
 | Pass XP (%) | Tempest Pass, Pro edition: more pass XP for this rank. | 0 to 1000 |
-| Leveling XP (%) | More XP in the leveling mod (Endless Leveling, RPG Leveling, MMO Skill Tree) for this rank. Adds to the Leveling XP boost, with events and boosters, up to the highest boost set on the Leveling tab. Does nothing without a leveling mod. | 0 to 1000 |
+| Leveling XP (%) | More XP in the leveling mod (Endless Leveling, RPG Leveling, MMO Skill Tree, LevelingCore) for this rank. Adds to the Leveling XP boost, with events and boosters, up to the highest boost set on the Leveling tab. Does nothing without a leveling mod. | 0 to 1000 |
 
 
 ### Custom items
@@ -1351,6 +1396,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - -Daily rewards
 - -Money counter
 - -Shared banks
+- -Keys
 - -Crates
 - -Leaderboards
 - -Shop
@@ -1528,6 +1574,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 **General**
 
+- /keybinds  -Your keys in Controls, and what your own keys run
 - /guide  -This help screen
 - /hud  -Show or hide your money counter; /hud top, left or low moves it
 - /board  -Pick what your board on the right of the screen shows, or hide it
@@ -1543,6 +1590,17 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 **Events**
 
 - /events  -What is on, what is coming, and the community goal
+
+**Holograms**
+
+- /holo create <name> <text>  -Admins: floating text where you stand; | starts a new line, {placeholders} work
+- /holo edit|move|delete <name>  -Admins: change, move or delete a hologram; /holo lists them
+- /holo copy <name> <new name>  -Admins: a new hologram like another, where you stand
+- /holo create <name> top:<list> [places]  -Admins: a live top list where you stand, such as top:money 5; /holo boards lists them
+- /holo menu  -Admins: a menu of all holograms: teleport to, edit and delete them
+- /holo picture <name> <picture>  -Admins: a picture (PNG, JPG or GIF, animated in Pro) where you stand, facing you
+- /holo download <picture> <link>  -Admins: fetch a picture from an https link for holograms
+- /holo renamepicture <picture> <new name>  -Admins: give a picture a new name; holograms that show it follow
 
 **Jobs**
 
@@ -1715,7 +1773,8 @@ A reward for every day a player comes back. Players open the calendar with /dail
 | Setting | What it does | Values |
 |---|---|---|
 | Daily rewards | Off: no rewards and no calendar. | On or off |
-| Open the calendar on join | Only when a reward is waiting. | On or off |
+| Open the calendar on join | Only when a reward is waiting. It waits until no other window is open. | On or off |
+| Calm seconds before the calendar opens | Waits until the player has not hit or been hit for this long, so it never opens in a fight. 0: don't wait. | 0 to 300 |
 | Reminder under the coin counter | Shows "Daily reward ready!" | On or off |
 | Painted chest on the last day | The big day of the week shows a treasure chest. Off: its coin, as the other days. | On or off |
 
@@ -3108,6 +3167,10 @@ Streaks, felled trees and what the server's contracts want pay more.
 | Felled tree: blocks above a log | How far up from a cut log the rest of the tree is looked for. Raise it for very tall trees. | 4 to 64 |
 | Wanted by contracts (%) | With Tempest Contracts: work bringing in an item on the board pays this much more With Tempest Contracts: work that brings in an item wanted on the contract board pays this much more, so players fill contracts by working. | 0 to 1000 |
 | Builder: minutes a block must stand | A builder is paid for a block only when it is still standing this many minutes after it was placed, so placing and breaking blocks over and over pays nothing. | 1 to 120 |
+| Angler: a new kind of fish (%) | Extra pay for the first fish of each kind a player catches (mods with a fish journal); 0 is off With a fishing mod that keeps a fish journal (Cozy Tales: Fishing, Anglers' Almanac): the first fish of each kind a player catches pays this much more. 100 pays double. 0: off. | 0 to 1000 |
+| Angler: a perfect reel (%) | Anglers' Almanac: extra pay for a fish reeled in perfectly; 0 is off Anglers' Almanac scores how well each fish was reeled in. A perfect reel pays an Angler this much more. Shown only while Anglers' Almanac runs. 0: off. | 0 to 1000 |
+| Angler: a great reel (%) | Anglers' Almanac: extra pay for a great reel; 0 is off Anglers' Almanac: a great reel (just below perfect) pays an Angler this much more. 0: off. | 0 to 1000 |
+| Angler: per 10 cm of fish (%) | Cozy Tales: Fishing: bigger fish pay more, at most double; 0 is off Cozy Tales: Fishing gives each fish a size. Every 10 cm pays this much more, at most double: at 5%, a 60 cm fish pays 30% more. Shown only while Cozy Tales runs. 0: off. | 0 to 100 |
 
 #### Mob farms
 
@@ -3136,6 +3199,7 @@ Pay tables are edited on the /jobs page (EDIT tab).
 | Crafter job | On: players can join the Crafter job and are paid for its work. Off: players do not see it in /jobs, nobody can join it, and those who hold it are not paid for it until it is on again. | On or off |
 | Builder job | On: players can join the Builder job and are paid for its work. Off: players do not see it in /jobs, nobody can join it, and those who hold it are not paid for it until it is on again. | On or off |
 | Explorer job | On: players can join the Explorer job and are paid for its work. Off: players do not see it in /jobs, nobody can join it, and those who hold it are not paid for it until it is on again. | On or off |
+| Angler job | On: players can join the Angler job and are paid for its work. Off: players do not see it in /jobs, nobody can join it, and those who hold it are not paid for it until it is on again. | On or off |
 
 
 # Trade
@@ -3363,7 +3427,7 @@ Rules that keep the map tidy.
 
 | Setting | What it does | Values |
 |---|---|---|
-| New land must touch the party's land | The first chunk in a world can be anywhere. | On or off |
+| New land must touch the party's land | The first chunk in a world can be anywhere. Land given back may not split in two. | On or off |
 | Free chunks between two parties | 0 = parties may claim side by side. A party that allied another lets it come close. | 0 to 8 |
 | Add a world where nobody may claim |  | Add a world..., default |
 | Worlds where nobody may claim | World names, with commas. | Text |
@@ -3943,7 +4007,7 @@ Players' names in a colour, in chat and over their heads. Players pick theirs in
 |---|---|---|
 | ColoredNames is on | Off: every name has the game's own colour again; what players have is kept. | On or off |
 | Colour names in chat | Only the game's own chat line; another chat mod's format is left as it is. | On or off |
-| Colour the name over players' heads | Needs Hytale Update 8; this server is older, so only chat is coloured. | On or off |
+| Colour the name over players' heads | Everyone near sees it. | On or off |
 | Who may have a name colour | Admins can also stop one player: /names admin block <player> - 0. | Everyone, Only with colorednames.use |
 | Players may buy colours | In /names, for each colour's price. The coins leave the economy. | On or off |
 
@@ -4365,11 +4429,11 @@ The tabs as a server with both Endless Leveling and MMO Skill Tree shows them; w
 
 #### How leveling works
 
-Tempest reads each player's level from a leveling mod and can pay for it: money for level-ups, commands and items at levels, a bonus on other rewards. Endless Leveling, RPG Leveling and MMO Skill Tree all work, alone or together, and so does any mod that links itself to Tempest. What only one of them has is on its own tab, shown only while it is installed. With several installed, "Leveling mod" picks whose level counts for level-up money, "needs level", the Pass and the board. Every amount starts at 0, which is off.
+Tempest reads each player's level from a leveling mod and can pay for it: money for level-ups, commands and items at levels, a bonus on other rewards. Endless Leveling, RPG Leveling, MMO Skill Tree and LevelingCore (with ClassesCore for classes) all work, alone or together, and so does any mod that links itself to Tempest. What only one of them has is on its own tab, shown only while it is installed. With several installed, "Leveling mod" picks whose level counts for level-up money, "needs level", the Pass and the board. Every amount starts at 0, which is off.
 
 | Setting | What it does | Values |
 |---|---|---|
-| Leveling mod | Whose level counts. Automatic: a linked mod, else Endless Leveling, RPG Leveling, MMO Skill Tree | Automatic, Endless Leveling, RPG Leveling, MMO Skill Tree |
+| Leveling mod | Whose level counts. Automatic: a linked mod, else Endless Leveling, RPG Leveling, MMO Skill Tree, LevelingCore | Automatic, Endless Leveling, RPG Leveling, MMO Skill Tree, LevelingCore |
 
 #### Money for level-ups
 
@@ -4412,7 +4476,7 @@ What players see, and the "double leveling XP" of Tempest Events, rank perks and
 
 `/tempest` → Leveling extras. Who can change it: `tempest.admin` or `tempest.admin.core`.
 
-More rewards for levels, with any leveling mod (Endless Leveling, RPG Leveling or MMO Skill Tree). Money for level-ups is on the Leveling tab.
+More rewards for levels, with any leveling mod (Endless Leveling, RPG Leveling, MMO Skill Tree or LevelingCore). Money for level-ups is on the Leveling tab.
 
 #### Commands at levels
 
@@ -4446,7 +4510,7 @@ New characters made only to feed money to a main cannot pay or gamble until they
 
 #### Mob gold by mob level
 
-Tempest Economy's mob gold grows with the mob's level, with a leveling mod that gives mobs levels (Endless Leveling, RPG Leveling). Stronger mobs already have more health and gold follows health, so start low. Nothing changes with a mod without mob levels.
+Tempest Economy's mob gold grows with the mob's level, with a leveling mod that gives mobs levels (Endless Leveling, RPG Leveling, LevelingCore). Stronger mobs already have more health and gold follows health, so start low. Nothing changes with a mod without mob levels.
 
 | Setting | What it does | Values |
 |---|---|---|
@@ -4554,7 +4618,7 @@ Money when a player earns an MMO Skill Tree achievement, once per achievement. S
 
 #### Pass XP from leveling
 
-Battle pass XP for what players do in the server's leveling mod (Endless Leveling, RPG Leveling or MMO Skill Tree; dungeons, gates and raids only with Endless Leveling). 0 turns one off.
+Battle pass XP for what players do in the server's leveling mod (Endless Leveling, RPG Leveling, MMO Skill Tree or LevelingCore; dungeons, gates and raids only with Endless Leveling). 0 turns one off.
 
 | Setting | What it does | Values |
 |---|---|---|
@@ -4572,12 +4636,12 @@ Battle pass XP for what players do in the server's leveling mod (Endless Levelin
 
 #### Jobs with a leveling mod
 
-Work gives leveling XP too (Endless Leveling, or MMO Skill Tree in the skill chosen on its tab); with Endless Leveling, stronger mobs also pay hunters more.
+Work gives XP in the server's leveling mod too (with MMO Skill Tree, in the skill chosen on its tab). With a mod that gives mobs levels, stronger mobs pay hunters more.
 
 | Setting | What it does | Values |
 |---|---|---|
-| Leveling XP per job XP | 0.5 gives 5 leveling XP for 10 job XP; 0 is off With Endless Leveling or MMO Skill Tree: work also gives leveling XP, this much for each job XP. 0.5 gives 5 leveling XP for 10 job XP. 0: off. | 0 to 1000 |
-| Hunter pay per mob level (%) | Endless Leveling only: a level 20 mob at 2% pays 40% more; 0 is off With Endless Leveling: a stronger creature pays hunters more, this much for each of its levels. At 2%, a level 20 creature pays 40% more. 0: off. | 0 to 100 |
+| Leveling XP per job XP | 0.5 gives 5 leveling XP for 10 job XP; 0 is off With a leveling mod: work also gives leveling XP, this much for each job XP. 0.5 gives 5 leveling XP for 10 job XP. 0: off. | 0 to 1000 |
+| Hunter pay per mob level (%) | Needs mob levels: a level 20 mob at 2% pays 40% more; 0 is off With a leveling mod that gives creatures levels: a stronger creature pays hunters more, this much for each of its levels. At 2%, a level 20 creature pays 40% more. 0: off. | 0 to 100 |
 
 
 ### PvP leveling
@@ -4586,7 +4650,7 @@ Work gives leveling XP too (Endless Leveling, or MMO Skill Tree in the skill cho
 
 #### PvP with levels
 
-Levels from the server's leveling mod (Endless Leveling, RPG Leveling or MMO Skill Tree) decide what a PvP kill is worth. Everything here is off at 0.
+Levels from the server's leveling mod (Endless Leveling, RPG Leveling, MMO Skill Tree or LevelingCore) decide what a PvP kill is worth. Everything here is off at 0.
 
 #### Bounties
 
@@ -5735,6 +5799,8 @@ code in a class of its own.
 | 39 | `PlayerHealth.activeMinutes` and `firstDay`: minutes really played and each player's first day (player health, /tempest players; the rewards for playing) |
 | 40 | `storage.Storage` and `Storage.Target`: files or a MySQL or MariaDB database (/tempest, Saving), connections to it, a connection test |
 | 50 | `TableRows.Column.color(name)`: a table column whose cells are colour pickers, kept as "#RRGGBB"; a new row starts white (ColoredNames' colours). `Column.isColor()` |
+| 54 | `Fishing`: catches from any fishing mod the server runs (Cozy Tales: Fishing, Anglers' Almanac, Gone Fishing), heard the same way: `listen`, `available`, `mods`, `Catch` (item, rarity, kind, size, new species), also as the player actions `fish_caught:` and `fish_new:` |
+| 53 | `Lang.onPlayerLanguageChanged(listener)` and `Lang.removePlayerListener(listener)`: one player picked their own language (/language), to resend a plugin's texts to that player only |
 | 52 | `Setting.checked(check)`: one more check of a setting's value after its own, returning why it is refused or null, such as a table's command column that Core's Rewards must accept (Claims' perk tables) |
 | 51 | `Claims.firm(event)` and `Claims.isFirm(event)`: a plugin that cancels a game event for its own reasons (a guarded block, an aiming click) marks it firm, so a claims plugin with the final say over other protection mods never lets it through. Call it right after `setCancelled(true)`, behind `CoreAPI.runningVersion() >= 51` |
 | 49 | `WorldText.show(viewer, x, y, z, text, "#RRGGBB", size, seconds)`, `available()`, `NORMAL`: words floating in the world for one player, facing them, fading after their time (Hytale 0.8's text shape: names on borders, progress over plots). Nothing on Hytale 0.7 |
@@ -5906,6 +5972,10 @@ PlayerActions.listen((player, action, amount) -> {
 | `mmo_achievement:<id>` (`Skills.ACHIEVEMENT`, API 19) | Core, with MMO Skill Tree | An achievement unlocked | 1 |
 | `mmo_quest:<id>` (`Skills.QUEST`, API 19) | Core, with MMO Skill Tree | One of its quests finished | 1 |
 | `npc_talk:<character id> <aliases>` (`Skills.NPC_TALK`, API 19) | Core, with MMO Skill Tree | A credited conversation with a character | 1 |
+| `fish_caught:<item id> <Rarity> <kind> ...` (`Fishing.CAUGHT`, API 54) | Core, with a fishing mod | A catch: fish, trash, treasure or a monster, then its details (reel rating, time of day, moon, zone, biome, weather, bait) | 1 |
+| `fish_new:<item id> <Rarity> <kind>` (`Fishing.DISCOVERED`, API 54) | Core, with a fishing mod | The first fish of a species the player ever caught | 1 |
+| `fish_size:<item id> <Rarity> <kind> ...` (`Fishing.SIZED`, API 54) | Core, with Cozy Tales: Fishing | A catch with a size | The size in whole cm |
+| `fish_missed:<item id>` (`Fishing.MISSED`, API 54) | Core, with Anglers' Almanac | A fish that got away | 1 |
 
 > **Tip:** Your own plugin can report actions too: `PlayerActions.fire(player, "mymod_dragon_slain", 1)`. Use a
 > prefix of your own so names never clash; Tempest Quests' custom triggers can count them.
@@ -6049,6 +6119,10 @@ String text = Lang.text(language, Message.translation("server.mymod.hud.bounty")
 
 The admin can pick one language for everyone (`/tempest` → General → Language), for languages Hytale does not offer
 yet (German, Italian, Polish). That only covers keys under the Tempest plugins' own prefixes.
+
+Players can also pick their own language with `/language` (unless the admin turned that off): their pick wins over the
+admin's. When one player picks, `Lang.onPlayerLanguageChanged(player -> ...)` runs with that player only, to resend
+your own texts to them (API 53; unregister with `Lang.removePlayerListener` in `shutdown()`).
 
 
 ## The help screen: `HelpTopics`
@@ -6731,7 +6805,7 @@ Player levels from whichever leveling mod the server runs, as `Economies` is for
 Leveling** (since 21) or **MMO Skill Tree**, found by themselves through their public APIs (nothing of them is shipped).
 Another mod's bridge can `Levels.register` its own `Leveling`. With several installed, the admin picks the one that gives
 "the level" on the /tempest Leveling tab, registered mods included (since 21); on "Automatic" a registered mod comes
-first, then Endless Leveling, RPG Leveling, MMO Skill Tree.
+first, then Endless Leveling, RPG Leveling, MMO Skill Tree, LevelingCore (with ClassesCore for classes).
 
 ```java
 Levels.Leveling leveling = Levels.get();            // null without a leveling mod
@@ -6759,13 +6833,13 @@ if (!Levels.meets(uuid, 20)) { ... }                 // true without a leveling 
 | `hasClass(uuid, wanted)` | `boolean` | 16 | The player's class (or second class) is this one; true without a mod or a class |
 | `classTier(uuid)` | `int` | 21 | The tier of the player's class (RPG Leveling: 0 to 4), 0 without |
 | `has(feature)` | `boolean` | 22 | The mod in use has `PRESTIGE`, `CLASSES`, `CLASS_TIERS`, `RACES`, `MOB_LEVELS`, `CLEARS` or `PARTIES`; false without a mod. For settings and editors that show only what means something |
-| `mobLevel(ref, store, buffer)` | `int` | 16 | A mob's level (Endless Leveling, RPG Leveling), 0 when not known. On the mob's world thread |
+| `mobLevel(ref, store, buffer)` | `int` | 16 | A mob's level (Endless Leveling, RPG Leveling, LevelingCore), 0 when not known. On the mob's world thread |
 | `mobGold(amount, killer, mobLevel)` | `long` | 16 | Mob gold raised by the mob's level, as the admin set it |
 | `mobKilled(killer, mobName, mobLevel)` | | 16 | Tell Core of a kill (elite mob announcements) |
 | `playersAtLevel(level)` | `int` | 16 | Players seen at this level or higher (for town conditions) |
 | `serverClears()` / `serverPrestige()` | `long` | 16 | Dungeons, gates and raids cleared by everyone; everyone's highest prestige added up |
 | `pretty(id)` | `String` | 16 | "dark_knight" becomes "Dark Knight" |
-| `describe()` | `String` | 14 | "Endless Leveling", "RPG Leveling", "MMO Skill Tree", a registered mod's name, or "none" |
+| `describe()` | `String` | 14 | "Endless Leveling", "RPG Leveling", "MMO Skill Tree", "LevelingCore", a registered mod's name, or "none" |
 | `fireLevelUp`, `firePrestige`, `fireDungeonCleared`, `fireGateCleared`, `fireRaidCleared`, `fireRaidStarted` | | 14-16 | For a bridge: tell Core and every listener |
 
 ### `Levels.Leveling` (one leveling mod)
@@ -6881,6 +6955,65 @@ PlayerActions.listen((player, action, amount) -> {
 > **Note:** Levels are read when a player joins, every half minute and after every XP gain; a player who has just
 > joined may have none for a moment. Core pays its own skill-level and achievement rewards (the MMO Skill Tree tab),
 > each level and each achievement once ever.
+
+
+# Fishing mods
+
+Catches from Cozy Tales: Fishing, Anglers' Almanac and Gone Fishing, through one API.
+
+## Catches from fishing mods: `Fishing` (Core, API version 54)
+
+Whichever fishing mod a server runs, Core hears it and tells every catch the same way: **Cozy Tales: Fishing**,
+**Anglers' Almanac** and **Gone Fishing**, found by themselves (nothing of them is shipped; each through its own public
+events). The admin can turn this off in /tempest, General, Fishing mods.
+
+What all of them give (who, which fish, its rarity, fish or trash) is in every catch. What only some give is there when
+the mod has it, and `has(Feature)` says which, so a plugin offers only what can work on that server:
+
+| Feature | From | In the catch |
+|---|---|---|
+| `SIZE` | Cozy Tales | `sizeCm()` |
+| `RATING` | Anglers' Almanac | `performance()` 0 to 100, `rating()` perfect, great, good or fail |
+| `JOURNAL` | Cozy Tales, Anglers' Almanac | `newSpecies()`: the first fish of its kind for this player |
+| `TREASURE` | Cozy Tales, Anglers' Almanac | `kind()` TREASURE, TRASH, MONSTER besides FISH |
+| `WEATHER` | Anglers' Almanac | `get(WEATHER)`, `get(BAIT)`, `get(DEPTH)` |
+| `MISSES` | Anglers' Almanac | the action `fish_missed:` for a fish that got away |
+| `PLACE` | every mod (from the game) | `get(TIME)` dawn, day, dusk, night; `get(MOON)` full, gibbous, half, crescent, new; `get(ZONE)`, `get(REGION)`, `get(BIOME)` |
+
+```java
+if (CoreAPI.runningVersion() >= 54) {
+    Fishing.listen(fish -> {
+        // fish.player(), fish.mod(), fish.itemId(), fish.rarityName(), fish.kind(), fish.sizeCm(), fish.rating(),
+        // fish.get(Fishing.TIME), fish.get(Fishing.MOON), fish.newSpecies()
+    });
+    boolean sizes = Fishing.has(Fishing.Feature.SIZE);   // offer "biggest fish" only where fish have sizes
+}
+```
+
+| Method | Returns | What |
+|---|---|---|
+| `listen(listener)`, `stopListening(listener)` | | Every catch, on the thread the mod reported on (often a world's): keep it quick |
+| `available()`, `mods()` | `boolean`, `List<String>` | A fishing mod is heard and catches are on; the mods by name |
+| `has(feature)`, `features()` | `boolean`, `Set<Feature>` | What the server's mods give |
+| `rarity(name)`, `rating(score)`, `word(text)` | | "Epic" gives 3; 97 gives "perfect"; "Zone 1 Forest" gives "zone_1_forest" |
+
+Every catch is also a player action, so Quests, Pass and any plugin count it without the class (amount 1 unless said):
+
+| Action | When |
+|---|---|
+| `fish_caught:<subject>` | Every catch |
+| `fish_new:<subject>` | The first fish of a kind (mods with a journal) |
+| `fish_size:<subject>` | A catch with a size; the amount is the size in whole cm |
+| `fish_missed:<item id>` | A fish that got away (Anglers' Almanac) |
+
+The subject is the item id, the rarity and the kind, then every detail known as one lower-case word:
+`"Fish_Pike Rare fish perfect night full_moon zone1 emerald_grove forest zone1_rain bait_worm"`. A goal that needs
+all of its words ("Legendary night") finds them there. Tempest Jobs pays its Angler job (and any job set to fishing,
+work `fish`) with bonuses for new kinds, perfect reels and size; Tempest Quests has "Catch fish", "Discover kinds of
+fish", "Catch big fish" and "Reel in perfectly" goals, each offered only while a mod gives what it needs.
+
+> **Note:** Cozy Tales: Fishing needs Hytale 0.8; Anglers' Almanac and Gone Fishing, Hytale 0.7. Gone Fishing's rarity
+> is its fish item's quality.
 
 
 # Quests
@@ -7406,6 +7539,110 @@ Core's stable API is `com.atomictempest.core` (except `Main`) and its `economy`,
 # Changelog
 
 Every release of the Tempest plugins, newest first.
+
+## 2026-12-10
+
+### Core 1.14.0
+
+- Works with LevelingCore as a leveling mod: levels, XP, level-up rewards and XP boosts, classes from ClassesCore and LevelingCore's mob levels. Pick it in /tempest, Leveling.
+- Players can pick their own language for all Tempest plugins with /language (Italian, German, Polish and the rest, even the ones Hytale does not offer). Until they pick, they get the server's language or their game's. Admins can turn it off in /tempest, General.
+- /tempest, the setup wizard, the doctor and the help screens now show in the admin's language (German, Spanish, French, Italian, Polish, Portuguese, Russian); searching /tempest works in that language too. Commands stay English. A switch in /tempest, General turns it off.
+- Map places set to stay off the compass (ATMs, shops, crates, land pins) no longer show on it.
+- Checked on Hytale 0.8 (Update 8), out today.
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### Holograms 1.6.3
+
+- The Holograms settings tab in /tempest is now in all 8 languages.
+- Admin screens (settings, editors, lists) show in the admin's language: German, Spanish, French, Italian, Polish, Portuguese or Russian. Commands stay English.
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### Coins 2.9.2
+
+- The daily calendar no longer opens over other windows or in a fight: it waits until no other mod's page is open and the player has not hit or been hit for 10 seconds (a setting in /tempest; 0 turns the wait off).
+- Admin screens (settings, editors, lists) show in the admin's language: German, Spanish, French, Italian, Polish, Portuguese or Russian. Commands stay English.
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### SlotMachine 1.4.2
+
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### Shop 1.9.4
+
+- Long summaries in admin lists and market rows wrap onto two lines instead of being cut off.
+- Admin screens (settings, editors, lists) show in the admin's language: German, Spanish, French, Italian, Polish, Portuguese or Russian. Commands stay English.
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### Quests 1.9.2
+
+- Works with LevelingCore too (besides Endless Leveling, RPG Leveling and MMO Skill Tree); the Leveling tabs in /tempest are in all 8 languages.
+- Admin screens (settings, editors, lists) show in the admin's language: German, Spanish, French, Italian, Polish, Portuguese or Russian. Commands stay English.
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### Crates 1.9.4
+
+- Admin screens (settings, editors, lists) show in the admin's language: German, Spanish, French, Italian, Polish, Portuguese or Russian. Commands stay English.
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### Coinflip 1.1.1
+
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### Pass 1.6.2
+
+- Works with LevelingCore too (besides Endless Leveling, RPG Leveling and MMO Skill Tree); the Leveling tabs in /tempest are in all 8 languages.
+- Admin screens (settings, editors, lists) show in the admin's language: German, Spanish, French, Italian, Polish, Portuguese or Russian. Commands stay English.
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### Events 1.6.2
+
+- Long summaries in admin lists and market rows wrap onto two lines instead of being cut off.
+- Admin screens (settings, editors, lists) show in the admin's language: German, Spanish, French, Italian, Polish, Portuguese or Russian. Commands stay English.
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### Contracts 1.6.1
+
+- Works with LevelingCore too (besides Endless Leveling, RPG Leveling and MMO Skill Tree); the Leveling tabs in /tempest are in all 8 languages.
+- Admin screens (settings, editors, lists) show in the admin's language: German, Spanish, French, Italian, Polish, Portuguese or Russian. Commands stay English.
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+- "Hold the item you want to sell first" now shows in the player's language.
+
+### Projects 1.6.2
+
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### Town 1.5.1
+
+- Admin screens (settings, editors, lists) show in the admin's language: German, Spanish, French, Italian, Polish, Portuguese or Russian. Commands stay English.
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### Jobs 1.4.1
+
+- Works with LevelingCore too (besides Endless Leveling, RPG Leveling and MMO Skill Tree); the Leveling tabs in /tempest are in all 8 languages.
+- Admin screens (settings, editors, lists) show in the admin's language: German, Spanish, French, Italian, Polish, Portuguese or Russian. Commands stay English.
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### Trade 1.3.2
+
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### Claims 1.7.0
+
+- The claim map does it all: select your own chunks and the red Unclaim button gives them back (two clicks). Giving land back never cuts it in two while new land must touch it: give back the outer chunks first, or a whole part at once.
+- Admins manage spawn and towns from the claim map: pick a server land in the new dropdown, then click free chunks to claim them for it or its chunks to free them (no price, limit or distance). Chunks in a plot a player holds stay. Rules then opens that server land's rules.
+- Land colours: party leaders pick their land's colour on the claim map (14 colours), and admins pick each server land's colour.
+- Pointing at a chunk on the claim map shows whose it is; after claiming or giving back, the land picture under the map updates at once.
+- Every piece of a land gets its own pin on the world map, always on the land itself, with the land's name.
+- The Claims perks and Claims seasons tabs in /tempest open at once: each kind of perk is its own small table ("+ Add a row", an X to take one out), with one item picker for the whole tab.
+- A season place can now give items, coins and a command at once. Your perks and prizes stay as they were.
+- Claim flags stay on the world map and no longer fill the compass. Players see only the nearest free chunks (16 by default). Both are settings in /tempest.
+- The claim page: selected squares and party colours sit exactly on the land picture, selecting stops at the land your party has room for, and Claim is greyed out while it cannot go through.
+- Admin screens (settings, editors, lists) show in the admin's language: German, Spanish, French, Italian, Polish, Portuguese or Russian. Commands stay English.
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### ColoredNames 1.0.2
+
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
 
 ## 2026-12-08
 

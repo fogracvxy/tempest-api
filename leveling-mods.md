@@ -63,11 +63,11 @@ The tabs as a server with both Endless Leveling and MMO Skill Tree shows them; w
 
 #### How leveling works
 
-Tempest reads each player's level from a leveling mod and can pay for it: money for level-ups, commands and items at levels, a bonus on other rewards. Endless Leveling, RPG Leveling and MMO Skill Tree all work, alone or together, and so does any mod that links itself to Tempest. What only one of them has is on its own tab, shown only while it is installed. With several installed, "Leveling mod" picks whose level counts for level-up money, "needs level", the Pass and the board. Every amount starts at 0, which is off.
+Tempest reads each player's level from a leveling mod and can pay for it: money for level-ups, commands and items at levels, a bonus on other rewards. Endless Leveling, RPG Leveling, MMO Skill Tree and LevelingCore (with ClassesCore for classes) all work, alone or together, and so does any mod that links itself to Tempest. What only one of them has is on its own tab, shown only while it is installed. With several installed, "Leveling mod" picks whose level counts for level-up money, "needs level", the Pass and the board. Every amount starts at 0, which is off.
 
 | Setting | What it does | Values |
 |---|---|---|
-| Leveling mod | Whose level counts. Automatic: a linked mod, else Endless Leveling, RPG Leveling, MMO Skill Tree | Automatic, Endless Leveling, RPG Leveling, MMO Skill Tree |
+| Leveling mod | Whose level counts. Automatic: a linked mod, else Endless Leveling, RPG Leveling, MMO Skill Tree, LevelingCore | Automatic, Endless Leveling, RPG Leveling, MMO Skill Tree, LevelingCore |
 
 #### Money for level-ups
 
@@ -110,7 +110,7 @@ What players see, and the "double leveling XP" of Tempest Events, rank perks and
 
 `/tempest` → Leveling extras. Who can change it: `tempest.admin` or `tempest.admin.core`.
 
-More rewards for levels, with any leveling mod (Endless Leveling, RPG Leveling or MMO Skill Tree). Money for level-ups is on the Leveling tab.
+More rewards for levels, with any leveling mod (Endless Leveling, RPG Leveling, MMO Skill Tree or LevelingCore). Money for level-ups is on the Leveling tab.
 
 #### Commands at levels
 
@@ -144,7 +144,7 @@ New characters made only to feed money to a main cannot pay or gamble until they
 
 #### Mob gold by mob level
 
-Tempest Economy's mob gold grows with the mob's level, with a leveling mod that gives mobs levels (Endless Leveling, RPG Leveling). Stronger mobs already have more health and gold follows health, so start low. Nothing changes with a mod without mob levels.
+Tempest Economy's mob gold grows with the mob's level, with a leveling mod that gives mobs levels (Endless Leveling, RPG Leveling, LevelingCore). Stronger mobs already have more health and gold follows health, so start low. Nothing changes with a mod without mob levels.
 
 | Setting | What it does | Values |
 |---|---|---|
@@ -252,7 +252,7 @@ Money when a player earns an MMO Skill Tree achievement, once per achievement. S
 
 #### Pass XP from leveling
 
-Battle pass XP for what players do in the server's leveling mod (Endless Leveling, RPG Leveling or MMO Skill Tree; dungeons, gates and raids only with Endless Leveling). 0 turns one off.
+Battle pass XP for what players do in the server's leveling mod (Endless Leveling, RPG Leveling, MMO Skill Tree or LevelingCore; dungeons, gates and raids only with Endless Leveling). 0 turns one off.
 
 | Setting | What it does | Values |
 |---|---|---|
@@ -270,12 +270,12 @@ Battle pass XP for what players do in the server's leveling mod (Endless Levelin
 
 #### Jobs with a leveling mod
 
-Work gives leveling XP too (Endless Leveling, or MMO Skill Tree in the skill chosen on its tab); with Endless Leveling, stronger mobs also pay hunters more.
+Work gives XP in the server's leveling mod too (with MMO Skill Tree, in the skill chosen on its tab). With a mod that gives mobs levels, stronger mobs pay hunters more.
 
 | Setting | What it does | Values |
 |---|---|---|
-| Leveling XP per job XP | 0.5 gives 5 leveling XP for 10 job XP; 0 is off With Endless Leveling or MMO Skill Tree: work also gives leveling XP, this much for each job XP. 0.5 gives 5 leveling XP for 10 job XP. 0: off. | 0 to 1000 |
-| Hunter pay per mob level (%) | Endless Leveling only: a level 20 mob at 2% pays 40% more; 0 is off With Endless Leveling: a stronger creature pays hunters more, this much for each of its levels. At 2%, a level 20 creature pays 40% more. 0: off. | 0 to 100 |
+| Leveling XP per job XP | 0.5 gives 5 leveling XP for 10 job XP; 0 is off With a leveling mod: work also gives leveling XP, this much for each job XP. 0.5 gives 5 leveling XP for 10 job XP. 0: off. | 0 to 1000 |
+| Hunter pay per mob level (%) | Needs mob levels: a level 20 mob at 2% pays 40% more; 0 is off With a leveling mod that gives creatures levels: a stronger creature pays hunters more, this much for each of its levels. At 2%, a level 20 creature pays 40% more. 0: off. | 0 to 100 |
 
 
 ### PvP leveling
@@ -284,7 +284,7 @@ Work gives leveling XP too (Endless Leveling, or MMO Skill Tree in the skill cho
 
 #### PvP with levels
 
-Levels from the server's leveling mod (Endless Leveling, RPG Leveling or MMO Skill Tree) decide what a PvP kill is worth. Everything here is off at 0.
+Levels from the server's leveling mod (Endless Leveling, RPG Leveling, MMO Skill Tree or LevelingCore) decide what a PvP kill is worth. Everything here is off at 0.
 
 #### Bounties
 

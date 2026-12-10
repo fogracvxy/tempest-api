@@ -23,6 +23,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - -Daily rewards
 - -Money counter
 - -Shared banks
+- -Keys
 - -Crates
 - -Leaderboards
 - -Shop
@@ -200,6 +201,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 **General**
 
+- /keybinds  -Your keys in Controls, and what your own keys run
 - /guide  -This help screen
 - /hud  -Show or hide your money counter; /hud top, left or low moves it
 - /board  -Pick what your board on the right of the screen shows, or hide it
@@ -215,6 +217,17 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 **Events**
 
 - /events  -What is on, what is coming, and the community goal
+
+**Holograms**
+
+- /holo create <name> <text>  -Admins: floating text where you stand; | starts a new line, {placeholders} work
+- /holo edit|move|delete <name>  -Admins: change, move or delete a hologram; /holo lists them
+- /holo copy <name> <new name>  -Admins: a new hologram like another, where you stand
+- /holo create <name> top:<list> [places]  -Admins: a live top list where you stand, such as top:money 5; /holo boards lists them
+- /holo menu  -Admins: a menu of all holograms: teleport to, edit and delete them
+- /holo picture <name> <picture>  -Admins: a picture (PNG, JPG or GIF, animated in Pro) where you stand, facing you
+- /holo download <picture> <link>  -Admins: fetch a picture from an https link for holograms
+- /holo renamepicture <picture> <new name>  -Admins: give a picture a new name; holograms that show it follow
 
 **Jobs**
 
@@ -387,7 +400,8 @@ A reward for every day a player comes back. Players open the calendar with /dail
 | Setting | What it does | Values |
 |---|---|---|
 | Daily rewards | Off: no rewards and no calendar. | On or off |
-| Open the calendar on join | Only when a reward is waiting. | On or off |
+| Open the calendar on join | Only when a reward is waiting. It waits until no other window is open. | On or off |
+| Calm seconds before the calendar opens | Waits until the player has not hit or been hit for this long, so it never opens in a fight. 0: don't wait. | 0 to 300 |
 | Reminder under the coin counter | Shows "Daily reward ready!" | On or off |
 | Painted chest on the last day | The big day of the week shows a treasure chest. Off: its coin, as the other days. | On or off |
 

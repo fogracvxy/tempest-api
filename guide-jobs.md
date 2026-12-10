@@ -123,6 +123,10 @@ Streaks, felled trees and what the server's contracts want pay more.
 | Felled tree: blocks above a log | How far up from a cut log the rest of the tree is looked for. Raise it for very tall trees. | 4 to 64 |
 | Wanted by contracts (%) | With Tempest Contracts: work bringing in an item on the board pays this much more With Tempest Contracts: work that brings in an item wanted on the contract board pays this much more, so players fill contracts by working. | 0 to 1000 |
 | Builder: minutes a block must stand | A builder is paid for a block only when it is still standing this many minutes after it was placed, so placing and breaking blocks over and over pays nothing. | 1 to 120 |
+| Angler: a new kind of fish (%) | Extra pay for the first fish of each kind a player catches (mods with a fish journal); 0 is off With a fishing mod that keeps a fish journal (Cozy Tales: Fishing, Anglers' Almanac): the first fish of each kind a player catches pays this much more. 100 pays double. 0: off. | 0 to 1000 |
+| Angler: a perfect reel (%) | Anglers' Almanac: extra pay for a fish reeled in perfectly; 0 is off Anglers' Almanac scores how well each fish was reeled in. A perfect reel pays an Angler this much more. Shown only while Anglers' Almanac runs. 0: off. | 0 to 1000 |
+| Angler: a great reel (%) | Anglers' Almanac: extra pay for a great reel; 0 is off Anglers' Almanac: a great reel (just below perfect) pays an Angler this much more. 0: off. | 0 to 1000 |
+| Angler: per 10 cm of fish (%) | Cozy Tales: Fishing: bigger fish pay more, at most double; 0 is off Cozy Tales: Fishing gives each fish a size. Every 10 cm pays this much more, at most double: at 5%, a 60 cm fish pays 30% more. Shown only while Cozy Tales runs. 0: off. | 0 to 100 |
 
 #### Mob farms
 
@@ -151,3 +155,4 @@ Pay tables are edited on the /jobs page (EDIT tab).
 | Crafter job | On: players can join the Crafter job and are paid for its work. Off: players do not see it in /jobs, nobody can join it, and those who hold it are not paid for it until it is on again. | On or off |
 | Builder job | On: players can join the Builder job and are paid for its work. Off: players do not see it in /jobs, nobody can join it, and those who hold it are not paid for it until it is on again. | On or off |
 | Explorer job | On: players can join the Explorer job and are paid for its work. Off: players do not see it in /jobs, nobody can join it, and those who hold it are not paid for it until it is on again. | On or off |
+| Angler job | On: players can join the Angler job and are paid for its work. Off: players do not see it in /jobs, nobody can join it, and those who hold it are not paid for it until it is on again. | On or off |

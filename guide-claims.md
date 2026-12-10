@@ -139,7 +139,7 @@ Rules that keep the map tidy.
 
 | Setting | What it does | Values |
 |---|---|---|
-| New land must touch the party's land | The first chunk in a world can be anywhere. | On or off |
+| New land must touch the party's land | The first chunk in a world can be anywhere. Land given back may not split in two. | On or off |
 | Free chunks between two parties | 0 = parties may claim side by side. A party that allied another lets it come close. | 0 to 8 |
 | Add a world where nobody may claim |  | Add a world..., default |
 | Worlds where nobody may claim | World names, with commas. | Text |

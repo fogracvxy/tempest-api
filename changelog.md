@@ -2,6 +2,110 @@
 
 Every release of the Tempest plugins, newest first.
 
+## 2026-12-10
+
+### Core 1.14.0
+
+- Works with LevelingCore as a leveling mod: levels, XP, level-up rewards and XP boosts, classes from ClassesCore and LevelingCore's mob levels. Pick it in /tempest, Leveling.
+- Players can pick their own language for all Tempest plugins with /language (Italian, German, Polish and the rest, even the ones Hytale does not offer). Until they pick, they get the server's language or their game's. Admins can turn it off in /tempest, General.
+- /tempest, the setup wizard, the doctor and the help screens now show in the admin's language (German, Spanish, French, Italian, Polish, Portuguese, Russian); searching /tempest works in that language too. Commands stay English. A switch in /tempest, General turns it off.
+- Map places set to stay off the compass (ATMs, shops, crates, land pins) no longer show on it.
+- Checked on Hytale 0.8 (Update 8), out today.
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### Holograms 1.6.3
+
+- The Holograms settings tab in /tempest is now in all 8 languages.
+- Admin screens (settings, editors, lists) show in the admin's language: German, Spanish, French, Italian, Polish, Portuguese or Russian. Commands stay English.
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### Coins 2.9.2
+
+- The daily calendar no longer opens over other windows or in a fight: it waits until no other mod's page is open and the player has not hit or been hit for 10 seconds (a setting in /tempest; 0 turns the wait off).
+- Admin screens (settings, editors, lists) show in the admin's language: German, Spanish, French, Italian, Polish, Portuguese or Russian. Commands stay English.
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### SlotMachine 1.4.2
+
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### Shop 1.9.4
+
+- Long summaries in admin lists and market rows wrap onto two lines instead of being cut off.
+- Admin screens (settings, editors, lists) show in the admin's language: German, Spanish, French, Italian, Polish, Portuguese or Russian. Commands stay English.
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### Quests 1.9.2
+
+- Works with LevelingCore too (besides Endless Leveling, RPG Leveling and MMO Skill Tree); the Leveling tabs in /tempest are in all 8 languages.
+- Admin screens (settings, editors, lists) show in the admin's language: German, Spanish, French, Italian, Polish, Portuguese or Russian. Commands stay English.
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### Crates 1.9.4
+
+- Admin screens (settings, editors, lists) show in the admin's language: German, Spanish, French, Italian, Polish, Portuguese or Russian. Commands stay English.
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### Coinflip 1.1.1
+
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### Pass 1.6.2
+
+- Works with LevelingCore too (besides Endless Leveling, RPG Leveling and MMO Skill Tree); the Leveling tabs in /tempest are in all 8 languages.
+- Admin screens (settings, editors, lists) show in the admin's language: German, Spanish, French, Italian, Polish, Portuguese or Russian. Commands stay English.
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### Events 1.6.2
+
+- Long summaries in admin lists and market rows wrap onto two lines instead of being cut off.
+- Admin screens (settings, editors, lists) show in the admin's language: German, Spanish, French, Italian, Polish, Portuguese or Russian. Commands stay English.
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### Contracts 1.6.1
+
+- Works with LevelingCore too (besides Endless Leveling, RPG Leveling and MMO Skill Tree); the Leveling tabs in /tempest are in all 8 languages.
+- Admin screens (settings, editors, lists) show in the admin's language: German, Spanish, French, Italian, Polish, Portuguese or Russian. Commands stay English.
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+- "Hold the item you want to sell first" now shows in the player's language.
+
+### Projects 1.6.2
+
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### Town 1.5.1
+
+- Admin screens (settings, editors, lists) show in the admin's language: German, Spanish, French, Italian, Polish, Portuguese or Russian. Commands stay English.
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### Jobs 1.4.1
+
+- Works with LevelingCore too (besides Endless Leveling, RPG Leveling and MMO Skill Tree); the Leveling tabs in /tempest are in all 8 languages.
+- Admin screens (settings, editors, lists) show in the admin's language: German, Spanish, French, Italian, Polish, Portuguese or Russian. Commands stay English.
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### Trade 1.3.2
+
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### Claims 1.7.0
+
+- The claim map does it all: select your own chunks and the red Unclaim button gives them back (two clicks). Giving land back never cuts it in two while new land must touch it: give back the outer chunks first, or a whole part at once.
+- Admins manage spawn and towns from the claim map: pick a server land in the new dropdown, then click free chunks to claim them for it or its chunks to free them (no price, limit or distance). Chunks in a plot a player holds stay. Rules then opens that server land's rules.
+- Land colours: party leaders pick their land's colour on the claim map (14 colours), and admins pick each server land's colour.
+- Pointing at a chunk on the claim map shows whose it is; after claiming or giving back, the land picture under the map updates at once.
+- Every piece of a land gets its own pin on the world map, always on the land itself, with the land's name.
+- The Claims perks and Claims seasons tabs in /tempest open at once: each kind of perk is its own small table ("+ Add a row", an X to take one out), with one item picker for the whole tab.
+- A season place can now give items, coins and a command at once. Your perks and prizes stay as they were.
+- Claim flags stay on the world map and no longer fill the compass. Players see only the nearest free chunks (16 by default). Both are settings in /tempest.
+- The claim page: selected squares and party colours sit exactly on the land picture, selecting stops at the land your party has room for, and Claim is greyed out while it cannot go through.
+- Admin screens (settings, editors, lists) show in the admin's language: German, Spanish, French, Italian, Polish, Portuguese or Russian. Commands stay English.
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
+### ColoredNames 1.0.2
+
+- No more cut-off text in longer languages: labels, buttons and dropdowns shrink to fit, and Edit, Copy, Delete and Log buttons are wider.
+
 ## 2026-12-08
 
 ### Core 1.13.1

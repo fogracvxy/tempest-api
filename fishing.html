@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fishing mods · Tempest plugins docs</title>
+<meta name="description" content="Catches from Cozy Tales: Fishing, Anglers&#x27; Almanac and Gone Fishing, through one API.">
+<meta name="theme-color" content="#F1C40F">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tempest plugins for Hytale">
+<meta property="og:title" content="Fishing mods · Tempest plugins docs">
+<meta property="og:description" content="Catches from Cozy Tales: Fishing, Anglers&#x27; Almanac and Gone Fishing, through one API.">
+<meta property="og:url" content="https://fogracvxy.github.io/tempest-api/fishing.html">
+<meta property="og:image" content="https://fogracvxy.github.io/tempest-api/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="The Tempest plugin suite for Hytale servers">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://fogracvxy.github.io/tempest-api/assets/og-image.jpg">
+<link rel="stylesheet" href="site.css">
+<script src="site.js"></script>
+</head>
+<body>
+<header class="top">
+  <button class="icon-btn menu-btn" id="menu" type="button" aria-label="Menu">&#9776;</button>
+  <a class="brand" href="index.html"><img class="logo" src="assets/icon-192.png" alt="">Tempest Docs</a>
+  <span class="version">Core API 54</span>
+  <div class="search"><input id="q" type="search" placeholder="Search the docs" autocomplete="off" aria-label="Search"><kbd>Ctrl K</kbd><div class="results" id="results"></div></div>
+  <nav class="top-links"><a href="javadoc.html">Javadoc</a><a href="https://discord.gg/Q9PNVCMZXK" target="_blank" rel="noopener">Discord</a><a href="https://www.curseforge.com/hytale/mods/search?search=tempest" target="_blank" rel="noopener">CurseForge</a></nav>
+  <button class="icon-btn" id="theme" type="button" aria-label="Light or dark">&#9680;</button>
+</header>
+<div class="layout">
+  <aside class="side"><h4>Welcome</h4><a href="index.html">Introduction</a><a href="plugins.html">Plugins and downloads</a><a href="update-8.html">Hytale Update 8</a><h4>Server guide</h4><a href="server-guide.html">Server guide</a><a href="players.html">For players</a><a href="help.html">Help and problems</a><a href="guide-commands.html">All commands and permissions</a><a href="guide-core.html">Core</a><a href="guide-economy.html">Economy (Coins)</a><a href="guide-holograms.html">Holograms</a><a href="guide-shop.html">Shop</a><a href="guide-crates.html">Crates</a><a href="guide-quests.html">Quests</a><a href="guide-pass.html">Battle pass</a><a href="guide-events.html">Events</a><a href="guide-contracts.html">Contracts and bounties</a><a href="guide-projects.html">Town projects</a><a href="guide-town.html">Town</a><a href="guide-jobs.html">Jobs</a><a href="guide-trade.html">Trade</a><a href="guide-claims.html">Claims</a><a href="claims-howto.html">Claims: spawn and limits</a><a href="guide-colorednames.html">Coloured names</a><a href="guide-slots.html">Slot machines</a><a href="guide-lottery.html">Lottery</a><a href="guide-coinflip.html">Coinflip</a><a href="leveling-mods.html">Leveling mods</a><a href="skill-icons.html">Your own skill icons</a><a href="economies.html">Economies</a><a href="switching.html">Switching to Tempest</a><h4>Saving and networks</h4><a href="saving-and-backups.html"><span class="badge">NEW</span>Saving and backups</a><a href="networks.html"><span class="badge">NEW</span>Database and server networks</a><a href="big-servers.html"><span class="badge">NEW</span>Big servers</a><h4>Developers: start here</h4><a href="quick-start.html">Quick start</a><a href="link-your-mod.html">Link your mod to Tempest</a><a href="setup.html">Setting up a plugin</a><a href="versions.html">API versions</a><h4>Core API</h4><a href="money.html">Money</a><a href="actions.html">Player actions</a><a href="settings.html">Settings and menus</a><a href="hud.html">Boards, HUD and placeholders</a><a href="rewards.html">Rewards, mail and boosts</a><a href="claims.html">Land claims and renown</a><a href="world.html">Map, hub, town and demand</a><a href="safety.html">Safety and helpers</a><a href="storage.html"><span class="badge">NEW</span>Databases and networks</a><h4>Leveling and skills API</h4><a href="levels.html">Player levels</a><a href="skills.html">Skills (MMO Skill Tree)</a><a href="fishing.html" class="here">Fishing mods</a><h4>Plugin APIs</h4><a href="quests.html">Quests</a><a href="crates.html">Crates</a><a href="holograms.html">Holograms</a><a href="coinflip.html">Coinflip</a><a href="jobs.html">Jobs</a><a href="projects.html">Town projects</a><a href="pass.html">Battle pass</a><a href="colorednames.html">Name colours</a><a href="games.html">Lottery, slots and shop</a><h4>More</h4><a href="integrations.html">Integrations</a><a href="content.html">Content mods (JSON)</a><a href="rules.html">Rules of thumb</a><h4>Reference</h4><a href="javadoc.html">Javadoc</a><a href="changelog.html">Changelog</a></aside>
+  <main>
+    <div class="crumbs">Leveling and skills API</div>
+    <h1>Fishing mods</h1>
+    <p class="lead">Catches from Cozy Tales: Fishing, Anglers&#x27; Almanac and Gone Fishing, through one API.</p>
+    <article>
+<h2 id="catches-from-fishing-mods-fishing"><a class="anchor" href="#catches-from-fishing-mods-fishing" aria-label="Link to this section">#</a>Catches from fishing mods: <code>Fishing</code> <span class="since" title="Core API version 54">API 54+</span></h2>
+<p>Whichever fishing mod a server runs, Core hears it and tells every catch the same way: <strong>Cozy Tales: Fishing</strong>, <strong>Anglers' Almanac</strong> and <strong>Gone Fishing</strong>, found by themselves (nothing of them is shipped; each through its own public events). The admin can turn this off in /tempest, General, Fishing mods.</p>
+<p>What all of them give (who, which fish, its rarity, fish or trash) is in every catch. What only some give is there when the mod has it, and <code>has(Feature)</code> says which, so a plugin offers only what can work on that server:</p>
+<div class="table"><table><thead><tr><th>Feature</th><th>From</th><th>In the catch</th></tr></thead><tbody><tr><td><code>SIZE</code></td><td>Cozy Tales</td><td><code>sizeCm()</code></td></tr><tr><td><code>RATING</code></td><td>Anglers' Almanac</td><td><code>performance()</code> 0 to 100, <code>rating()</code> perfect, great, good or fail</td></tr><tr><td><code>JOURNAL</code></td><td>Cozy Tales, Anglers' Almanac</td><td><code>newSpecies()</code>: the first fish of its kind for this player</td></tr><tr><td><code>TREASURE</code></td><td>Cozy Tales, Anglers' Almanac</td><td><code>kind()</code> TREASURE, TRASH, MONSTER besides FISH</td></tr><tr><td><code>WEATHER</code></td><td>Anglers' Almanac</td><td><code>get(WEATHER)</code>, <code>get(BAIT)</code>, <code>get(DEPTH)</code></td></tr><tr><td><code>MISSES</code></td><td>Anglers' Almanac</td><td>the action <code>fish_missed:</code> for a fish that got away</td></tr><tr><td><code>PLACE</code></td><td>every mod (from the game)</td><td><code>get(TIME)</code> dawn, day, dusk, night; <code>get(MOON)</code> full, gibbous, half, crescent, new; <code>get(ZONE)</code>, <code>get(REGION)</code>, <code>get(BIOME)</code></td></tr></tbody></table></div>
+<div class="code"><div class="code-bar"><span>java</span><button class="copy" type="button">Copy</button></div><pre><code class="lang-java">if (CoreAPI.runningVersion() &gt;= 54) {
+    Fishing.listen(fish -&gt; {
+        // fish.player(), fish.mod(), fish.itemId(), fish.rarityName(), fish.kind(), fish.sizeCm(), fish.rating(),
+        // fish.get(Fishing.TIME), fish.get(Fishing.MOON), fish.newSpecies()
+    });
+    boolean sizes = Fishing.has(Fishing.Feature.SIZE);   // offer "biggest fish" only where fish have sizes
+}</code></pre></div>
+<div class="table"><table><thead><tr><th>Method</th><th>Returns</th><th>What</th></tr></thead><tbody><tr><td><code>listen(listener)</code>, <code>stopListening(listener)</code></td><td></td><td>Every catch, on the thread the mod reported on (often a world's): keep it quick</td></tr><tr><td><code>available()</code>, <code>mods()</code></td><td><code>boolean</code>, <code>List&lt;String&gt;</code></td><td>A fishing mod is heard and catches are on; the mods by name</td></tr><tr><td><code>has(feature)</code>, <code>features()</code></td><td><code>boolean</code>, <code>Set&lt;Feature&gt;</code></td><td>What the server's mods give</td></tr><tr><td><code>rarity(name)</code>, <code>rating(score)</code>, <code>word(text)</code></td><td></td><td>"Epic" gives 3; 97 gives "perfect"; "Zone 1 Forest" gives "zone_1_forest"</td></tr></tbody></table></div>
+<p>Every catch is also a player action, so Quests, Pass and any plugin count it without the class (amount 1 unless said):</p>
+<div class="table"><table><thead><tr><th>Action</th><th>When</th></tr></thead><tbody><tr><td><code>fish_caught:&lt;subject&gt;</code></td><td>Every catch</td></tr><tr><td><code>fish_new:&lt;subject&gt;</code></td><td>The first fish of a kind (mods with a journal)</td></tr><tr><td><code>fish_size:&lt;subject&gt;</code></td><td>A catch with a size; the amount is the size in whole cm</td></tr><tr><td><code>fish_missed:&lt;item id&gt;</code></td><td>A fish that got away (Anglers' Almanac)</td></tr></tbody></table></div>
+<p>The subject is the item id, the rarity and the kind, then every detail known as one lower-case word: <code>"Fish_Pike Rare fish perfect night full_moon zone1 emerald_grove forest zone1_rain bait_worm"</code>. A goal that needs all of its words ("Legendary night") finds them there. Tempest Jobs pays its Angler job (and any job set to fishing, work <code>fish</code>) with bonuses for new kinds, perfect reels and size; Tempest Quests has "Catch fish", "Discover kinds of fish", "Catch big fish" and "Reel in perfectly" goals, each offered only while a mod gives what it needs.</p>
+<div class="callout note"><div class="callout-title">Note</div><p>Cozy Tales: Fishing needs Hytale 0.8; Anglers' Almanac and Gone Fishing, Hytale 0.7. Gone Fishing's rarity is its fish item's quality.</p></div>
+    </article>
+    <nav class="pager"><a class="prev" href="skills.html"><small>Previous</small>Skills (MMO Skill Tree)</a><a class="next" href="quests.html"><small>Next</small>Quests</a></nav>
+    <footer class="foot">Tempest plugins for Hytale by AtomicTempest. Not made or endorsed by Hypixel Studios. · <a href="fishing.md">This page as Markdown</a> · <a href="llms.txt">llms.txt</a></footer>
+  </main>
+  <aside class="toc"><h5>On this page</h5><a href="#catches-from-fishing-mods-fishing">Catches from fishing mods: Fishing</a></aside>
+</div>
+</body>
+</html>

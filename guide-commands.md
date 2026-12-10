@@ -20,6 +20,7 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/keybinds clear` | Everyone | Takes the command off one of your own keys |
 | `/keybinds list` | Everyone | Lists the keys in chat |
 | `/keybinds set` | Everyone | Puts a command on one of your own keys |
+| `/language` | Everyone | Pick the language of this server's menus and messages |
 | `/mail` (/mailbox) | Everyone | Open your mailbox: rewards and items kept for you |
 | `/partyhud` (/pframes) | Everyone | Show or hide your party frames (/partyhud move, left, right, compact, self...) |
 | `/partyhud compact` | Everyone | Pick the style of your party frames |
@@ -91,6 +92,26 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/leaderboards` (/leaderboard, /ranks) | Everyone | The richest players, biggest winners and best traders |
 | `/pay` | Everyone | Send money from your wallet to another player |
 | `/wallet` (/balance, /bal) | Everyone | Open your wallet: balance, coins, payments and history |
+
+## Holograms
+
+| Command | Who can use it | What it does |
+|---|---|---|
+| `/holo` (/hologram, /holograms) | `holograms.admin` | Floating text: list, create, edit, move or delete holograms |
+| `/holo boards` (/tops) | `holograms.admin` | List the top lists a hologram can show |
+| `/holo clicktest` | `holograms.admin` | Put up three click boxes to test the F prompt |
+| `/holo copy` | `holograms.admin` | Copy a hologram to where you stand |
+| `/holo create` | `holograms.admin` | Make a hologram where you stand |
+| `/holo delete` (/remove) | `holograms.admin` | Delete a hologram |
+| `/holo deletepicture` | `holograms.admin` | Delete a picture no hologram shows |
+| `/holo download` (/fetch) | `holograms.admin` | Fetch a picture from an https link |
+| `/holo edit` | `holograms.admin` | Change a hologram's text |
+| `/holo menu` (/gui) | `holograms.admin` | Open the hologram menu: teleport to, edit and delete holograms |
+| `/holo move` | `holograms.admin` | Move a hologram to where you stand |
+| `/holo picture` (/image) | `holograms.admin` | Show a picture where you stand |
+| `/holo pictures` (/images) | `holograms.admin` | List the pictures holograms can show |
+| `/holo renamepicture` | `holograms.admin` | Give a picture a new name (holograms that show it follow) |
+| `/holo stats` | `holograms.admin` | Show how holograms are doing: pieces, sendings, drawing time |
 
 ## Shop
 

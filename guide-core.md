@@ -16,6 +16,19 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - It is shown, in the "top" position.
 - /hud hides or shows it. /hud top, /hud left and /hud low move it.
 
+### Keys
+
+- This server adds keys to the game's Settings, Controls. None of them comes with a key bound, so nothing clashes with the game's own: click one there, then press the key you want.
+
+**Tempest keys**
+
+- Tempest menu: opens /guide
+- Ping for your party: look at a block and press it, and your party sees where you mean
+
+**Your own keys**
+
+- You have 3 keys of your own in Controls ("My key 1"...). Choose what each one runs in /keybinds.
+
 
 ## Commands
 
@@ -33,6 +46,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 | `/keybinds clear` | Everyone | Takes the command off one of your own keys |
 | `/keybinds list` | Everyone | Lists the keys in chat |
 | `/keybinds set` | Everyone | Puts a command on one of your own keys |
+| `/language` | Everyone | Pick the language of this server's menus and messages |
 | `/mail` (/mailbox) | Everyone | Open your mailbox: rewards and items kept for you |
 | `/partyhud` (/pframes) | Everyone | Show or hide your party frames (/partyhud move, left, right, compact, self...) |
 | `/partyhud compact` | Everyone | Pick the style of your party frames |
@@ -127,7 +141,7 @@ The look of every Tempest menu, for every player.
 | Your own: background | With "Your own colours": laid over each menu. | A colour |
 | Menu skin | The painted buttons, tabs and panels of every Tempest menu. A new skin shows after a restart. Your own skin: a folder in universe/mods/atomictempest/skins with pictures named as in Core's Skin folder (Button@2x.png...). A picture it does not have stays gold. | Tempest gold, Frostbite, Dark crimson |
 | Painted icons | Painted pictures on this menu's tabs and buttons, and on an empty mailbox or map list. Off: game items, as before. | On or off |
-| Menu key | "Tempest menu" in the game's Controls: each player binds it to a key of their own, then presses it instead of typing a command. Needs Hytale Update 8; this server is older, so there is no key yet. Hytale 0.8 lets servers add keys to the game's Controls. Tempest's come without a key, so they never clash with the game's own: each player picks one. Off: pressing it does nothing (the key still shows in Controls until a restart without Tempest). | On or off |
+| Menu key | "Tempest menu" in the game's Controls: each player binds it to a key of their own, then presses it instead of typing a command. Players pick the key in Settings, Controls. Hytale 0.8 lets servers add keys to the game's Controls. Tempest's come without a key, so they never clash with the game's own: each player picks one. Off: pressing it does nothing (the key still shows in Controls until a restart without Tempest). | On or off |
 | Menu key opens | The command the key runs for the player, without the /. guide: the help screen with every Tempest menu. | Text |
 
 #### Keys in Controls
@@ -168,11 +182,21 @@ Admins test the server as a normal player sees it: player shops, pages, commands
 
 #### Language
 
-Players see these plugins in the language their game is set to. Hytale does not offer German, Italian or Polish yet: pick one language here and every player gets the plugins in it.
+Players see these plugins in the language their game is set to. Hytale does not offer German, Italian or Polish yet: pick one language here and every player gets the plugins in it. Players can still pick their own with /language.
 
 | Setting | What it does | Values |
 |---|---|---|
 | Language | Or the language of each player's game. | Each player's own, English, Deutsch, Español, Français, Italiano, Polski, Português (Brasil), Русский |
+| Players pick their own language | With /language. Until they pick, they get the language above. | On or off |
+| Admin screens in the admin's language | /tempest, the setup wizard, the doctor and the help screens. Commands stay English. Off: all English. | On or off |
+
+#### Fishing mods
+
+Catches from Cozy Tales: Fishing, Anglers' Almanac and Gone Fishing, whichever this server runs: Jobs pays fishers, Quests counts fish, and every Tempest plugin can use them.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Count catches from fishing mods |  | On or off |
 
 #### Games of chance
 
@@ -312,7 +336,7 @@ Give a rank a perk's permission in your ranks plugin (LuckPerms, or Hytale's own
 | Sell bonus (%) | Players with this perk get this much more when they sell to the shop. A sale never pays more than the item costs to buy, so it cannot be turned into a money loop. | 0 to 1000 |
 | Payment fee cut (%) | 100 = this rank pays no fee when paying other players. | 0 to 100 |
 | Pass XP (%) | Tempest Pass, Pro edition: more pass XP for this rank. | 0 to 1000 |
-| Leveling XP (%) | More XP in the leveling mod (Endless Leveling, RPG Leveling, MMO Skill Tree) for this rank. Adds to the Leveling XP boost, with events and boosters, up to the highest boost set on the Leveling tab. Does nothing without a leveling mod. | 0 to 1000 |
+| Leveling XP (%) | More XP in the leveling mod (Endless Leveling, RPG Leveling, MMO Skill Tree, LevelingCore) for this rank. Adds to the Leveling XP boost, with events and boosters, up to the highest boost set on the Leveling tab. Does nothing without a leveling mod. | 0 to 1000 |
 | Perk 2 | Name | Text |
 | Permission | The permission that gives this perk, such as tempest.perk.vip. Give it to a rank in your ranks plugin (LuckPerms or Hytale's own permissions). Empty: this perk is off. A player with several perks gets the best of each bonus. | Text |
 | Daily rewards | Bonus (%) | 0 to 1000 |
@@ -321,7 +345,7 @@ Give a rank a perk's permission in your ranks plugin (LuckPerms, or Hytale's own
 | Sell bonus (%) | Players with this perk get this much more when they sell to the shop. A sale never pays more than the item costs to buy, so it cannot be turned into a money loop. | 0 to 1000 |
 | Payment fee cut (%) | 100 = this rank pays no fee when paying other players. | 0 to 100 |
 | Pass XP (%) | Tempest Pass, Pro edition: more pass XP for this rank. | 0 to 1000 |
-| Leveling XP (%) | More XP in the leveling mod (Endless Leveling, RPG Leveling, MMO Skill Tree) for this rank. Adds to the Leveling XP boost, with events and boosters, up to the highest boost set on the Leveling tab. Does nothing without a leveling mod. | 0 to 1000 |
+| Leveling XP (%) | More XP in the leveling mod (Endless Leveling, RPG Leveling, MMO Skill Tree, LevelingCore) for this rank. Adds to the Leveling XP boost, with events and boosters, up to the highest boost set on the Leveling tab. Does nothing without a leveling mod. | 0 to 1000 |
 | Perk 3 | Name | Text |
 | Permission | The permission that gives this perk, such as tempest.perk.vip. Give it to a rank in your ranks plugin (LuckPerms or Hytale's own permissions). Empty: this perk is off. A player with several perks gets the best of each bonus. | Text |
 | Daily rewards | Bonus (%) | 0 to 1000 |
@@ -330,7 +354,7 @@ Give a rank a perk's permission in your ranks plugin (LuckPerms, or Hytale's own
 | Sell bonus (%) | Players with this perk get this much more when they sell to the shop. A sale never pays more than the item costs to buy, so it cannot be turned into a money loop. | 0 to 1000 |
 | Payment fee cut (%) | 100 = this rank pays no fee when paying other players. | 0 to 100 |
 | Pass XP (%) | Tempest Pass, Pro edition: more pass XP for this rank. | 0 to 1000 |
-| Leveling XP (%) | More XP in the leveling mod (Endless Leveling, RPG Leveling, MMO Skill Tree) for this rank. Adds to the Leveling XP boost, with events and boosters, up to the highest boost set on the Leveling tab. Does nothing without a leveling mod. | 0 to 1000 |
+| Leveling XP (%) | More XP in the leveling mod (Endless Leveling, RPG Leveling, MMO Skill Tree, LevelingCore) for this rank. Adds to the Leveling XP boost, with events and boosters, up to the highest boost set on the Leveling tab. Does nothing without a leveling mod. | 0 to 1000 |
 | Perk 4 | Name | Text |
 | Permission | The permission that gives this perk, such as tempest.perk.vip. Give it to a rank in your ranks plugin (LuckPerms or Hytale's own permissions). Empty: this perk is off. A player with several perks gets the best of each bonus. | Text |
 | Daily rewards | Bonus (%) | 0 to 1000 |
@@ -339,7 +363,7 @@ Give a rank a perk's permission in your ranks plugin (LuckPerms, or Hytale's own
 | Sell bonus (%) | Players with this perk get this much more when they sell to the shop. A sale never pays more than the item costs to buy, so it cannot be turned into a money loop. | 0 to 1000 |
 | Payment fee cut (%) | 100 = this rank pays no fee when paying other players. | 0 to 100 |
 | Pass XP (%) | Tempest Pass, Pro edition: more pass XP for this rank. | 0 to 1000 |
-| Leveling XP (%) | More XP in the leveling mod (Endless Leveling, RPG Leveling, MMO Skill Tree) for this rank. Adds to the Leveling XP boost, with events and boosters, up to the highest boost set on the Leveling tab. Does nothing without a leveling mod. | 0 to 1000 |
+| Leveling XP (%) | More XP in the leveling mod (Endless Leveling, RPG Leveling, MMO Skill Tree, LevelingCore) for this rank. Adds to the Leveling XP boost, with events and boosters, up to the highest boost set on the Leveling tab. Does nothing without a leveling mod. | 0 to 1000 |
 
 
 ### Custom items

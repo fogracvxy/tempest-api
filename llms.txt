@@ -62,6 +62,7 @@
 ## Leveling and skills API
 - [Player levels](levels.md): Levels from Endless Leveling or MMO Skill Tree, through one API.
 - [Skills (MMO Skill Tree)](skills.md): Skill levels, skill XP, achievements, quests and NPC talks.
+- [Fishing mods](fishing.md): Catches from Cozy Tales: Fishing, Anglers' Almanac and Gone Fishing, through one API.
 
 ## Plugin APIs
 - [Quests](quests.md): Your own kinds of goals, goals shipped with your mod, progress and custom triggers.

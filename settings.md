@@ -137,6 +137,10 @@ String text = Lang.text(language, Message.translation("server.mymod.hud.bounty")
 The admin can pick one language for everyone (`/tempest` → General → Language), for languages Hytale does not offer
 yet (German, Italian, Polish). That only covers keys under the Tempest plugins' own prefixes.
 
+Players can also pick their own language with `/language` (unless the admin turned that off): their pick wins over the
+admin's. When one player picks, `Lang.onPlayerLanguageChanged(player -> ...)` runs with that player only, to resend
+your own texts to them (API 53; unregister with `Lang.removePlayerListener` in `shutdown()`).
+
 
 ## The help screen: `HelpTopics`
 

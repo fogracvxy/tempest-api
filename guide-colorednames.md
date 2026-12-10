@@ -39,7 +39,7 @@ Players' names in a colour, in chat and over their heads. Players pick theirs in
 |---|---|---|
 | ColoredNames is on | Off: every name has the game's own colour again; what players have is kept. | On or off |
 | Colour names in chat | Only the game's own chat line; another chat mod's format is left as it is. | On or off |
-| Colour the name over players' heads | Needs Hytale Update 8; this server is older, so only chat is coloured. | On or off |
+| Colour the name over players' heads | Everyone near sees it. | On or off |
 | Who may have a name colour | Admins can also stop one player: /names admin block <player> - 0. | Everyone, Only with colorednames.use |
 | Players may buy colours | In /names, for each colour's price. The coins leave the economy. | On or off |
 

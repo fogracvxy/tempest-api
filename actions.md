@@ -85,6 +85,10 @@ PlayerActions.listen((player, action, amount) -> {
 | `mmo_achievement:<id>` (`Skills.ACHIEVEMENT`, API 19) | Core, with MMO Skill Tree | An achievement unlocked | 1 |
 | `mmo_quest:<id>` (`Skills.QUEST`, API 19) | Core, with MMO Skill Tree | One of its quests finished | 1 |
 | `npc_talk:<character id> <aliases>` (`Skills.NPC_TALK`, API 19) | Core, with MMO Skill Tree | A credited conversation with a character | 1 |
+| `fish_caught:<item id> <Rarity> <kind> ...` (`Fishing.CAUGHT`, API 54) | Core, with a fishing mod | A catch: fish, trash, treasure or a monster, then its details (reel rating, time of day, moon, zone, biome, weather, bait) | 1 |
+| `fish_new:<item id> <Rarity> <kind>` (`Fishing.DISCOVERED`, API 54) | Core, with a fishing mod | The first fish of a species the player ever caught | 1 |
+| `fish_size:<item id> <Rarity> <kind> ...` (`Fishing.SIZED`, API 54) | Core, with Cozy Tales: Fishing | A catch with a size | The size in whole cm |
+| `fish_missed:<item id>` (`Fishing.MISSED`, API 54) | Core, with Anglers' Almanac | A fish that got away | 1 |
 
 > **Tip:** Your own plugin can report actions too: `PlayerActions.fire(player, "mymod_dragon_slain", 1)`. Use a
 > prefix of your own so names never clash; Tempest Quests' custom triggers can count them.
