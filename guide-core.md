@@ -36,6 +36,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 |---|---|---|
 | `/board` (/sidebar) | Everyone | Pick what your board on the right of the screen shows, or hide it |
 | `/booster` | `tempest.boosters` | Give a player a booster for a while (admins, crate and vote rewards) |
+| `/fishlog` | Everyone | Open your fishing log: your catches and the server's records |
 | `/guide` (/serverhelp) | Everyone | How the server's shop, crates, quests and money work |
 | `/hud` (/coinhud) | Everyone | Show or hide your money counter (/hud top, left or low moves it) |
 | `/hud left` | Everyone | Money counter in the top left corner |
@@ -189,6 +190,7 @@ Players see these plugins in the language their game is set to. Hytale does not 
 | Language | Or the language of each player's game. | Each player's own, English, Deutsch, Español, Français, Italiano, Polski, Português (Brasil), Русский |
 | Players pick their own language | With /language. Until they pick, they get the language above. | On or off |
 | Admin screens in the admin's language | /tempest, the setup wizard, the doctor and the help screens. Commands stay English. Off: all English. | On or off |
+| Players' heads on pages | Each player's head, drawn from their own skin, next to their name in lists, parties and /names. | On or off |
 
 #### Fishing mods
 
@@ -197,6 +199,14 @@ Catches from Cozy Tales: Fishing, Anglers' Almanac and Gone Fishing, whichever t
 | Setting | What it does | Values |
 |---|---|---|
 | Count catches from fishing mods |  | On or off |
+| Cozy Tales: Fishing | Count its catches. Off: Tempest ignores this mod, the others still count. | On or off |
+| Anglers' Almanac | Count its catches. Off: Tempest ignores this mod, the others still count. | On or off |
+| Gone Fishing | Count its catches. Off: Tempest ignores this mod, the others still count. | On or off |
+| Other fishing mods | Mods that connect themselves to Tempest. | On or off |
+| Fishing log | Every player's catches and the server's records, with leaderboards. | On or off |
+| Fishing log command | Without the slash; empty for none. Never fish, which fishing mods use. After a restart. | Text |
+| Announce new fishing records | Tells everyone when someone beats the biggest fish of a kind. | On or off |
+| Tell players about new fish | A chat line for a new kind of fish and for a personal best. | On or off |
 
 #### Games of chance
 

@@ -9,7 +9,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 ### Server events
 
 - Server events make things better for a while: more gold from monsters and ores, bigger rewards, more battle pass XP, better shop prices.
-- Next: Monster Hunt. /events shows when.
+- Next: Gold Rush. /events shows when.
 
 **How events work**
 
@@ -51,6 +51,18 @@ Server events boost the Tempest plugins for a while. Make and schedule them in /
 |---|---|---|
 | Events are on | Off: nothing starts, and a running event stops boosting and counting. | On or off |
 | Painted icons | On: the example events, the goal and the server fund show painted pictures on /events, and the best three players get gold, silver and bronze medals; a quiet town square when no event is planned. An event of your own shows its item. Off: items and #1, #2, #3. | On or off |
+
+#### Fishing tournaments
+
+Events with a fishing goal: most fish, rarest catches or the biggest fish. Pick the goal in /events, Manage.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Points for a common fish | For the rarest-catch goal. | 0 to 1000000 |
+| Points for an uncommon fish |  | 0 to 1000000 |
+| Points for a rare fish |  | 0 to 1000000 |
+| Points for an epic fish |  | 0 to 1000000 |
+| Points for a legendary fish |  | 0 to 1000000 |
 
 #### Telling players
 

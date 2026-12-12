@@ -28,7 +28,7 @@
 - [Trade](guide-trade.md): Safe trades between players.
 - [Claims](guide-claims.md): Land claims for parties: protection, the claim page and map, taxes and upkeep.
 - [Claims: spawn, land limits and protection](claims-howto.md): Protect spawn and towns with server land, give parties more land or none at all, and keep explosions and monsters out.
-- [Coloured names](guide-colorednames.md): Names in colour in chat and over heads: free, rank, bought and reward colours.
+- [Coloured names](guide-colorednames.md): Names in colour, prefixes, titles, nicknames and chat styles, in chat and over heads.
 - [Slot machines](guide-slots.md)
 - [Lottery](guide-lottery.md)
 - [Coinflip](guide-coinflip.md)

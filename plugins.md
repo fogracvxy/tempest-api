@@ -37,7 +37,7 @@ holograms...): they never break what a server already has. Core, Economy and eve
 | Tempest Claims | Land claims for parties: protection, the claim page and map, taxes and upkeep | Free | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-claims) |
 | Tempest Trade | Safe trades between two players, with a countdown | Free | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-trade) |
 | Tempest Holograms | Floating text, top lists, pictures and statues | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-holograms) |
-| Tempest ColoredNames | Names in colour, in chat and over heads (Hytale Update 8): free, rank, bought and reward colours | Free and Pro | Coming with the next release |
+| Tempest ColoredNames | Names in colour, prefixes, titles, nicknames and chat styles, in chat and over heads (Hytale Update 8); Pro adds rainbow names and auras | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-colorednames) |
 | Tempest Slots | Slot machines with a jackpot | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-slots) |
 | Tempest Lottery | A server lottery with tickets and a growing pot | Free | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-lottery) |
 | Tempest Coinflip | Coinflip rooms between players | Free | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-coinflip) |

@@ -36,7 +36,7 @@ Core's `Claims` hides which.
 Every API class has a version constant that goes up when something is added. Everything in these APIs is safe to call
 from any thread unless it says otherwise.
 
-**Javadoc:** [Coinflip 1.1.0](javadoc/coinflip/) · [Coins 2.9.1](javadoc/coins/) · [Colorednames 1.0.1](javadoc/colorednames/) · [Core 1.13.1](javadoc/core/) · [Holograms 1.6.2](javadoc/holograms/) · [Jobs 1.4.0](javadoc/jobs/) · [Lottery 1.1.5](javadoc/lottery/) · [Pass 1.6.1](javadoc/pass/) · [Projects 1.6.1](javadoc/projects/) · [Quests 1.9.1](javadoc/quests/) · [Shop 1.9.3](javadoc/shop/) · [SlotMachine 1.4.1](javadoc/slotmachine/)
+**Javadoc:** [Coinflip 1.1.1](javadoc/coinflip/) · [Coins 2.9.2](javadoc/coins/) · [Colorednames 1.1.0](javadoc/colorednames/) · [Core 1.16.0](javadoc/core/) · [Holograms 1.6.3](javadoc/holograms/) · [Jobs 1.5.0](javadoc/jobs/) · [Lottery 1.1.5](javadoc/lottery/) · [Pass 1.6.2](javadoc/pass/) · [Projects 1.6.2](javadoc/projects/) · [Quests 1.10.0](javadoc/quests/) · [Shop 1.9.4](javadoc/shop/) · [SlotMachine 1.4.2](javadoc/slotmachine/)
 
 **Jars:** from the plugins' CurseForge pages; compile against them with `compileOnly`. **Questions and help:** [Discord](https://discord.gg/Q9PNVCMZXK)
 
@@ -80,7 +80,7 @@ holograms...): they never break what a server already has. Core, Economy and eve
 | Tempest Claims | Land claims for parties: protection, the claim page and map, taxes and upkeep | Free | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-claims) |
 | Tempest Trade | Safe trades between two players, with a countdown | Free | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-trade) |
 | Tempest Holograms | Floating text, top lists, pictures and statues | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-holograms) |
-| Tempest ColoredNames | Names in colour, in chat and over heads (Hytale Update 8): free, rank, bought and reward colours | Free and Pro | Coming with the next release |
+| Tempest ColoredNames | Names in colour, prefixes, titles, nicknames and chat styles, in chat and over heads (Hytale Update 8); Pro adds rainbow names and auras | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-colorednames) |
 | Tempest Slots | Slot machines with a jackpot | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-slots) |
 | Tempest Lottery | A server lottery with tickets and a growing pot | Free | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-lottery) |
 | Tempest Coinflip | Coinflip rooms between players | Free | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-coinflip) |
@@ -147,6 +147,18 @@ commas ("spawn, home") for commands you want to keep off keys.
 Players' names in a colour **in chat and over their heads**. `/names` shows your name as each colour card would draw
 it, and one button uses or buys it.
 
+New in ColoredNames 1.1.0:
+
+- **A new `/names`:** your own head, name tag and chat on one page, with tabs for Colours, Prefixes, Titles, Style,
+  Chat, Auras (Pro) and Nickname. Your head shows with Tempest Core 1.16 or newer.
+- **Prefixes** like [VIP] and **titles** like "Steve · The Brave", in chat and each on its own line over the head. Free,
+  a rank's, bought or given, or the player's own text if you allow it.
+- **Bold and italic names, chat text in a colour or style, and nicknames.**
+- **Pro:** auras around the player (sparkles, stars, hearts or a glow) in their name's colour, prefixes and titles that
+  move, items earned by playing, and limited items sold only between two dates.
+
+How colours work:
+
 - Colours for everyone, for ranks (permissions), to buy with in-game coins, or given as rewards from Crates, the Pass,
   Quests, Events or the Shop: `names admin give {player} <colour> <days>`.
 - The game's own 11 name colours to start with. Add, change or remove colours in **/tempest → ColoredNames**: each row
@@ -160,6 +172,8 @@ it, and one button uses or buys it.
   switch is in /tempest.
 - **Gift a colour:** type a player's name under the colour and pay its price (`/names gift <player> <colour>`); their
   name takes it at once, with a message saying who sent it.
+- **Everything can be a prize:** `names admin give {player} prefix:vip 30` or `title:dragonslayer 0` works like a
+  colour.
 - With Pro, fades and a rainbow.
 - A name tag over a head holds one colour: a fade moves from its first colour to its second and back there, and the
   rainbow moves through every colour. In chat both are drawn letter by letter.
@@ -426,6 +440,7 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 |---|---|---|
 | `/board` (/sidebar) | Everyone | Pick what your board on the right of the screen shows, or hide it |
 | `/booster` | `tempest.boosters` | Give a player a booster for a while (admins, crate and vote rewards) |
+| `/fishlog` | Everyone | Open your fishing log: your catches and the server's records |
 | `/guide` (/serverhelp) | Everyone | How the server's shop, crates, quests and money work |
 | `/hud` (/coinhud) | Everyone | Show or hide your money counter (/hud top, left or low moves it) |
 | `/hud left` | Everyone | Money counter in the top left corner |
@@ -730,8 +745,11 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/names` (/colorednames, /namecolor) | Everyone | Pick the colour of your name |
 | `/names admin` | `tempest.admin.colorednames` | Give, take or block a player's name colour (admins) |
 | `/names buy` | Everyone | Buy a name colour |
+| `/names chatcolor` | Everyone | Colour of your chat text, like #D8E6F0, or off |
 | `/names custom` | Everyone | Use your own colour, like #56BDEC |
 | `/names gift` | Everyone | Buy a name colour for another player |
+| `/names nick` | Everyone | Your nickname, or off |
+| `/names style` | Everyone | Bold or italic name: bold, italic, bolditalic or off |
 | `/names try` | Everyone | Try a name colour for a moment before buying it |
 | `/names use` | Everyone | Show a name colour you have (or off) |
 
@@ -802,6 +820,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 |---|---|---|
 | `/board` (/sidebar) | Everyone | Pick what your board on the right of the screen shows, or hide it |
 | `/booster` | `tempest.boosters` | Give a player a booster for a while (admins, crate and vote rewards) |
+| `/fishlog` | Everyone | Open your fishing log: your catches and the server's records |
 | `/guide` (/serverhelp) | Everyone | How the server's shop, crates, quests and money work |
 | `/hud` (/coinhud) | Everyone | Show or hide your money counter (/hud top, left or low moves it) |
 | `/hud left` | Everyone | Money counter in the top left corner |
@@ -955,6 +974,7 @@ Players see these plugins in the language their game is set to. Hytale does not 
 | Language | Or the language of each player's game. | Each player's own, English, Deutsch, Español, Français, Italiano, Polski, Português (Brasil), Русский |
 | Players pick their own language | With /language. Until they pick, they get the language above. | On or off |
 | Admin screens in the admin's language | /tempest, the setup wizard, the doctor and the help screens. Commands stay English. Off: all English. | On or off |
+| Players' heads on pages | Each player's head, drawn from their own skin, next to their name in lists, parties and /names. | On or off |
 
 #### Fishing mods
 
@@ -963,6 +983,14 @@ Catches from Cozy Tales: Fishing, Anglers' Almanac and Gone Fishing, whichever t
 | Setting | What it does | Values |
 |---|---|---|
 | Count catches from fishing mods |  | On or off |
+| Cozy Tales: Fishing | Count its catches. Off: Tempest ignores this mod, the others still count. | On or off |
+| Anglers' Almanac | Count its catches. Off: Tempest ignores this mod, the others still count. | On or off |
+| Gone Fishing | Count its catches. Off: Tempest ignores this mod, the others still count. | On or off |
+| Other fishing mods | Mods that connect themselves to Tempest. | On or off |
+| Fishing log | Every player's catches and the server's records, with leaderboards. | On or off |
+| Fishing log command | Without the slash; empty for none. Never fish, which fishing mods use. After a restart. | Text |
+| Announce new fishing records | Tells everyone when someone beats the biggest fish of a kind. | On or off |
+| Tell players about new fish | A chat line for a new kind of fish and for a personal best. | On or off |
 
 #### Games of chance
 
@@ -1581,6 +1609,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - /mail  -Your mailbox: rewards that did not fit or came while you were away
 - /info  (or /rules, /serverinfo)  -The server's rules and info, from the admins
 - /places  -Places on the world map, nearest first; pick what your map shows
+- /fishlog  -Your fishing log: every fish you caught and the server's records
 
 **Crates**
 
@@ -2545,7 +2574,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 ### Server events
 
 - Server events make things better for a while: more gold from monsters and ores, bigger rewards, more battle pass XP, better shop prices.
-- Next: Monster Hunt. /events shows when.
+- Next: Gold Rush. /events shows when.
 
 **How events work**
 
@@ -2587,6 +2616,18 @@ Server events boost the Tempest plugins for a while. Make and schedule them in /
 |---|---|---|
 | Events are on | Off: nothing starts, and a running event stops boosting and counting. | On or off |
 | Painted icons | On: the example events, the goal and the server fund show painted pictures on /events, and the best three players get gold, silver and bronze medals; a quiet town square when no event is planned. An event of your own shows its item. Off: items and #1, #2, #3. | On or off |
+
+#### Fishing tournaments
+
+Events with a fishing goal: most fish, rarest catches or the biggest fish. Pick the goal in /events, Manage.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Points for a common fish | For the rarest-catch goal. | 0 to 1000000 |
+| Points for an uncommon fish |  | 0 to 1000000 |
+| Points for a rare fish |  | 0 to 1000000 |
+| Points for an epic fish |  | 0 to 1000000 |
+| Points for a legendary fish |  | 0 to 1000000 |
 
 #### Telling players
 
@@ -3968,7 +4009,7 @@ party, the area or a plot (title, chat or off in `/tempest`).
 
 # Coloured names
 
-Names in colour in chat and over heads: free, rank, bought and reward colours.
+Names in colour, prefixes, titles, nicknames and chat styles, in chat and over heads.
 
 ## What players read in /guide
 
@@ -3987,8 +4028,11 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 | `/names` (/colorednames, /namecolor) | Everyone | Pick the colour of your name |
 | `/names admin` | `tempest.admin.colorednames` | Give, take or block a player's name colour (admins) |
 | `/names buy` | Everyone | Buy a name colour |
+| `/names chatcolor` | Everyone | Colour of your chat text, like #D8E6F0, or off |
 | `/names custom` | Everyone | Use your own colour, like #56BDEC |
 | `/names gift` | Everyone | Buy a name colour for another player |
+| `/names nick` | Everyone | Your nickname, or off |
+| `/names style` | Everyone | Bold or italic name: bold, italic, bolditalic or off |
 | `/names try` | Everyone | Try a name colour for a moment before buying it |
 | `/names use` | Everyone | Show a name colour you have (or off) |
 
@@ -4047,6 +4091,83 @@ Free: everyone may use it. Price 0: only as a rank's or a reward. Give one with 
 | Setting | What it does | Values |
 |---|---|---|
 | Name colours | Days: how long a bought colour lasts, 0 for good. Renaming a colour takes it from the players who had it. The first 11 are the game's own name colours. | Text |
+
+#### Prefixes
+
+A prefix like [VIP] in front of the name, in chat and over the head. Players pick theirs in the Prefixes tab of /names. Give one with /names admin give <player> prefix:<name> <days>. A rank gets one with colorednames.prefix.<name in lower case, no spaces>, or all with colorednames.prefix.*.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Prefixes are on | Off: no prefixes anywhere; what players have is kept. | On or off |
+| Frame around prefixes | For every prefix, in chat and over the head. | [VIP], «VIP», {VIP}, (VIP), <VIP>, \|VIP\|, ¤VIP¤, ×VIP×, VIP |
+| Prefix over the head too | The name over the head starts with it, in the name's colour. | On or off |
+| Prefix on its own line | Over the head: [VIP] in its own colour above the name. Off: in front of the name, in the name's colour. | On or off |
+| Height of the prefix line | Blocks over the feet. Raise it if the line covers the name. | 1.5 to 4 |
+| Their own prefix | Players type their own prefix and pick its colour. Permission colorednames.prefix.custom, or bought, or a reward (prefix:custom). | Off, Permission, bought or reward, Everyone |
+| Price for an own prefix | Unlocks it; changing the text or colour later is free. 0: not for sale. | 0 to 100000000 |
+| Days an own prefix lasts | 0: for good. | 0 to 3650 |
+| Longest own prefix | Letters. The words not allowed in nicknames, and the prefixes in the table below, are refused (except for staff). | 1 to 16 |
+| Prefixes | At most 16 letters, without brackets. Free: everyone may use it. Price 0: only as a rank's or a reward. Days: how long a bought prefix lasts, 0 for good. Fade to (a second colour it moves to) and Rainbow work in the Pro edition. | Text |
+
+#### Name styles and chat colour
+
+Bold or italic names in chat, and a colour for the player's chat text. Players pick them in the Style tab of /names.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Bold and italic names | With a permission: colorednames.styles, or bought, or a reward (/names admin give <player> styles <days>). | Off, Permission, bought or reward, Everyone |
+| Price for name styles | Unlocks bold, italic and both. 0: not for sale. | 0 to 100000000 |
+| Days name styles last | 0: for good. | 0 to 3650 |
+| Chat text colour | The words players write, in a colour they pick. Permission colorednames.chatcolor, or bought, or a reward (chatcolor). | Off, Permission, bought or reward, Everyone |
+| Price for a chat colour | 0: not for sale. The brightness and staff colour rules above apply too. | 0 to 100000000 |
+| Days a chat colour lasts | 0: for good. | 0 to 3650 |
+
+#### Nicknames
+
+A name shown instead of the account name, in chat and over the head. Players set it in the Nickname tab of /names.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Nicknames | Permission colorednames.nick, or bought, or a reward (/names admin give <player> nick <days>). | Off, Permission, bought or reward, Everyone |
+| Price for a nickname | Unlocks setting one; changing it later is free. 0: not for sale. | 0 to 100000000 |
+| Days a nickname lasts | 0: for good. | 0 to 3650 |
+| Shortest nickname | Letters. | 1 to 24 |
+| Longest nickname | Letters. Only A-Z, 0-9, _ and single spaces. | 1 to 24 |
+| A ~ in front of nicknames | ~Shadow instead of Shadow, so everyone knows it is not the account name. | On or off |
+| Words not allowed in nicknames | Commas between. A nickname containing one is refused, except with colorednames.staff. Other players' names are always refused. | Text |
+
+#### Card rarity
+
+The frame of each card on /names comes from its price. Free is common; only as a rank's or a reward is legendary.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Rare from (price) | A blue frame. | 1 to 100000000 |
+| Epic from (price) | A purple frame. | 1 to 100000000 |
+| Legendary from (price) | A gold frame. | 1 to 100000000 |
+
+#### Titles
+
+A title after the name, like Steve · The Brave, in chat and over the head. Players pick theirs in the Titles tab of /names. Give one with /names admin give <player> title:<name> <days>, from any reward (Jobs, Quests, Pass). A rank gets one with colorednames.title.<name in lower case, no spaces>, or all with colorednames.title.*.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Titles are on | Off: no titles anywhere; what players have is kept. | On or off |
+| Sign between name and title | In chat. Over the head the title has a line of its own. | Steve · Title, Steve - Title, Steve \| Title, Steve, Title, Steve » Title, Steve Title |
+| Title over the head too | On a line of its own above the prefix (Hytale 0.8), or after the name. | On or off |
+| Their own title | Players type their own title and pick its colour. Permission colorednames.title.custom, or bought, or a reward (title:custom). | Off, Permission, bought or reward, Everyone |
+| Price for an own title | Unlocks it; changing the text or colour later is free. 0: not for sale. | 0 to 100000000 |
+| Days an own title lasts | 0: for good. | 0 to 3650 |
+| Longest own title | Letters. The words not allowed in nicknames, and the titles in the table below, are refused (except for staff). | 1 to 24 |
+| Titles | At most 24 letters. Free: everyone may use it. Price 0: only as a rank's or a reward. Days: how long a bought title lasts, 0 for good. Fade to (a second colour it moves to) and Rainbow work in the Pro edition. | Text |
+
+#### Join and leave
+
+The lines when a player joins or leaves a world.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Join and leave lines in the player's look | [VIP] ~Stormy · The Brave has joined Default: their prefix, colour, nickname and title. Off: the game's own line. | On or off |
 
 #### Pro edition
 
@@ -4158,7 +4279,7 @@ Players crouch and press F on a machine (or type /slotbet) to choose their bet.
 
 #### Free edition
 
-The Pro edition adds: machine themes (Medieval, Pirate, Frost, Dragon, Arcane).
+The Pro edition adds: machine themes (Medieval, Pirate, Frost, Dragon, Arcane, Jungle).
 
 
 ### Slot Prizes
@@ -5799,6 +5920,8 @@ code in a class of its own.
 | 39 | `PlayerHealth.activeMinutes` and `firstDay`: minutes really played and each player's first day (player health, /tempest players; the rewards for playing) |
 | 40 | `storage.Storage` and `Storage.Target`: files or a MySQL or MariaDB database (/tempest, Saving), connections to it, a connection test |
 | 50 | `TableRows.Column.color(name)`: a table column whose cells are colour pickers, kept as "#RRGGBB"; a new row starts white (ColoredNames' colours). `Column.isColor()` |
+| 56 | `PlayerHeads`: a player's head as a picture drawn from their skin, for an AssetImage on any page or HUD (`path(viewer, uuid)`, `has`, `on`, `NONE`) |
+| 55 | `FishLog`: every player's catches and the server's fishing records (`of`, `records`, `record`, `serverKinds`, `listen`), its page `ui.FishLogPage`; `Fishing.connect(mod, features)`: any fishing mod tells Tempest its catches (`Connection.caught`, `missed`, `close`) |
 | 54 | `Fishing`: catches from any fishing mod the server runs (Cozy Tales: Fishing, Anglers' Almanac, Gone Fishing), heard the same way: `listen`, `available`, `mods`, `Catch` (item, rarity, kind, size, new species), also as the player actions `fish_caught:` and `fish_new:` |
 | 53 | `Lang.onPlayerLanguageChanged(listener)` and `Lang.removePlayerListener(listener)`: one player picked their own language (/language), to resend a plugin's texts to that player only |
 | 52 | `Setting.checked(check)`: one more check of a setting's value after its own, returning why it is refused or null, such as a table's command column that Core's Rewards must accept (Claims' perk tables) |
@@ -6961,7 +7084,7 @@ PlayerActions.listen((player, action, amount) -> {
 
 Catches from Cozy Tales: Fishing, Anglers' Almanac and Gone Fishing, through one API.
 
-## Catches from fishing mods: `Fishing` (Core, API version 54)
+## Catches from fishing mods: `Fishing` (Core, API version 54; your own mod and the log 55)
 
 Whichever fishing mod a server runs, Core hears it and tells every catch the same way: **Cozy Tales: Fishing**,
 **Anglers' Almanac** and **Gone Fishing**, found by themselves (nothing of them is shipped; each through its own public
@@ -7014,6 +7137,64 @@ fish", "Catch big fish" and "Reel in perfectly" goals, each offered only while a
 
 > **Note:** Cozy Tales: Fishing needs Hytale 0.8; Anglers' Almanac and Gone Fishing, Hytale 0.7. Gone Fishing's rarity
 > is its fish item's quality.
+
+### Your own fishing mod: `Fishing.connect` (API version 55)
+
+A fishing mod Core does not know connects itself and tells Core its catches. Every Tempest plugin then counts them
+like the mods above: Jobs pays Anglers, Quests counts goals, Events runs fishing tournaments, and the fishing log keeps
+them. Admins see your mod in /tempest, General, Fishing mods, and can turn its catches off there. Leave out the time and
+place and Core adds them from the game when you report on the player's world thread.
+
+```java
+Fishing.Connection fishing = CoreAPI.runningVersion() >= 55
+        ? Fishing.connect("My Fishing Mod", EnumSet.of(Fishing.Feature.SIZE, Fishing.Feature.JOURNAL)) : null;
+// When a fish bites (rarity 0 Common to 4 Legendary):
+fishing.caught(new Fishing.Catch(uuid, "My Fishing Mod", "Fish_Salmon_Item", 1, Fishing.Kind.FISH, 63.5, isNewSpecies));
+fishing.missed(uuid, "Fish_Salmon_Item");   // a fish that got away
+fishing.close();                             // in your plugin's shutdown()
+```
+
+### Players' heads as pictures: `PlayerHeads` (Core, API version 56)
+
+Each player's head, drawn from their own skin when they join and kept on disk, so leaderboards show offline players'
+heads too. Put the path in an `AssetImage`; Core sends the picture to the viewer the first time.
+
+```java
+if (CoreAPI.runningVersion() >= 56) {   // in a class Main reaches only after this check
+    String head = PlayerHeads.on() ? PlayerHeads.path(viewer, member) : null;   // NONE (the map's player icon) until drawn
+    cmd.set("#Row #Head.Visible", head != null);
+    if (head != null) cmd.set("#Row #Head.AssetPath", head);
+}
+```
+
+### Every player's catches: `FishLog` (Core, API version 55)
+
+Core keeps a fishing log from every mod at once: for each player the catches, fish, trash, treasure, monsters, perfect
+reels and fish that got away, and for each kind of fish how many, the biggest and when the first was caught; for the
+server the record (biggest fish) of each kind. Players open it with `/fishlog` (the admin can rename the command or
+have none: never `/fish`, which fishing mods use) and the hub's sign. Core adds the leaderboards "Anglers", "Fish
+collectors" and "Biggest fish" (only with a mod that gives sizes; Holograms boards show them too), the placeholders
+`{fish_caught}`, `{fish_kinds}` and `{fish_biggest}`, and announces a beaten record in chat.
+
+```java
+if (CoreAPI.runningVersion() >= 55) {
+    FishLog.Book book = FishLog.of(uuid);        // never null
+    long kinds = book.kinds();
+    FishLog.Species pike = book.of("Fish_Pike_Item");   // null when never caught
+    FishLog.Record record = FishLog.record("Fish_Pike_Item");   // the server's biggest, or null
+    FishLog.listen((now, before) -> { /* a record fell; before is null for the first with a size */ });
+    player.getPageManager().openCustomPage(ref, store, new com.atomictempest.core.ui.FishLogPage(playerRef));
+}
+```
+
+| Method | Returns | What |
+|---|---|---|
+| `on()` | `boolean` | The admin keeps the log |
+| `of(uuid)` | `Book` | `caught()`, `fish()`, `trash()`, `treasure()`, `monsters()`, `perfect()`, `missed()`, `species()`, `kinds()`, `biggest()`, `of(itemId)` |
+| `records()`, `record(itemId)` | `List<Record>`, `Record` | The biggest fish of each kind: `itemId()`, `sizeCm()`, `holder()`, `name()`, `at()`, `mod()` |
+| `serverKinds()` | `List<ServerKind>` | Every kind caught here, how many in all and who caught the most |
+| `listen(listener)`, `stopListening(listener)` | | A record fell |
+| `itemName(id)`, `cm(size)` | `Message`, `String` | A fish's name in the reader's language; "54.5" |
 
 
 # Quests
@@ -7387,7 +7568,7 @@ Give, check and take back name colours from any mod.
 ## Name colours: `ColoredNamesAPI` (ColoredNames plugin)
 
 Draw players' coloured names, let players try, buy or gift a colour with the server's own rules, give colours as
-rewards, and hear when any of it happens (`ColoredNamesAPI.API_VERSION`, 1). Declare `"AtomicTempest:ColoredNames": "*"`
+rewards, and hear when any of it happens (`ColoredNamesAPI.API_VERSION`, 2). Declare `"AtomicTempest:ColoredNames": "*"`
 under OptionalDependencies and check `ColoredNamesAPI.isAvailable()`.
 
 ```java
@@ -7398,6 +7579,9 @@ ColoredNamesAPI.Result r = ColoredNamesAPI.tryOn(player, "red");    // 60 s on t
 player.sendMessage(r.message());                     // the answer in the player's language; r.ok(), r.key() ("try.wait")
 ColoredNamesAPI.buy(player, "red");  ColoredNamesAPI.gift(giver, "Alex", "red");
 ColoredNamesAPI.give(uuid, "legendarygold", 7);      // a reward: 7 days (0: for good); returns when it ends, -1 unknown
+ColoredNamesAPI.reward(uuid, "title:dragonslayer", 0);  // API 2: anything /names admin give takes: a colour, "prefix:vip",
+                                                     // "prefix:custom", "title:<id>", "title:custom", "styles", "chatcolor", "nick"; Pro: "aura", "aura:hearts"
+ColoredNamesAPI.rewards();                           // API 2: every name reward() takes on this server, for an editor's list
 ColoredNamesAPI.trying(uuid);  ColoredNamesAPI.nextTryIn(uuid);  ColoredNamesAPI.triesLeftToday(uuid);
 ColoredNamesAPI.open(player);                        // /names
 ColoredNamesAPI.addListener(new ColoredNamesAPI.Listener() {      // removeListener in your shutdown()
@@ -7410,6 +7594,9 @@ Tries, gifts and purchases keep every switch and limit the admin set in /tempest
 tries, tries a day, switching during a try, seconds between gifts): nothing here gets around them. ColoredNames also
 reports `colorednames_buy`, `colorednames_gift` (amount: the price) and `colorednames_try` through Core's
 `PlayerActions`, so quests and the battle pass can count them.
+
+Without code, any plugin's command reward gives the same: `names admin give {player} title:dragonslayer 0` (Quests,
+the battle pass, crate prizes, job level rewards and Core's level rewards run command rewards as the console).
 
 
 # Lottery, slots and shop
@@ -7520,18 +7707,18 @@ Every class and method of each plugin's API.
 
 The javadoc lists every public class and method of each plugin's API, for the newest version published here:
 
-- [Coinflip 1.1.0](javadoc/coinflip/)
-- [Coins 2.9.1](javadoc/coins/)
-- [Colorednames 1.0.1](javadoc/colorednames/)
-- [Core 1.13.1](javadoc/core/)
-- [Holograms 1.6.2](javadoc/holograms/)
-- [Jobs 1.4.0](javadoc/jobs/)
+- [Coinflip 1.1.1](javadoc/coinflip/)
+- [Coins 2.9.2](javadoc/coins/)
+- [Colorednames 1.1.0](javadoc/colorednames/)
+- [Core 1.16.0](javadoc/core/)
+- [Holograms 1.6.3](javadoc/holograms/)
+- [Jobs 1.5.0](javadoc/jobs/)
 - [Lottery 1.1.5](javadoc/lottery/)
-- [Pass 1.6.1](javadoc/pass/)
-- [Projects 1.6.1](javadoc/projects/)
-- [Quests 1.9.1](javadoc/quests/)
-- [Shop 1.9.3](javadoc/shop/)
-- [SlotMachine 1.4.1](javadoc/slotmachine/)
+- [Pass 1.6.2](javadoc/pass/)
+- [Projects 1.6.2](javadoc/projects/)
+- [Quests 1.10.0](javadoc/quests/)
+- [Shop 1.9.4](javadoc/shop/)
+- [SlotMachine 1.4.2](javadoc/slotmachine/)
 
 Core's stable API is `com.atomictempest.core` (except `Main`) and its `economy`, `help` and `settings` packages; each other plugin's is its `api` package.
 
@@ -7539,6 +7726,49 @@ Core's stable API is `com.atomictempest.core` (except `Main`) and its `economy`,
 # Changelog
 
 Every release of the Tempest plugins, newest first.
+
+## 2026-12-12
+
+### Core 1.16.0
+
+- Players' heads, drawn from their own skin, in the party frames. A switch in /tempest turns them off.
+- Deleting one of Tempest's save files now removes its backups too, so old data does not come back.
+
+### ColoredNames 1.1.0
+
+- A new /names: your own head, name tag and chat on one page, with tabs for Colours, Prefixes, Titles, Style, Chat, Auras and Nickname, and cards framed by rarity. Your head shows with Tempest Core 1.16 or newer.
+- Prefixes like [VIP] in chat and on their own line over the head (Hytale 0.8): free, a rank's, bought or given.
+- Titles after the name ("Steve · The Brave"), on a line of their own over the head.
+- Players can write their own prefix and title and pick its colour, if you allow it.
+- Bold and italic names, a colour and style for chat text, and nicknames.
+- Join and leave lines in the player's own look.
+- Colours, prefixes, titles, styles, nicknames and auras can all be given as prizes.
+- Pro: auras around the player (sparkles, stars, hearts, glow) in their name's colour.
+- Pro: prefixes and titles that fade or move through the rainbow.
+- Pro: items earned by playing, with progress on the card, and limited items sold only between two dates.
+
+## 2026-12-11
+
+### Core 1.15.0
+
+- Works with fishing mods: Cozy Tales: Fishing, Anglers' Almanac and Gone Fishing. Every catch reaches all Tempest plugins, and other mods can use them too. A switch in /tempest, General.
+- Each mod's own details come along: fish sizes (Cozy Tales), how well a fish was reeled in, the weather and the bait (Anglers' Almanac), and for every mod the time of day, the moon, the zone and the biome. Settings and goals that need one show only while a mod gives it.
+- New fishing log, /fishlog: every kind of fish a player caught, their biggest and their first, and the server's records. Leaderboards for catches, kinds found and the biggest fish, and a chat line when a record is beaten. The command can be renamed or turned off; it never takes another mod's command.
+- Each fishing mod can be turned off on its own, and any other fishing mod can connect to Tempest through Core's API.
+
+### Quests 1.10.0
+
+- New goals with a fishing mod: "Catch fish", "Discover kinds of fish", "Catch big fish" (Cozy Tales) and "Reel in perfectly" (Anglers' Almanac). A goal can ask for several things at once: "Legendary night", "full_moon rain", a rarity, a fish, treasure, a zone or a biome.
+
+### Events 1.7.0
+
+- Fishing tournaments: three new goals with a fishing mod: most fish, rarest catches (points for each rarity, in /tempest) and the biggest fish, where the best three are the three biggest single fish. A filter picks which catches count: a fish, "rare", "night", "full_moon", "rain"...
+- A ready-made Fishing Tournament event is added once a fishing mod runs.
+
+### Jobs 1.5.0
+
+- New Angler job: paid for every catch from a fishing mod, more for rarer fish, double for the first fish of each kind; trash pays nothing. Switch it on in /jobs, EDIT. Any job can be set to fishing too.
+- Angler bonuses for a perfect or great reel (Anglers' Almanac) and for big fish (Cozy Tales), each a setting. Without a fishing mod, fishing jobs stay hidden from players.
 
 ## 2026-12-10
 

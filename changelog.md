@@ -2,6 +2,49 @@
 
 Every release of the Tempest plugins, newest first.
 
+## 2026-12-12
+
+### Core 1.16.0
+
+- Players' heads, drawn from their own skin, in the party frames. A switch in /tempest turns them off.
+- Deleting one of Tempest's save files now removes its backups too, so old data does not come back.
+
+### ColoredNames 1.1.0
+
+- A new /names: your own head, name tag and chat on one page, with tabs for Colours, Prefixes, Titles, Style, Chat, Auras and Nickname, and cards framed by rarity. Your head shows with Tempest Core 1.16 or newer.
+- Prefixes like [VIP] in chat and on their own line over the head (Hytale 0.8): free, a rank's, bought or given.
+- Titles after the name ("Steve · The Brave"), on a line of their own over the head.
+- Players can write their own prefix and title and pick its colour, if you allow it.
+- Bold and italic names, a colour and style for chat text, and nicknames.
+- Join and leave lines in the player's own look.
+- Colours, prefixes, titles, styles, nicknames and auras can all be given as prizes.
+- Pro: auras around the player (sparkles, stars, hearts, glow) in their name's colour.
+- Pro: prefixes and titles that fade or move through the rainbow.
+- Pro: items earned by playing, with progress on the card, and limited items sold only between two dates.
+
+## 2026-12-11
+
+### Core 1.15.0
+
+- Works with fishing mods: Cozy Tales: Fishing, Anglers' Almanac and Gone Fishing. Every catch reaches all Tempest plugins, and other mods can use them too. A switch in /tempest, General.
+- Each mod's own details come along: fish sizes (Cozy Tales), how well a fish was reeled in, the weather and the bait (Anglers' Almanac), and for every mod the time of day, the moon, the zone and the biome. Settings and goals that need one show only while a mod gives it.
+- New fishing log, /fishlog: every kind of fish a player caught, their biggest and their first, and the server's records. Leaderboards for catches, kinds found and the biggest fish, and a chat line when a record is beaten. The command can be renamed or turned off; it never takes another mod's command.
+- Each fishing mod can be turned off on its own, and any other fishing mod can connect to Tempest through Core's API.
+
+### Quests 1.10.0
+
+- New goals with a fishing mod: "Catch fish", "Discover kinds of fish", "Catch big fish" (Cozy Tales) and "Reel in perfectly" (Anglers' Almanac). A goal can ask for several things at once: "Legendary night", "full_moon rain", a rarity, a fish, treasure, a zone or a biome.
+
+### Events 1.7.0
+
+- Fishing tournaments: three new goals with a fishing mod: most fish, rarest catches (points for each rarity, in /tempest) and the biggest fish, where the best three are the three biggest single fish. A filter picks which catches count: a fish, "rare", "night", "full_moon", "rain"...
+- A ready-made Fishing Tournament event is added once a fishing mod runs.
+
+### Jobs 1.5.0
+
+- New Angler job: paid for every catch from a fishing mod, more for rarer fish, double for the first fish of each kind; trash pays nothing. Switch it on in /jobs, EDIT. Any job can be set to fishing too.
+- Angler bonuses for a perfect or great reel (Anglers' Almanac) and for big fish (Cozy Tales), each a setting. Without a fishing mod, fishing jobs stay hidden from players.
+
 ## 2026-12-10
 
 ### Core 1.14.0

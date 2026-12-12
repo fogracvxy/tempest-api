@@ -36,6 +36,6 @@ Core's `Claims` hides which.
 Every API class has a version constant that goes up when something is added. Everything in these APIs is safe to call
 from any thread unless it says otherwise.
 
-**Javadoc:** [Coinflip 1.1.0](javadoc/coinflip/) · [Coins 2.9.1](javadoc/coins/) · [Colorednames 1.0.1](javadoc/colorednames/) · [Core 1.13.1](javadoc/core/) · [Holograms 1.6.2](javadoc/holograms/) · [Jobs 1.4.0](javadoc/jobs/) · [Lottery 1.1.5](javadoc/lottery/) · [Pass 1.6.1](javadoc/pass/) · [Projects 1.6.1](javadoc/projects/) · [Quests 1.9.1](javadoc/quests/) · [Shop 1.9.3](javadoc/shop/) · [SlotMachine 1.4.1](javadoc/slotmachine/)
+**Javadoc:** [Coinflip 1.1.1](javadoc/coinflip/) · [Coins 2.9.2](javadoc/coins/) · [Colorednames 1.1.0](javadoc/colorednames/) · [Core 1.16.0](javadoc/core/) · [Holograms 1.6.3](javadoc/holograms/) · [Jobs 1.5.0](javadoc/jobs/) · [Lottery 1.1.5](javadoc/lottery/) · [Pass 1.6.2](javadoc/pass/) · [Projects 1.6.2](javadoc/projects/) · [Quests 1.10.0](javadoc/quests/) · [Shop 1.9.4](javadoc/shop/) · [SlotMachine 1.4.2](javadoc/slotmachine/)
 
 **Jars:** from the plugins' CurseForge pages; compile against them with `compileOnly`. **Questions and help:** [Discord](https://discord.gg/Q9PNVCMZXK)

@@ -10,6 +10,7 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 |---|---|---|
 | `/board` (/sidebar) | Everyone | Pick what your board on the right of the screen shows, or hide it |
 | `/booster` | `tempest.boosters` | Give a player a booster for a while (admins, crate and vote rewards) |
+| `/fishlog` | Everyone | Open your fishing log: your catches and the server's records |
 | `/guide` (/serverhelp) | Everyone | How the server's shop, crates, quests and money work |
 | `/hud` (/coinhud) | Everyone | Show or hide your money counter (/hud top, left or low moves it) |
 | `/hud left` | Everyone | Money counter in the top left corner |
@@ -314,8 +315,11 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/names` (/colorednames, /namecolor) | Everyone | Pick the colour of your name |
 | `/names admin` | `tempest.admin.colorednames` | Give, take or block a player's name colour (admins) |
 | `/names buy` | Everyone | Buy a name colour |
+| `/names chatcolor` | Everyone | Colour of your chat text, like #D8E6F0, or off |
 | `/names custom` | Everyone | Use your own colour, like #56BDEC |
 | `/names gift` | Everyone | Buy a name colour for another player |
+| `/names nick` | Everyone | Your nickname, or off |
+| `/names style` | Everyone | Bold or italic name: bold, italic, bolditalic or off |
 | `/names try` | Everyone | Try a name colour for a moment before buying it |
 | `/names use` | Everyone | Show a name colour you have (or off) |
 

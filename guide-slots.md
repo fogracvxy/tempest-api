@@ -103,7 +103,7 @@ Players crouch and press F on a machine (or type /slotbet) to choose their bet.
 
 #### Free edition
 
-The Pro edition adds: machine themes (Medieval, Pirate, Frost, Dragon, Arcane).
+The Pro edition adds: machine themes (Medieval, Pirate, Frost, Dragon, Arcane, Jungle).
 
 
 ### Slot Prizes

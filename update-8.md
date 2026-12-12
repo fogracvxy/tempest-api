@@ -56,6 +56,18 @@ commas ("spawn, home") for commands you want to keep off keys.
 Players' names in a colour **in chat and over their heads**. `/names` shows your name as each colour card would draw
 it, and one button uses or buys it.
 
+New in ColoredNames 1.1.0:
+
+- **A new `/names`:** your own head, name tag and chat on one page, with tabs for Colours, Prefixes, Titles, Style,
+  Chat, Auras (Pro) and Nickname. Your head shows with Tempest Core 1.16 or newer.
+- **Prefixes** like [VIP] and **titles** like "Steve · The Brave", in chat and each on its own line over the head. Free,
+  a rank's, bought or given, or the player's own text if you allow it.
+- **Bold and italic names, chat text in a colour or style, and nicknames.**
+- **Pro:** auras around the player (sparkles, stars, hearts or a glow) in their name's colour, prefixes and titles that
+  move, items earned by playing, and limited items sold only between two dates.
+
+How colours work:
+
 - Colours for everyone, for ranks (permissions), to buy with in-game coins, or given as rewards from Crates, the Pass,
   Quests, Events or the Shop: `names admin give {player} <colour> <days>`.
 - The game's own 11 name colours to start with. Add, change or remove colours in **/tempest → ColoredNames**: each row
@@ -69,6 +81,8 @@ it, and one button uses or buys it.
   switch is in /tempest.
 - **Gift a colour:** type a player's name under the colour and pay its price (`/names gift <player> <colour>`); their
   name takes it at once, with a message saying who sent it.
+- **Everything can be a prize:** `names admin give {player} prefix:vip 30` or `title:dragonslayer 0` works like a
+  colour.
 - With Pro, fades and a rainbow.
 - A name tag over a head holds one colour: a fade moves from its first colour to its second and back there, and the
   rainbow moves through every colour. In chat both are drawn letter by letter.

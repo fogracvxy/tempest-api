@@ -51,6 +51,8 @@ code in a class of its own.
 | 39 | `PlayerHealth.activeMinutes` and `firstDay`: minutes really played and each player's first day (player health, /tempest players; the rewards for playing) |
 | 40 | `storage.Storage` and `Storage.Target`: files or a MySQL or MariaDB database (/tempest, Saving), connections to it, a connection test |
 | 50 | `TableRows.Column.color(name)`: a table column whose cells are colour pickers, kept as "#RRGGBB"; a new row starts white (ColoredNames' colours). `Column.isColor()` |
+| 56 | `PlayerHeads`: a player's head as a picture drawn from their skin, for an AssetImage on any page or HUD (`path(viewer, uuid)`, `has`, `on`, `NONE`) |
+| 55 | `FishLog`: every player's catches and the server's fishing records (`of`, `records`, `record`, `serverKinds`, `listen`), its page `ui.FishLogPage`; `Fishing.connect(mod, features)`: any fishing mod tells Tempest its catches (`Connection.caught`, `missed`, `close`) |
 | 54 | `Fishing`: catches from any fishing mod the server runs (Cozy Tales: Fishing, Anglers' Almanac, Gone Fishing), heard the same way: `listen`, `available`, `mods`, `Catch` (item, rarity, kind, size, new species), also as the player actions `fish_caught:` and `fish_new:` |
 | 53 | `Lang.onPlayerLanguageChanged(listener)` and `Lang.removePlayerListener(listener)`: one player picked their own language (/language), to resend a plugin's texts to that player only |
 | 52 | `Setting.checked(check)`: one more check of a setting's value after its own, returning why it is refused or null, such as a table's command column that Core's Rewards must accept (Claims' perk tables) |

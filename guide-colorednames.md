@@ -1,6 +1,6 @@
 # Coloured names
 
-Names in colour in chat and over heads: free, rank, bought and reward colours.
+Names in colour, prefixes, titles, nicknames and chat styles, in chat and over heads.
 
 ## What players read in /guide
 
@@ -19,8 +19,11 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 | `/names` (/colorednames, /namecolor) | Everyone | Pick the colour of your name |
 | `/names admin` | `tempest.admin.colorednames` | Give, take or block a player's name colour (admins) |
 | `/names buy` | Everyone | Buy a name colour |
+| `/names chatcolor` | Everyone | Colour of your chat text, like #D8E6F0, or off |
 | `/names custom` | Everyone | Use your own colour, like #56BDEC |
 | `/names gift` | Everyone | Buy a name colour for another player |
+| `/names nick` | Everyone | Your nickname, or off |
+| `/names style` | Everyone | Bold or italic name: bold, italic, bolditalic or off |
 | `/names try` | Everyone | Try a name colour for a moment before buying it |
 | `/names use` | Everyone | Show a name colour you have (or off) |
 
@@ -79,6 +82,83 @@ Free: everyone may use it. Price 0: only as a rank's or a reward. Give one with 
 | Setting | What it does | Values |
 |---|---|---|
 | Name colours | Days: how long a bought colour lasts, 0 for good. Renaming a colour takes it from the players who had it. The first 11 are the game's own name colours. | Text |
+
+#### Prefixes
+
+A prefix like [VIP] in front of the name, in chat and over the head. Players pick theirs in the Prefixes tab of /names. Give one with /names admin give <player> prefix:<name> <days>. A rank gets one with colorednames.prefix.<name in lower case, no spaces>, or all with colorednames.prefix.*.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Prefixes are on | Off: no prefixes anywhere; what players have is kept. | On or off |
+| Frame around prefixes | For every prefix, in chat and over the head. | [VIP], «VIP», {VIP}, (VIP), <VIP>, \|VIP\|, ¤VIP¤, ×VIP×, VIP |
+| Prefix over the head too | The name over the head starts with it, in the name's colour. | On or off |
+| Prefix on its own line | Over the head: [VIP] in its own colour above the name. Off: in front of the name, in the name's colour. | On or off |
+| Height of the prefix line | Blocks over the feet. Raise it if the line covers the name. | 1.5 to 4 |
+| Their own prefix | Players type their own prefix and pick its colour. Permission colorednames.prefix.custom, or bought, or a reward (prefix:custom). | Off, Permission, bought or reward, Everyone |
+| Price for an own prefix | Unlocks it; changing the text or colour later is free. 0: not for sale. | 0 to 100000000 |
+| Days an own prefix lasts | 0: for good. | 0 to 3650 |
+| Longest own prefix | Letters. The words not allowed in nicknames, and the prefixes in the table below, are refused (except for staff). | 1 to 16 |
+| Prefixes | At most 16 letters, without brackets. Free: everyone may use it. Price 0: only as a rank's or a reward. Days: how long a bought prefix lasts, 0 for good. Fade to (a second colour it moves to) and Rainbow work in the Pro edition. | Text |
+
+#### Name styles and chat colour
+
+Bold or italic names in chat, and a colour for the player's chat text. Players pick them in the Style tab of /names.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Bold and italic names | With a permission: colorednames.styles, or bought, or a reward (/names admin give <player> styles <days>). | Off, Permission, bought or reward, Everyone |
+| Price for name styles | Unlocks bold, italic and both. 0: not for sale. | 0 to 100000000 |
+| Days name styles last | 0: for good. | 0 to 3650 |
+| Chat text colour | The words players write, in a colour they pick. Permission colorednames.chatcolor, or bought, or a reward (chatcolor). | Off, Permission, bought or reward, Everyone |
+| Price for a chat colour | 0: not for sale. The brightness and staff colour rules above apply too. | 0 to 100000000 |
+| Days a chat colour lasts | 0: for good. | 0 to 3650 |
+
+#### Nicknames
+
+A name shown instead of the account name, in chat and over the head. Players set it in the Nickname tab of /names.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Nicknames | Permission colorednames.nick, or bought, or a reward (/names admin give <player> nick <days>). | Off, Permission, bought or reward, Everyone |
+| Price for a nickname | Unlocks setting one; changing it later is free. 0: not for sale. | 0 to 100000000 |
+| Days a nickname lasts | 0: for good. | 0 to 3650 |
+| Shortest nickname | Letters. | 1 to 24 |
+| Longest nickname | Letters. Only A-Z, 0-9, _ and single spaces. | 1 to 24 |
+| A ~ in front of nicknames | ~Shadow instead of Shadow, so everyone knows it is not the account name. | On or off |
+| Words not allowed in nicknames | Commas between. A nickname containing one is refused, except with colorednames.staff. Other players' names are always refused. | Text |
+
+#### Card rarity
+
+The frame of each card on /names comes from its price. Free is common; only as a rank's or a reward is legendary.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Rare from (price) | A blue frame. | 1 to 100000000 |
+| Epic from (price) | A purple frame. | 1 to 100000000 |
+| Legendary from (price) | A gold frame. | 1 to 100000000 |
+
+#### Titles
+
+A title after the name, like Steve · The Brave, in chat and over the head. Players pick theirs in the Titles tab of /names. Give one with /names admin give <player> title:<name> <days>, from any reward (Jobs, Quests, Pass). A rank gets one with colorednames.title.<name in lower case, no spaces>, or all with colorednames.title.*.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Titles are on | Off: no titles anywhere; what players have is kept. | On or off |
+| Sign between name and title | In chat. Over the head the title has a line of its own. | Steve · Title, Steve - Title, Steve \| Title, Steve, Title, Steve » Title, Steve Title |
+| Title over the head too | On a line of its own above the prefix (Hytale 0.8), or after the name. | On or off |
+| Their own title | Players type their own title and pick its colour. Permission colorednames.title.custom, or bought, or a reward (title:custom). | Off, Permission, bought or reward, Everyone |
+| Price for an own title | Unlocks it; changing the text or colour later is free. 0: not for sale. | 0 to 100000000 |
+| Days an own title lasts | 0: for good. | 0 to 3650 |
+| Longest own title | Letters. The words not allowed in nicknames, and the titles in the table below, are refused (except for staff). | 1 to 24 |
+| Titles | At most 24 letters. Free: everyone may use it. Price 0: only as a rank's or a reward. Days: how long a bought title lasts, 0 for good. Fade to (a second colour it moves to) and Rainbow work in the Pro edition. | Text |
+
+#### Join and leave
+
+The lines when a player joins or leaves a world.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Join and leave lines in the player's look | [VIP] ~Stormy · The Brave has joined Default: their prefix, colour, nickname and title. Off: the game's own line. | On or off |
 
 #### Pro edition
 

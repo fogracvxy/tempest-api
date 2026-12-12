@@ -208,6 +208,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - /mail  -Your mailbox: rewards that did not fit or came while you were away
 - /info  (or /rules, /serverinfo)  -The server's rules and info, from the admins
 - /places  -Places on the world map, nearest first; pick what your map shows
+- /fishlog  -Your fishing log: every fish you caught and the server's records
 
 **Crates**
 
