@@ -62,6 +62,7 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/tempest setup` | `tempest.admin` | Set the server up for its kind (survival, RPG, friends): shop, crates, quests and rewards in one go (admins) |
 | `/tempest snapshot` | `tempest.admin` | Takes a snapshot of a player's data now (admins) |
 | `/tempest snapshots` | `tempest.admin` | Lists a player's snapshots (admins) |
+| `/tempest stats` | `tempest.admin` | Shows the anonymous usage numbers this server sends (admins) |
 | `/tempest storage` | `tempest.admin` | Where the plugins save: files or a database, and a connection test (admins) |
 | `/tempest texts` | Everyone | Change any text players see (admins) |
 
@@ -292,6 +293,7 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/claims plottrust` | Everyone | Trust a player in your plot: they build there too |
 | `/claims plotuntrust` | Everyone | Stop trusting a player in your plot |
 | `/claims promote` | Everyone | Make a member an assistant |
+| `/claims protect` | Everyone | Admins: protect the place you stand on so nobody builds or breaks there (2 chunks each way if no size) |
 | `/claims renown` | Everyone | Your party's renown and level |
 | `/claims rule` | Everyone | Change a rule: /claims rule visitor doors on |
 | `/claims rules` | Everyone | Who may do what on your land |

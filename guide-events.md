@@ -9,7 +9,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 ### Server events
 
 - Server events make things better for a while: more gold from monsters and ores, bigger rewards, more battle pass XP, better shop prices.
-- Next: Gold Rush. /events shows when.
+- Next: Monster Hunt. /events shows when.
 
 **How events work**
 

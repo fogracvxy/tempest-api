@@ -14,6 +14,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - /claims create <name> founds your party. Stand where you want land and type /claims claim. /claims shows how much land you hold and may hold; /claims map shows what is around you. Invite friends with /claims invite <player>.
 
+**Parties and other worlds**
+
+- Land always belongs to a party, also when you play alone: found one, and it is yours. One party is enough for every world, and its chunks in all worlds count together towards its limit.
+
 **Rules and allies**
 
 - /claims rules shows who may do what: members, allies and visitors, each for building, breaking, using blocks, chests, doors, benches, seats, picking up items and hurting animals (monsters stay fair game). Change a cell with /claims rule. /claims ally <party> and /claims trust <player> make allies. Shops, ATMs, crates and slot machines stay usable for everyone.
@@ -34,6 +38,19 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - Everything your party does gives it renown: quests, contracts, job pay, events, town projects and the land it holds. Renown raises the party's level, which never goes down and brings more land and the perks the server chose. /claims renown shows your level, perks, what comes next and your party's story.
 - Each season the parties with the most renown win prizes for every member. Games of chance, shop trades and payments never count, new members earn after their first day, and each member has a daily limit per kind of action.
+
+**Admins also read:**
+
+
+**For admins: spawn and towns**
+
+- Spawn, towns and shops need no party. They are server land: no limit, no price, in any world.
+- Quickest: stand in the place and type /claims protect. For a whole lobby world: /tempest, Claims, Worlds protected as a whole.
+- 1. /claims town create Spawn makes it.
+- 2. Stand in the middle and type /claims town claim Spawn 5: that takes 5 chunks in every direction, 0 only the one you stand in.
+- 3. Go to another world and do step 2 again; the same land may be in many places.
+- 4. /claims town rules Spawn sets what visitors may do.
+- Or do it by clicking: type /claims town, give the new land a name, click chunks on the map, then Claim. /claims town list shows all server land, and /claims town delete Spawn removes one at once and frees its land.
 
 
 ## Commands
@@ -80,6 +97,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 | `/claims plottrust` | Everyone | Trust a player in your plot: they build there too |
 | `/claims plotuntrust` | Everyone | Stop trusting a player in your plot |
 | `/claims promote` | Everyone | Make a member an assistant |
+| `/claims protect` | Everyone | Admins: protect the place you stand on so nobody builds or breaks there (2 chunks each way if no size) |
 | `/claims renown` | Everyone | Your party's renown and level |
 | `/claims rule` | Everyone | Change a rule: /claims rule visitor doors on |
 | `/claims rules` | Everyone | Who may do what on your land |
@@ -139,10 +157,12 @@ Rules that keep the map tidy.
 
 | Setting | What it does | Values |
 |---|---|---|
-| New land must touch the party's land | The first chunk in a world can be anywhere. Land given back may not split in two. | On or off |
+| New land must touch the party's land | Off: players claim anywhere (a home here, a farm there). On: the first chunk in a world can be anywhere, the rest must touch it, and land given back may not split in two. | On or off |
 | Free chunks between two parties | 0 = parties may claim side by side. A party that allied another lets it come close. | 0 to 8 |
 | Add a world where nobody may claim |  | Add a world..., default |
 | Worlds where nobody may claim | World names, with commas. | Text |
+| Add a world protected as a whole |  | Add a world..., default |
+| Worlds protected as a whole | A lobby or spawn world: nobody builds or breaks anywhere there, no claiming needed. Everywhere nobody claimed follows the server land "Protected": change what visitors may do with /claims town rules Protected. Admins build there with /claims admin bypass. Needs server land (Claims areas tab). One spot instead: stand there and type /claims protect. | Text |
 | Players can claim while walking | /claims auto: every new chunk the player walks into is claimed, while the limit and money last. | On or off |
 
 #### What players see
@@ -491,7 +511,7 @@ Land admins claim for the server (a town, spawn, a market): protected like a par
 
 | Setting | What it does | Values |
 |---|---|---|
-| Server land | /claims town create <name> -, then /claims town claim <name> <radius> where you stand. Server land pays no upkeep or taxes, earns no renown, never falls to ruins and nobody joins it. Off: its land stays protected by its whole-land rules, its plots follow those rules too and rent waits. | On or off |
+| Server land | In /claims pick "New server land", or type /claims town create <name>, then /claims town claim <name> <radius> where you stand. Server land pays no upkeep or taxes, earns no renown, never falls to ruins and nobody joins it. Off: its land stays protected by its whole-land rules, its plots follow those rules too and rent waits. | On or off |
 | Plots players buy or rent | /claims town plot <plot> <radius> makes a plot where you stand; /claims town price, rent and sell set its terms. A player standing in a plot sees its terms with /claims plot and buys it with /claims plotbuy <price>. Its holder builds there like a member and nowhere else. Off: holders keep their plots but lose the rights to build in them, and rent waits. | On or off |
 | Plots one player may hold |  | 1 to 50 |
 | Price given back on leaving (%) | Of the price the holder paid. Rent paid ahead is never given back. | 0 to 100 |

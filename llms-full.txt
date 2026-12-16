@@ -36,7 +36,7 @@ Core's `Claims` hides which.
 Every API class has a version constant that goes up when something is added. Everything in these APIs is safe to call
 from any thread unless it says otherwise.
 
-**Javadoc:** [Coinflip 1.1.1](javadoc/coinflip/) · [Coins 2.9.2](javadoc/coins/) · [Colorednames 1.1.0](javadoc/colorednames/) · [Core 1.16.0](javadoc/core/) · [Holograms 1.6.3](javadoc/holograms/) · [Jobs 1.5.0](javadoc/jobs/) · [Lottery 1.1.5](javadoc/lottery/) · [Pass 1.6.2](javadoc/pass/) · [Projects 1.6.2](javadoc/projects/) · [Quests 1.10.0](javadoc/quests/) · [Shop 1.9.4](javadoc/shop/) · [SlotMachine 1.4.2](javadoc/slotmachine/)
+**Javadoc:** [Coinflip 1.1.1](javadoc/coinflip/) · [Coins 2.10.0](javadoc/coins/) · [Colorednames 1.1.0](javadoc/colorednames/) · [Core 1.17.0](javadoc/core/) · [Holograms 1.6.3](javadoc/holograms/) · [Jobs 1.5.0](javadoc/jobs/) · [Lottery 1.1.5](javadoc/lottery/) · [Pass 1.6.2](javadoc/pass/) · [Projects 1.6.3](javadoc/projects/) · [Quests 1.10.0](javadoc/quests/) · [Shop 1.9.5](javadoc/shop/) · [SlotMachine 1.5.0](javadoc/slotmachine/)
 
 **Jars:** from the plugins' CurseForge pages; compile against them with `compileOnly`. **Questions and help:** [Discord](https://discord.gg/Q9PNVCMZXK)
 
@@ -492,6 +492,7 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/tempest setup` | `tempest.admin` | Set the server up for its kind (survival, RPG, friends): shop, crates, quests and rewards in one go (admins) |
 | `/tempest snapshot` | `tempest.admin` | Takes a snapshot of a player's data now (admins) |
 | `/tempest snapshots` | `tempest.admin` | Lists a player's snapshots (admins) |
+| `/tempest stats` | `tempest.admin` | Shows the anonymous usage numbers this server sends (admins) |
 | `/tempest storage` | `tempest.admin` | Where the plugins save: files or a database, and a connection test (admins) |
 | `/tempest texts` | Everyone | Change any text players see (admins) |
 
@@ -722,6 +723,7 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/claims plottrust` | Everyone | Trust a player in your plot: they build there too |
 | `/claims plotuntrust` | Everyone | Stop trusting a player in your plot |
 | `/claims promote` | Everyone | Make a member an assistant |
+| `/claims protect` | Everyone | Admins: protect the place you stand on so nobody builds or breaks there (2 chunks each way if no size) |
 | `/claims renown` | Everyone | Your party's renown and level |
 | `/claims rule` | Everyone | Change a rule: /claims rule visitor doors on |
 | `/claims rules` | Everyone | Who may do what on your land |
@@ -800,19 +802,6 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - It is shown, in the "top" position.
 - /hud hides or shows it. /hud top, /hud left and /hud low move it.
 
-### Keys
-
-- This server adds keys to the game's Settings, Controls. None of them comes with a key bound, so nothing clashes with the game's own: click one there, then press the key you want.
-
-**Tempest keys**
-
-- Tempest menu: opens /guide
-- Ping for your party: look at a block and press it, and your party sees where you mean
-
-**Your own keys**
-
-- You have 3 keys of your own in Controls ("My key 1"...). Choose what each one runs in /keybinds.
-
 
 ## Commands
 
@@ -872,6 +861,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 | `/tempest setup` | `tempest.admin` | Set the server up for its kind (survival, RPG, friends): shop, crates, quests and rewards in one go (admins) |
 | `/tempest snapshot` | `tempest.admin` | Takes a snapshot of a player's data now (admins) |
 | `/tempest snapshots` | `tempest.admin` | Lists a player's snapshots (admins) |
+| `/tempest stats` | `tempest.admin` | Shows the anonymous usage numbers this server sends (admins) |
 | `/tempest storage` | `tempest.admin` | Where the plugins save: files or a database, and a connection test (admins) |
 | `/tempest texts` | Everyone | Change any text players see (admins) |
 
@@ -926,7 +916,7 @@ The look of every Tempest menu, for every player.
 | Your own: background | With "Your own colours": laid over each menu. | A colour |
 | Menu skin | The painted buttons, tabs and panels of every Tempest menu. A new skin shows after a restart. Your own skin: a folder in universe/mods/atomictempest/skins with pictures named as in Core's Skin folder (Button@2x.png...). A picture it does not have stays gold. | Tempest gold, Frostbite, Dark crimson |
 | Painted icons | Painted pictures on this menu's tabs and buttons, and on an empty mailbox or map list. Off: game items, as before. | On or off |
-| Menu key | "Tempest menu" in the game's Controls: each player binds it to a key of their own, then presses it instead of typing a command. Players pick the key in Settings, Controls. Hytale 0.8 lets servers add keys to the game's Controls. Tempest's come without a key, so they never clash with the game's own: each player picks one. Off: pressing it does nothing (the key still shows in Controls until a restart without Tempest). | On or off |
+| Menu key | "Tempest menu" in the game's Controls: each player binds it to a key of their own, then presses it instead of typing a command. Needs Hytale Update 8; this server is older, so there is no key yet. Hytale 0.8 lets servers add keys to the game's Controls. Tempest's come without a key, so they never clash with the game's own: each player picks one. Off: pressing it does nothing (the key still shows in Controls until a restart without Tempest). | On or off |
 | Menu key opens | The command the key runs for the player, without the /. guide: the help screen with every Tempest menu. | Text |
 
 #### Keys in Controls
@@ -964,6 +954,7 @@ Admins test the server as a normal player sees it: player shops, pages, commands
 | Setting | What it does | Values |
 |---|---|---|
 | Tell admins about new versions | Once a day the server reads which Tempest versions are out (a small file on our site; nothing about your server is sent). Admins get one line when they join. | On or off |
+| Send anonymous usage numbers | Helps us fix errors and see which plugins and versions servers use. No player data; /tempest stats shows exactly what is sent. Every 6 hours: the Tempest plugins and versions, the Hytale and Java versions, the system, how many players are online, files or a database, the other mods' names and versions, errors in our code (the kind and our line, never their text), how often our commands ran and how many players play in each game language. Never player names, chat, addresses or worlds. TEMPEST_NO_STATS=1 in the server's environment turns it off for a whole host. | On or off |
 
 #### Language
 
@@ -1424,7 +1415,6 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - -Daily rewards
 - -Money counter
 - -Shared banks
-- -Keys
 - -Crates
 - -Leaderboards
 - -Shop
@@ -1602,7 +1592,6 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 **General**
 
-- /keybinds  -Your keys in Controls, and what your own keys run
 - /guide  -This help screen
 - /hud  -Show or hide your money counter; /hud top, left or low moves it
 - /board  -Pick what your board on the right of the screen shows, or hide it
@@ -2574,7 +2563,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 ### Server events
 
 - Server events make things better for a while: more gold from monsters and ores, bigger rewards, more battle pass XP, better shop prices.
-- Next: Gold Rush. /events shows when.
+- Next: Monster Hunt. /events shows when.
 
 **How events work**
 
@@ -3343,6 +3332,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - /claims create <name> founds your party. Stand where you want land and type /claims claim. /claims shows how much land you hold and may hold; /claims map shows what is around you. Invite friends with /claims invite <player>.
 
+**Parties and other worlds**
+
+- Land always belongs to a party, also when you play alone: found one, and it is yours. One party is enough for every world, and its chunks in all worlds count together towards its limit.
+
 **Rules and allies**
 
 - /claims rules shows who may do what: members, allies and visitors, each for building, breaking, using blocks, chests, doors, benches, seats, picking up items and hurting animals (monsters stay fair game). Change a cell with /claims rule. /claims ally <party> and /claims trust <player> make allies. Shops, ATMs, crates and slot machines stay usable for everyone.
@@ -3363,6 +3356,19 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - Everything your party does gives it renown: quests, contracts, job pay, events, town projects and the land it holds. Renown raises the party's level, which never goes down and brings more land and the perks the server chose. /claims renown shows your level, perks, what comes next and your party's story.
 - Each season the parties with the most renown win prizes for every member. Games of chance, shop trades and payments never count, new members earn after their first day, and each member has a daily limit per kind of action.
+
+**Admins also read:**
+
+
+**For admins: spawn and towns**
+
+- Spawn, towns and shops need no party. They are server land: no limit, no price, in any world.
+- Quickest: stand in the place and type /claims protect. For a whole lobby world: /tempest, Claims, Worlds protected as a whole.
+- 1. /claims town create Spawn makes it.
+- 2. Stand in the middle and type /claims town claim Spawn 5: that takes 5 chunks in every direction, 0 only the one you stand in.
+- 3. Go to another world and do step 2 again; the same land may be in many places.
+- 4. /claims town rules Spawn sets what visitors may do.
+- Or do it by clicking: type /claims town, give the new land a name, click chunks on the map, then Claim. /claims town list shows all server land, and /claims town delete Spawn removes one at once and frees its land.
 
 
 ## Commands
@@ -3409,6 +3415,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 | `/claims plottrust` | Everyone | Trust a player in your plot: they build there too |
 | `/claims plotuntrust` | Everyone | Stop trusting a player in your plot |
 | `/claims promote` | Everyone | Make a member an assistant |
+| `/claims protect` | Everyone | Admins: protect the place you stand on so nobody builds or breaks there (2 chunks each way if no size) |
 | `/claims renown` | Everyone | Your party's renown and level |
 | `/claims rule` | Everyone | Change a rule: /claims rule visitor doors on |
 | `/claims rules` | Everyone | Who may do what on your land |
@@ -3468,10 +3475,12 @@ Rules that keep the map tidy.
 
 | Setting | What it does | Values |
 |---|---|---|
-| New land must touch the party's land | The first chunk in a world can be anywhere. Land given back may not split in two. | On or off |
+| New land must touch the party's land | Off: players claim anywhere (a home here, a farm there). On: the first chunk in a world can be anywhere, the rest must touch it, and land given back may not split in two. | On or off |
 | Free chunks between two parties | 0 = parties may claim side by side. A party that allied another lets it come close. | 0 to 8 |
 | Add a world where nobody may claim |  | Add a world..., default |
 | Worlds where nobody may claim | World names, with commas. | Text |
+| Add a world protected as a whole |  | Add a world..., default |
+| Worlds protected as a whole | A lobby or spawn world: nobody builds or breaks anywhere there, no claiming needed. Everywhere nobody claimed follows the server land "Protected": change what visitors may do with /claims town rules Protected. Admins build there with /claims admin bypass. Needs server land (Claims areas tab). One spot instead: stand there and type /claims protect. | Text |
 | Players can claim while walking | /claims auto: every new chunk the player walks into is claimed, while the limit and money last. | On or off |
 
 #### What players see
@@ -3820,7 +3829,7 @@ Land admins claim for the server (a town, spawn, a market): protected like a par
 
 | Setting | What it does | Values |
 |---|---|---|
-| Server land | /claims town create <name> -, then /claims town claim <name> <radius> where you stand. Server land pays no upkeep or taxes, earns no renown, never falls to ruins and nobody joins it. Off: its land stays protected by its whole-land rules, its plots follow those rules too and rent waits. | On or off |
+| Server land | In /claims pick "New server land", or type /claims town create <name>, then /claims town claim <name> <radius> where you stand. Server land pays no upkeep or taxes, earns no renown, never falls to ruins and nobody joins it. Off: its land stays protected by its whole-land rules, its plots follow those rules too and rent waits. | On or off |
 | Plots players buy or rent | /claims town plot <plot> <radius> makes a plot where you stand; /claims town price, rent and sell set its terms. A player standing in a plot sees its terms with /claims plot and buys it with /claims plotbuy <price>. Its holder builds there like a member and nowhere else. Off: holders keep their plots but lose the rights to build in them, and rent waits. | On or off |
 | Plots one player may hold |  | 1 to 50 |
 | Price given back on leaving (%) | Of the price the holder paid. Rent paid ahead is never given back. | 0 to 100 |
@@ -3903,27 +3912,70 @@ On: areas cannot change this cell; it is always the same as the party's whole la
 
 # Claims: spawn, land limits and protection
 
-Protect spawn and towns with server land, give parties more land or none at all, and keep explosions and monsters out.
+How parties claim land in every world, protect spawn and towns with server land, give parties more land or none at all, and keep explosions and monsters out.
 
-Tempest Claims lets parties claim land. This page explains the parts admins ask about most: protecting spawn, how much
-land a party may hold, and the zones that keep monsters out. Every command and setting is also listed on the
+Tempest Claims lets parties claim land. This page explains the parts people ask about most: how to start, protecting spawn, how
+much land a party may hold, and the zones that keep monsters out. Every command and setting is also listed on the
 [Claims](guide-claims.html) page.
+
+## Which one do I need?
+
+| You want to claim | Use | Needs a party? |
+|---|---|---|
+| Your own base, alone or with friends | a **party** (`/claims create <name>`) | Yes, also when you play alone |
+| Spawn, a town, shops, an arena (admins) | **server land** (`/claims town`) | No |
+
+## Players: your first land
+
+Land works like factions: it always belongs to a party.
+
+1. **Found your party:** `/claims create Reds`. You do this once; the same party works in every world.
+2. **Claim:** stand where you want land and type `/claims claim`, or open the map with `/claims`, click chunks and press
+   Claim.
+3. **Invite friends** (if you like): `/claims invite <player>`.
+
+**In another world:** go there and claim. Your first chunk in each world can be anywhere. After that, new land must
+touch the land your party already has *in that world*. The chunks of all worlds count together towards the party's limit.
+
+### It says no: why, and what to do
+
+| Message | What to do |
+|---|---|
+| Land belongs to a party | `/claims create <name>` first. Claiming spawn as an admin? Use [server land](#protect-spawn-server-land) instead. |
+| Your party already has land in this world, so new land here must touch it | Claim a chunk next to your land in this world. Admins can switch the rule off: `/tempest`, **Claims**, "New land must touch the party's land". |
+| Too close to another party's land | Go one chunk further away. Admins: "Free chunks between two parties" (0 = side by side). |
+| Your party holds 9 of 9 chunks | More members, `/claims buy` and rewards raise the limit: see [below](#how-much-land-a-party-may-hold). |
+| Nobody may claim land in this world | An admin put the world on the list "Worlds where nobody may claim". |
 
 ## Protect spawn (server land)
 
 Server land is land the server itself holds: spawn, a town square, a market. It has no limit and no price, pays no
-upkeep, and nobody can join it. Admins make it with `/claims town`:
+upkeep, nobody can join it, and **you need no party for it**.
 
-1. **Make it:** `/claims town create Spawn -`
-2. **Claim it:** stand in the middle of spawn and type `/claims town claim Spawn 5`. The number is a radius in chunks
-   (0 to 10): 0 is only the chunk you stand in, 5 covers 11 × 11 chunks around you. Only free chunks are taken. Run it
-   again somewhere else to add more.
-3. **Set its rules:** `/claims town rules Spawn -` opens the rules page. Switch off building, breaking, opening
-   chests and PvP for visitors, and switch on the zones you want (below).
+**By clicking:**
 
-Make as many as you need (`/claims town create Market -`, and so on); `/claims town list - -` shows them, and
-`/claims town delete <land> -` removes one. Server land is on by default; it can be switched off in `/tempest`,
-**Claims areas**.
+1. Type `/claims town`. The claim map opens. Pick **+ New server land** in the **Server land** list if it is not
+   picked already.
+2. Type a name, such as Spawn, and press **Create**.
+3. Click free chunks on the map and press **Claim for Spawn** (twice: it asks once).
+4. Press **Rules** to switch off building, breaking, opening chests and PvP for visitors, and to switch on the zones
+   you want (below).
+
+**With commands**, quicker for big areas:
+
+| Command | What it does |
+|---|---|
+| `/claims town create Spawn` | Makes server land called Spawn |
+| `/claims town claim Spawn 5` | Claims 5 chunks in every direction from where you stand (11 × 11 chunks; 0 is only your chunk, 10 the most). Only free chunks are taken |
+| `/claims town rules Spawn` | Opens its rules |
+| `/claims town list` | Shows all server land |
+| `/claims town delete Spawn` | Removes it at once and frees its land |
+
+**In another world:** go there and claim again for the same land. One server land may be in many places and many
+worlds. Server land is on by default; it can be switched off in `/tempest`, **Claims areas**.
+
+**Claims 1.7.0 and older** want a `-` in every empty place: `/claims town create Spawn -`, `/claims town list - -`. It
+means "nothing to fill in here". Newer versions still accept it, but you can leave it out.
 
 ### Plots players buy or rent
 
@@ -3936,7 +3988,7 @@ Server land can have **plots**: a market stall, a house in town. Standing on ser
 | `/claims town rent <plot> <coins>` | the rent, taken from the holder's wallet |
 | `/claims town days <plot> <days>` | how often rent is due |
 | `/claims town sell <plot> on` | puts it up for sale (`off` takes it off) |
-| `/claims town evict <plot> -` | frees it again |
+| `/claims town evict <plot>` | frees it again |
 
 Players stand in a plot and type `/claims plot` to see its price and rent, then `/claims plotbuy <price>`. The holder
 builds there and nowhere else, sets its rules with `/claims plotrules` and lets friends build with `/claims plottrust`.
@@ -3951,8 +4003,8 @@ may change are settings in **Claims areas**.
 - **Explosions:** claimed land is always safe from explosions: a blast breaks nothing there, whoever lit it, and
   stops at the border. A setting lets explosions break claimed land again.
 
-Zones are rows on the rules page, or a command for party leaders: `/claims zone <area or -> <nospawn|safe> <on|off>`
-(`-` is the whole land). The server decides who may have zones: only server land (the default), every party, or
+Zones are rows on the rules page, or a command for party leaders: `/claims zone <nospawn|safe> <on|off>`
+for the whole land, with an area's name before it for one area. The server decides who may have zones: only server land (the default), every party, or
 nobody. It can also make every party's land start with no monsters spawning or safe from monsters; each party may
 still switch that off.
 
@@ -3972,7 +4024,7 @@ A party's limit adds up from:
 The total is held to the server's **hard limit** (200 chunks by default, in `/tempest`). When a party is full,
 players read "Your party holds 9 of 9 chunks. More members, /claims buy and rewards raise the limit."
 
-`/claims admin info <player> 0` shows all of it for one player: their party, its land, how the limit adds up, their
+`/claims admin info <player>` shows all of it for one player: their party, its land, how the limit adds up, their
 earned and bought chunks, debt and plots.
 
 ### Giving one party more, or no limit at all
@@ -3990,8 +4042,8 @@ Only the owner's cap counts, so a member who joins another party never brings it
 ### Admins
 
 An admin is a normal player in their own party and has its limit. To claim past it, or to change anything on
-anyone's land, switch **bypass** on: `/claims admin bypass - 0` (the same again switches it off). `/claims admin
-unclaim - 0` frees the chunk you stand in.
+anyone's land, switch **bypass** on: `/claims admin bypass` (the same again switches it off). `/claims admin
+unclaim` frees the chunk you stand in.
 
 ## Other protection mods
 
@@ -4051,7 +4103,7 @@ Players' names in a colour, in chat and over their heads. Players pick theirs in
 |---|---|---|
 | ColoredNames is on | Off: every name has the game's own colour again; what players have is kept. | On or off |
 | Colour names in chat | Only the game's own chat line; another chat mod's format is left as it is. | On or off |
-| Colour the name over players' heads | Everyone near sees it. | On or off |
+| Colour the name over players' heads | Needs Hytale Update 8; this server is older, so only chat is coloured. | On or off |
 | Who may have a name colour | Admins can also stop one player: /names admin block <player> - 0. | Everyone, Only with colorednames.use |
 | Players may buy colours | In /names, for each colour's price. The coins leave the economy. | On or off |
 
@@ -4100,7 +4152,7 @@ A prefix like [VIP] in front of the name, in chat and over the head. Players pic
 |---|---|---|
 | Prefixes are on | Off: no prefixes anywhere; what players have is kept. | On or off |
 | Frame around prefixes | For every prefix, in chat and over the head. | [VIP], «VIP», {VIP}, (VIP), <VIP>, \|VIP\|, ¤VIP¤, ×VIP×, VIP |
-| Prefix over the head too | The name over the head starts with it, in the name's colour. | On or off |
+| Prefix over the head too | Needs Hytale Update 8; this server is older, so prefixes show in chat only. | On or off |
 | Prefix on its own line | Over the head: [VIP] in its own colour above the name. Off: in front of the name, in the name's colour. | On or off |
 | Height of the prefix line | Blocks over the feet. Raise it if the line covers the name. | 1.5 to 4 |
 | Their own prefix | Players type their own prefix and pick its colour. Permission colorednames.prefix.custom, or bought, or a reward (prefix:custom). | Off, Permission, bought or reward, Everyone |
@@ -5920,6 +5972,7 @@ code in a class of its own.
 | 39 | `PlayerHealth.activeMinutes` and `firstDay`: minutes really played and each player's first day (player health, /tempest players; the rewards for playing) |
 | 40 | `storage.Storage` and `Storage.Target`: files or a MySQL or MariaDB database (/tempest, Saving), connections to it, a connection test |
 | 50 | `TableRows.Column.color(name)`: a table column whose cells are colour pickers, kept as "#RRGGBB"; a new row starts white (ColoredNames' colours). `Column.isColor()` |
+| 57 | `PlayerHeads.UNKNOWN`: a grey head with a question mark (Core's own picture), which `path` gives for a player whose head is not drawn yet, instead of the map's player icon (`NONE`, still given when heads are off) |
 | 56 | `PlayerHeads`: a player's head as a picture drawn from their skin, for an AssetImage on any page or HUD (`path(viewer, uuid)`, `has`, `on`, `NONE`) |
 | 55 | `FishLog`: every player's catches and the server's fishing records (`of`, `records`, `record`, `serverKinds`, `listen`), its page `ui.FishLogPage`; `Fishing.connect(mod, features)`: any fishing mod tells Tempest its catches (`Connection.caught`, `missed`, `close`) |
 | 54 | `Fishing`: catches from any fishing mod the server runs (Cozy Tales: Fishing, Anglers' Almanac, Gone Fishing), heard the same way: `listen`, `available`, `mods`, `Catch` (item, rarity, kind, size, new species), also as the player actions `fish_caught:` and `fish_new:` |
@@ -7161,7 +7214,7 @@ heads too. Put the path in an `AssetImage`; Core sends the picture to the viewer
 
 ```java
 if (CoreAPI.runningVersion() >= 56) {   // in a class Main reaches only after this check
-    String head = PlayerHeads.on() ? PlayerHeads.path(viewer, member) : null;   // NONE (the map's player icon) until drawn
+    String head = PlayerHeads.on() ? PlayerHeads.path(viewer, member) : null;   // UNKNOWN (a grey head) until drawn
     cmd.set("#Row #Head.Visible", head != null);
     if (head != null) cmd.set("#Row #Head.AssetPath", head);
 }
@@ -7708,17 +7761,17 @@ Every class and method of each plugin's API.
 The javadoc lists every public class and method of each plugin's API, for the newest version published here:
 
 - [Coinflip 1.1.1](javadoc/coinflip/)
-- [Coins 2.9.2](javadoc/coins/)
+- [Coins 2.10.0](javadoc/coins/)
 - [Colorednames 1.1.0](javadoc/colorednames/)
-- [Core 1.16.0](javadoc/core/)
+- [Core 1.17.0](javadoc/core/)
 - [Holograms 1.6.3](javadoc/holograms/)
 - [Jobs 1.5.0](javadoc/jobs/)
 - [Lottery 1.1.5](javadoc/lottery/)
 - [Pass 1.6.2](javadoc/pass/)
-- [Projects 1.6.2](javadoc/projects/)
+- [Projects 1.6.3](javadoc/projects/)
 - [Quests 1.10.0](javadoc/quests/)
-- [Shop 1.9.4](javadoc/shop/)
-- [SlotMachine 1.4.2](javadoc/slotmachine/)
+- [Shop 1.9.5](javadoc/shop/)
+- [SlotMachine 1.5.0](javadoc/slotmachine/)
 
 Core's stable API is `com.atomictempest.core` (except `Main`) and its `economy`, `help` and `settings` packages; each other plugin's is its `api` package.
 
@@ -7726,6 +7779,46 @@ Core's stable API is `com.atomictempest.core` (except `Main`) and its `economy`,
 # Changelog
 
 Every release of the Tempest plugins, newest first.
+
+## 2026-12-15
+
+### Core 1.17.0
+
+- Players whose head is not drawn yet get a grey head with a question mark instead of the map arrow
+- Anonymous usage numbers a few times a day (Tempest plugins and versions, Hytale, Java, errors in our code), so we can fix problems faster; no player data. /tempest stats shows exactly what is sent; off in /tempest > General
+- Slot Machine Pro counts as Pro in /tempest info
+
+### Coins 2.10.0
+
+- deleted save files take their backups with them
+- each player's head on the leaderboards (with Core 1.16 or newer)
+
+### SlotMachine 1.5.0
+
+- no more flickering parts on the Jungle machine, the Bank Vault and the other ATMs and stalls, a Jungle reel window without holes, and every theme on its own button
+- Jungle Temple machine theme, a stone temple with an idol whose eyes glow and jaw opens on a win, torches and swaying vines
+
+### Shop 1.9.5
+
+- Smaller fixes and improvements.
+
+### Events 1.7.1
+
+- deleted save files take their backups with them
+
+### Projects 1.6.3
+
+- deleted save files take their backups with them
+
+### Claims 1.8.0
+
+- A new claim map: arrows to move it, - and + to zoom, Back to me, your head where you stand, a key and numbered steps
+- Players can claim anywhere on new servers: land no longer has to touch (servers that set it keep their setting)
+- /claims protect: an admin protects the place they stand on in one step, no setup needed
+- Protect a whole world, like a lobby, in /tempest > Claims: nobody builds or breaks there
+- Admins make and claim spawn by clicking (/claims town); commands no longer need - or 0 for empty places, and a refusal says what to do
+- /guide explains parties in other worlds, and shows admins how to claim spawn and towns step by step
+- Saving settings no longer redraws the whole world map, only land that looks different
 
 ## 2026-12-12
 

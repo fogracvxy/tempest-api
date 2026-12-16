@@ -16,19 +16,6 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - It is shown, in the "top" position.
 - /hud hides or shows it. /hud top, /hud left and /hud low move it.
 
-### Keys
-
-- This server adds keys to the game's Settings, Controls. None of them comes with a key bound, so nothing clashes with the game's own: click one there, then press the key you want.
-
-**Tempest keys**
-
-- Tempest menu: opens /guide
-- Ping for your party: look at a block and press it, and your party sees where you mean
-
-**Your own keys**
-
-- You have 3 keys of your own in Controls ("My key 1"...). Choose what each one runs in /keybinds.
-
 
 ## Commands
 
@@ -88,6 +75,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 | `/tempest setup` | `tempest.admin` | Set the server up for its kind (survival, RPG, friends): shop, crates, quests and rewards in one go (admins) |
 | `/tempest snapshot` | `tempest.admin` | Takes a snapshot of a player's data now (admins) |
 | `/tempest snapshots` | `tempest.admin` | Lists a player's snapshots (admins) |
+| `/tempest stats` | `tempest.admin` | Shows the anonymous usage numbers this server sends (admins) |
 | `/tempest storage` | `tempest.admin` | Where the plugins save: files or a database, and a connection test (admins) |
 | `/tempest texts` | Everyone | Change any text players see (admins) |
 
@@ -142,7 +130,7 @@ The look of every Tempest menu, for every player.
 | Your own: background | With "Your own colours": laid over each menu. | A colour |
 | Menu skin | The painted buttons, tabs and panels of every Tempest menu. A new skin shows after a restart. Your own skin: a folder in universe/mods/atomictempest/skins with pictures named as in Core's Skin folder (Button@2x.png...). A picture it does not have stays gold. | Tempest gold, Frostbite, Dark crimson |
 | Painted icons | Painted pictures on this menu's tabs and buttons, and on an empty mailbox or map list. Off: game items, as before. | On or off |
-| Menu key | "Tempest menu" in the game's Controls: each player binds it to a key of their own, then presses it instead of typing a command. Players pick the key in Settings, Controls. Hytale 0.8 lets servers add keys to the game's Controls. Tempest's come without a key, so they never clash with the game's own: each player picks one. Off: pressing it does nothing (the key still shows in Controls until a restart without Tempest). | On or off |
+| Menu key | "Tempest menu" in the game's Controls: each player binds it to a key of their own, then presses it instead of typing a command. Needs Hytale Update 8; this server is older, so there is no key yet. Hytale 0.8 lets servers add keys to the game's Controls. Tempest's come without a key, so they never clash with the game's own: each player picks one. Off: pressing it does nothing (the key still shows in Controls until a restart without Tempest). | On or off |
 | Menu key opens | The command the key runs for the player, without the /. guide: the help screen with every Tempest menu. | Text |
 
 #### Keys in Controls
@@ -180,6 +168,7 @@ Admins test the server as a normal player sees it: player shops, pages, commands
 | Setting | What it does | Values |
 |---|---|---|
 | Tell admins about new versions | Once a day the server reads which Tempest versions are out (a small file on our site; nothing about your server is sent). Admins get one line when they join. | On or off |
+| Send anonymous usage numbers | Helps us fix errors and see which plugins and versions servers use. No player data; /tempest stats shows exactly what is sent. Every 6 hours: the Tempest plugins and versions, the Hytale and Java versions, the system, how many players are online, files or a database, the other mods' names and versions, errors in our code (the kind and our line, never their text), how often our commands ran and how many players play in each game language. Never player names, chat, addresses or worlds. TEMPEST_NO_STATS=1 in the server's environment turns it off for a whole host. | On or off |
 
 #### Language
 

@@ -79,7 +79,7 @@ heads too. Put the path in an `AssetImage`; Core sends the picture to the viewer
 
 ```java
 if (CoreAPI.runningVersion() >= 56) {   // in a class Main reaches only after this check
-    String head = PlayerHeads.on() ? PlayerHeads.path(viewer, member) : null;   // NONE (the map's player icon) until drawn
+    String head = PlayerHeads.on() ? PlayerHeads.path(viewer, member) : null;   // UNKNOWN (a grey head) until drawn
     cmd.set("#Row #Head.Visible", head != null);
     if (head != null) cmd.set("#Row #Head.AssetPath", head);
 }

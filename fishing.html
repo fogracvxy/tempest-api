@@ -27,7 +27,7 @@
 <header class="top">
   <button class="icon-btn menu-btn" id="menu" type="button" aria-label="Menu">&#9776;</button>
   <a class="brand" href="index.html"><img class="logo" src="assets/icon-192.png" alt="">Tempest Docs</a>
-  <span class="version">Core API 56</span>
+  <span class="version">Core API 57</span>
   <div class="search"><input id="q" type="search" placeholder="Search the docs" autocomplete="off" aria-label="Search"><kbd>Ctrl K</kbd><div class="results" id="results"></div></div>
   <nav class="top-links"><a href="javadoc.html">Javadoc</a><a href="https://discord.gg/Q9PNVCMZXK" target="_blank" rel="noopener">Discord</a><a href="https://www.curseforge.com/hytale/mods/search?search=tempest" target="_blank" rel="noopener">CurseForge</a></nav>
   <button class="icon-btn" id="theme" type="button" aria-label="Light or dark">&#9680;</button>
@@ -66,7 +66,7 @@ fishing.close();                             // in your plugin's shutdown()</cod
 <h3 id="players-heads-as-pictures-playerheads"><a class="anchor" href="#players-heads-as-pictures-playerheads" aria-label="Link to this section">#</a>Players' heads as pictures: <code>PlayerHeads</code> <span class="since" title="Core API version 56">API 56+</span></h3>
 <p>Each player's head, drawn from their own skin when they join and kept on disk, so leaderboards show offline players' heads too. Put the path in an <code>AssetImage</code>; Core sends the picture to the viewer the first time.</p>
 <div class="code"><div class="code-bar"><span>java</span><button class="copy" type="button">Copy</button></div><pre><code class="lang-java">if (CoreAPI.runningVersion() &gt;= 56) {   // in a class Main reaches only after this check
-    String head = PlayerHeads.on() ? PlayerHeads.path(viewer, member) : null;   // NONE (the map's player icon) until drawn
+    String head = PlayerHeads.on() ? PlayerHeads.path(viewer, member) : null;   // UNKNOWN (a grey head) until drawn
     cmd.set("#Row #Head.Visible", head != null);
     if (head != null) cmd.set("#Row #Head.AssetPath", head);
 }</code></pre></div>

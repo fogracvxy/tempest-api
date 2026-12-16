@@ -23,7 +23,6 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - -Daily rewards
 - -Money counter
 - -Shared banks
-- -Keys
 - -Crates
 - -Leaderboards
 - -Shop
@@ -201,7 +200,6 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 **General**
 
-- /keybinds  -Your keys in Controls, and what your own keys run
 - /guide  -This help screen
 - /hud  -Show or hide your money counter; /hud top, left or low moves it
 - /board  -Pick what your board on the right of the screen shows, or hide it

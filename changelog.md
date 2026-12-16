@@ -2,6 +2,46 @@
 
 Every release of the Tempest plugins, newest first.
 
+## 2026-12-15
+
+### Core 1.17.0
+
+- Players whose head is not drawn yet get a grey head with a question mark instead of the map arrow
+- Anonymous usage numbers a few times a day (Tempest plugins and versions, Hytale, Java, errors in our code), so we can fix problems faster; no player data. /tempest stats shows exactly what is sent; off in /tempest > General
+- Slot Machine Pro counts as Pro in /tempest info
+
+### Coins 2.10.0
+
+- deleted save files take their backups with them
+- each player's head on the leaderboards (with Core 1.16 or newer)
+
+### SlotMachine 1.5.0
+
+- no more flickering parts on the Jungle machine, the Bank Vault and the other ATMs and stalls, a Jungle reel window without holes, and every theme on its own button
+- Jungle Temple machine theme, a stone temple with an idol whose eyes glow and jaw opens on a win, torches and swaying vines
+
+### Shop 1.9.5
+
+- Smaller fixes and improvements.
+
+### Events 1.7.1
+
+- deleted save files take their backups with them
+
+### Projects 1.6.3
+
+- deleted save files take their backups with them
+
+### Claims 1.8.0
+
+- A new claim map: arrows to move it, - and + to zoom, Back to me, your head where you stand, a key and numbered steps
+- Players can claim anywhere on new servers: land no longer has to touch (servers that set it keep their setting)
+- /claims protect: an admin protects the place they stand on in one step, no setup needed
+- Protect a whole world, like a lobby, in /tempest > Claims: nobody builds or breaks there
+- Admins make and claim spawn by clicking (/claims town); commands no longer need - or 0 for empty places, and a refusal says what to do
+- /guide explains parties in other worlds, and shows admins how to claim spawn and towns step by step
+- Saving settings no longer redraws the whole world map, only land that looks different
+
 ## 2026-12-12
 
 ### Core 1.16.0
