@@ -17,6 +17,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 **Parties and other worlds**
 
 - Land always belongs to a party, also when you play alone: found one, and it is yours. One party is enough for every world, and its chunks in all worlds count together towards its limit.
+- No party yet? Your first claim makes one with your name. /claims rename <name> changes it.
 
 **Rules and allies**
 
@@ -98,6 +99,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 | `/claims plotuntrust` | Everyone | Stop trusting a player in your plot |
 | `/claims promote` | Everyone | Make a member an assistant |
 | `/claims protect` | Everyone | Admins: protect the place you stand on so nobody builds or breaks there (2 chunks each way if no size) |
+| `/claims rename` | Everyone | Give your party a new name |
 | `/claims renown` | Everyone | Your party's renown and level |
 | `/claims rule` | Everyone | Change a rule: /claims rule visitor doors on |
 | `/claims rules` | Everyone | Who may do what on your land |
@@ -150,6 +152,7 @@ Players found a party with /claims create, invite others, and choose allies.
 | Most members in a party |  | 1 to 200 |
 | Minutes to accept an invite |  | 1 to 1440 |
 | Most allies of a party | Allied parties and single trusted players together. | 0 to 100 |
+| Make a party on the first claim | A player with no party who claims gets one named after them, to rename with /claims rename. Only while founding a party is free. | On or off |
 
 #### Where
 

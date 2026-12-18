@@ -17,6 +17,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 | Command | Who can use it | What it does |
 |---|---|---|
 | `/jobs` | Everyone | Jobs: the jobs, your levels, and how to take one |
+| `/jobs crew` | Everyone | Your crew: workers who gather while you are away |
 | `/jobs info` | Everyone | Your jobs and what they paid today |
 | `/jobs join` | Everyone | Take a job |
 | `/jobs learn` | Everyone | Learn one rank of a job skill |
@@ -117,6 +118,7 @@ Streaks, felled trees and what the server's contracts want pay more.
 | Streak sound | On: a chime that rises with each block of a streak, so players hear it building. | On or off |
 | Streak sound | Plays higher with each block The sound played with each block of a streak, a little higher each time. A sound id from the game; empty: no sound. | SFX_Crystal_Hit, None |
 | Tool tiers, worst first | Each tier above the first adds a job's tool bonus once Material names, worst first: wood, stone, iron... A tool of a better tier pays more, by each job's tool bonus once for every tier above the first. | Text |
+| Logs that fall with the tree pay (%) | Cutting a trunk drops the logs above it. A woodcutter is paid this much of a log's pay for each of them. 100: as if cut one by one; 0: only the logs cut by hand pay. | 0 to 100 |
 | Felled tree: more per log (%) | Cutting a whole tree (its last log) pays this much more of what its logs paid, for each log. Example: 2.5% on a 20-log tree adds 50%. | 0 to 100 |
 | Felled tree: the most (%) | 0 is no tree bonus Cutting a whole tree pays a bonus when its last log falls: more for bigger trees, up to this much. 0: no tree bonus. | 0 to 500 |
 | Felled tree: blocks around a log | How far sideways from a cut log the rest of the tree is looked for. Larger finds wide trees, but can join two trees standing close together. | 1 to 8 |

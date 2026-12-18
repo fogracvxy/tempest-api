@@ -16,6 +16,19 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - It is shown, in the "top" position.
 - /hud hides or shows it. /hud top, /hud left and /hud low move it.
 
+### Keys
+
+- This server adds keys to the game's Settings, Controls. None of them comes with a key bound, so nothing clashes with the game's own: click one there, then press the key you want.
+
+**Tempest keys**
+
+- Tempest menu: opens /guide
+- Ping for your party: look at a block and press it, and your party sees where you mean
+
+**Your own keys**
+
+- You have 3 keys of your own in Controls ("My key 1"...). Choose what each one runs in /keybinds.
+
 
 ## Commands
 
@@ -130,7 +143,7 @@ The look of every Tempest menu, for every player.
 | Your own: background | With "Your own colours": laid over each menu. | A colour |
 | Menu skin | The painted buttons, tabs and panels of every Tempest menu. A new skin shows after a restart. Your own skin: a folder in universe/mods/atomictempest/skins with pictures named as in Core's Skin folder (Button@2x.png...). A picture it does not have stays gold. | Tempest gold, Frostbite, Dark crimson |
 | Painted icons | Painted pictures on this menu's tabs and buttons, and on an empty mailbox or map list. Off: game items, as before. | On or off |
-| Menu key | "Tempest menu" in the game's Controls: each player binds it to a key of their own, then presses it instead of typing a command. Needs Hytale Update 8; this server is older, so there is no key yet. Hytale 0.8 lets servers add keys to the game's Controls. Tempest's come without a key, so they never clash with the game's own: each player picks one. Off: pressing it does nothing (the key still shows in Controls until a restart without Tempest). | On or off |
+| Menu key | "Tempest menu" in the game's Controls: each player binds it to a key of their own, then presses it instead of typing a command. Players pick the key in Settings, Controls. Hytale 0.8 lets servers add keys to the game's Controls. Tempest's come without a key, so they never clash with the game's own: each player picks one. Off: pressing it does nothing (the key still shows in Controls until a restart without Tempest). | On or off |
 | Menu key opens | The command the key runs for the player, without the /. guide: the help screen with every Tempest menu. | Text |
 
 #### Keys in Controls

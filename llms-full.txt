@@ -36,7 +36,7 @@ Core's `Claims` hides which.
 Every API class has a version constant that goes up when something is added. Everything in these APIs is safe to call
 from any thread unless it says otherwise.
 
-**Javadoc:** [Coinflip 1.1.1](javadoc/coinflip/) · [Coins 2.10.0](javadoc/coins/) · [Colorednames 1.1.0](javadoc/colorednames/) · [Core 1.17.0](javadoc/core/) · [Holograms 1.6.3](javadoc/holograms/) · [Jobs 1.5.0](javadoc/jobs/) · [Lottery 1.1.5](javadoc/lottery/) · [Pass 1.6.2](javadoc/pass/) · [Projects 1.6.3](javadoc/projects/) · [Quests 1.10.0](javadoc/quests/) · [Shop 1.9.5](javadoc/shop/) · [SlotMachine 1.5.0](javadoc/slotmachine/)
+**Javadoc:** [Coinflip 1.1.1](javadoc/coinflip/) · [Coins 2.10.0](javadoc/coins/) · [Colorednames 1.1.0](javadoc/colorednames/) · [Core 1.17.2](javadoc/core/) · [Holograms 1.6.3](javadoc/holograms/) · [Jobs 1.6.0](javadoc/jobs/) · [Lottery 1.1.5](javadoc/lottery/) · [Pass 1.6.2](javadoc/pass/) · [Projects 1.6.3](javadoc/projects/) · [Quests 1.10.0](javadoc/quests/) · [Shop 1.9.5](javadoc/shop/) · [SlotMachine 1.5.0](javadoc/slotmachine/)
 
 **Jars:** from the plugins' CurseForge pages; compile against them with `compileOnly`. **Questions and help:** [Discord](https://discord.gg/Q9PNVCMZXK)
 
@@ -663,6 +663,7 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | Command | Who can use it | What it does |
 |---|---|---|
 | `/jobs` | Everyone | Jobs: the jobs, your levels, and how to take one |
+| `/jobs crew` | Everyone | Your crew: workers who gather while you are away |
 | `/jobs info` | Everyone | Your jobs and what they paid today |
 | `/jobs join` | Everyone | Take a job |
 | `/jobs learn` | Everyone | Learn one rank of a job skill |
@@ -724,6 +725,7 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/claims plotuntrust` | Everyone | Stop trusting a player in your plot |
 | `/claims promote` | Everyone | Make a member an assistant |
 | `/claims protect` | Everyone | Admins: protect the place you stand on so nobody builds or breaks there (2 chunks each way if no size) |
+| `/claims rename` | Everyone | Give your party a new name |
 | `/claims renown` | Everyone | Your party's renown and level |
 | `/claims rule` | Everyone | Change a rule: /claims rule visitor doors on |
 | `/claims rules` | Everyone | Who may do what on your land |
@@ -801,6 +803,19 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - It is shown, in the "top" position.
 - /hud hides or shows it. /hud top, /hud left and /hud low move it.
+
+### Keys
+
+- This server adds keys to the game's Settings, Controls. None of them comes with a key bound, so nothing clashes with the game's own: click one there, then press the key you want.
+
+**Tempest keys**
+
+- Tempest menu: opens /guide
+- Ping for your party: look at a block and press it, and your party sees where you mean
+
+**Your own keys**
+
+- You have 3 keys of your own in Controls ("My key 1"...). Choose what each one runs in /keybinds.
 
 
 ## Commands
@@ -916,7 +931,7 @@ The look of every Tempest menu, for every player.
 | Your own: background | With "Your own colours": laid over each menu. | A colour |
 | Menu skin | The painted buttons, tabs and panels of every Tempest menu. A new skin shows after a restart. Your own skin: a folder in universe/mods/atomictempest/skins with pictures named as in Core's Skin folder (Button@2x.png...). A picture it does not have stays gold. | Tempest gold, Frostbite, Dark crimson |
 | Painted icons | Painted pictures on this menu's tabs and buttons, and on an empty mailbox or map list. Off: game items, as before. | On or off |
-| Menu key | "Tempest menu" in the game's Controls: each player binds it to a key of their own, then presses it instead of typing a command. Needs Hytale Update 8; this server is older, so there is no key yet. Hytale 0.8 lets servers add keys to the game's Controls. Tempest's come without a key, so they never clash with the game's own: each player picks one. Off: pressing it does nothing (the key still shows in Controls until a restart without Tempest). | On or off |
+| Menu key | "Tempest menu" in the game's Controls: each player binds it to a key of their own, then presses it instead of typing a command. Players pick the key in Settings, Controls. Hytale 0.8 lets servers add keys to the game's Controls. Tempest's come without a key, so they never clash with the game's own: each player picks one. Off: pressing it does nothing (the key still shows in Controls until a restart without Tempest). | On or off |
 | Menu key opens | The command the key runs for the player, without the /. guide: the help screen with every Tempest menu. | Text |
 
 #### Keys in Controls
@@ -1415,6 +1430,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - -Daily rewards
 - -Money counter
 - -Shared banks
+- -Keys
 - -Crates
 - -Leaderboards
 - -Shop
@@ -1592,6 +1608,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 **General**
 
+- /keybinds  -Your keys in Controls, and what your own keys run
 - /guide  -This help screen
 - /hud  -Show or hide your money counter; /hud top, left or low moves it
 - /board  -Pick what your board on the right of the screen shows, or hide it
@@ -3091,6 +3108,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 | Command | Who can use it | What it does |
 |---|---|---|
 | `/jobs` | Everyone | Jobs: the jobs, your levels, and how to take one |
+| `/jobs crew` | Everyone | Your crew: workers who gather while you are away |
 | `/jobs info` | Everyone | Your jobs and what they paid today |
 | `/jobs join` | Everyone | Take a job |
 | `/jobs learn` | Everyone | Learn one rank of a job skill |
@@ -3191,6 +3209,7 @@ Streaks, felled trees and what the server's contracts want pay more.
 | Streak sound | On: a chime that rises with each block of a streak, so players hear it building. | On or off |
 | Streak sound | Plays higher with each block The sound played with each block of a streak, a little higher each time. A sound id from the game; empty: no sound. | SFX_Crystal_Hit, None |
 | Tool tiers, worst first | Each tier above the first adds a job's tool bonus once Material names, worst first: wood, stone, iron... A tool of a better tier pays more, by each job's tool bonus once for every tier above the first. | Text |
+| Logs that fall with the tree pay (%) | Cutting a trunk drops the logs above it. A woodcutter is paid this much of a log's pay for each of them. 100: as if cut one by one; 0: only the logs cut by hand pay. | 0 to 100 |
 | Felled tree: more per log (%) | Cutting a whole tree (its last log) pays this much more of what its logs paid, for each log. Example: 2.5% on a 20-log tree adds 50%. | 0 to 100 |
 | Felled tree: the most (%) | 0 is no tree bonus Cutting a whole tree pays a bonus when its last log falls: more for bigger trees, up to this much. 0: no tree bonus. | 0 to 500 |
 | Felled tree: blocks around a log | How far sideways from a cut log the rest of the tree is looked for. Larger finds wide trees, but can join two trees standing close together. | 1 to 8 |
@@ -3335,6 +3354,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 **Parties and other worlds**
 
 - Land always belongs to a party, also when you play alone: found one, and it is yours. One party is enough for every world, and its chunks in all worlds count together towards its limit.
+- No party yet? Your first claim makes one with your name. /claims rename <name> changes it.
 
 **Rules and allies**
 
@@ -3416,6 +3436,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 | `/claims plotuntrust` | Everyone | Stop trusting a player in your plot |
 | `/claims promote` | Everyone | Make a member an assistant |
 | `/claims protect` | Everyone | Admins: protect the place you stand on so nobody builds or breaks there (2 chunks each way if no size) |
+| `/claims rename` | Everyone | Give your party a new name |
 | `/claims renown` | Everyone | Your party's renown and level |
 | `/claims rule` | Everyone | Change a rule: /claims rule visitor doors on |
 | `/claims rules` | Everyone | Who may do what on your land |
@@ -3468,6 +3489,7 @@ Players found a party with /claims create, invite others, and choose allies.
 | Most members in a party |  | 1 to 200 |
 | Minutes to accept an invite |  | 1 to 1440 |
 | Most allies of a party | Allied parties and single trusted players together. | 0 to 100 |
+| Make a party on the first claim | A player with no party who claims gets one named after them, to rename with /claims rename. Only while founding a party is free. | On or off |
 
 #### Where
 
@@ -4103,7 +4125,7 @@ Players' names in a colour, in chat and over their heads. Players pick theirs in
 |---|---|---|
 | ColoredNames is on | Off: every name has the game's own colour again; what players have is kept. | On or off |
 | Colour names in chat | Only the game's own chat line; another chat mod's format is left as it is. | On or off |
-| Colour the name over players' heads | Needs Hytale Update 8; this server is older, so only chat is coloured. | On or off |
+| Colour the name over players' heads | Everyone near sees it. | On or off |
 | Who may have a name colour | Admins can also stop one player: /names admin block <player> - 0. | Everyone, Only with colorednames.use |
 | Players may buy colours | In /names, for each colour's price. The coins leave the economy. | On or off |
 
@@ -4152,7 +4174,7 @@ A prefix like [VIP] in front of the name, in chat and over the head. Players pic
 |---|---|---|
 | Prefixes are on | Off: no prefixes anywhere; what players have is kept. | On or off |
 | Frame around prefixes | For every prefix, in chat and over the head. | [VIP], «VIP», {VIP}, (VIP), <VIP>, \|VIP\|, ¤VIP¤, ×VIP×, VIP |
-| Prefix over the head too | Needs Hytale Update 8; this server is older, so prefixes show in chat only. | On or off |
+| Prefix over the head too | The name over the head starts with it, in the name's colour. | On or off |
 | Prefix on its own line | Over the head: [VIP] in its own colour above the name. Off: in front of the name, in the name's colour. | On or off |
 | Height of the prefix line | Blocks over the feet. Raise it if the line covers the name. | 1.5 to 4 |
 | Their own prefix | Players type their own prefix and pick its colour. Permission colorednames.prefix.custom, or bought, or a reward (prefix:custom). | Off, Permission, bought or reward, Everyone |
@@ -7763,9 +7785,9 @@ The javadoc lists every public class and method of each plugin's API, for the ne
 - [Coinflip 1.1.1](javadoc/coinflip/)
 - [Coins 2.10.0](javadoc/coins/)
 - [Colorednames 1.1.0](javadoc/colorednames/)
-- [Core 1.17.0](javadoc/core/)
+- [Core 1.17.2](javadoc/core/)
 - [Holograms 1.6.3](javadoc/holograms/)
-- [Jobs 1.5.0](javadoc/jobs/)
+- [Jobs 1.6.0](javadoc/jobs/)
 - [Lottery 1.1.5](javadoc/lottery/)
 - [Pass 1.6.2](javadoc/pass/)
 - [Projects 1.6.3](javadoc/projects/)
@@ -7779,6 +7801,43 @@ Core's stable API is `com.atomictempest.core` (except `Main`) and its `economy`,
 # Changelog
 
 Every release of the Tempest plugins, newest first.
+
+## 2026-12-18
+
+### Core 1.17.2
+
+- The settings of the new Jobs crew in every language.
+
+### Jobs 1.6.0
+
+- New: the crew. Hire workers who gather for you, even while you are offline (/jobs crew, or Crew on the jobs page).
+- A worker for a job you hold (the first one is free) gathers that job's items into a crate while you play and while you are away, animated on the page. Level it up (milestones double what it gathers), buy Stamina for longer shifts and bigger crates, give a pep talk, click golden moments, then collect the crate (saved first) or sell it.
+- While you were away: a few seconds after joining, a page shows what each worker brought back, with Collect all and Sell all, and a tip when a worker stopped early. It waits until no other window is open.
+- A sound for every crew moment (hire, level up, milestone, collect, sell, golden moments, the away report), each one picked in /tempest, or none, with its loudness.
+- Admins set everything in /tempest, "Jobs crew" and "Jobs crew items": what each job's worker gathers and how fast, prices, hours, crates, a daily coin limit, the away report, the sounds and the looks.
+- Free: one worker up to level 25. Pro: a worker for every job, up to level 200.
+- Woodcutters are paid for the whole tree: the logs that fall when you cut a trunk now pay (100% by default, /tempest "Logs that fall with the tree pay").
+- Big trees' thick "full" trunk logs now pay like any log, and start the tree feller skill.
+- The felled-tree bonus now fires when the tree comes down, once per tree.
+
+## 2026-12-17
+
+### Core 1.17.1
+
+- Admin screen texts for Claims' new "Make a party on the first claim" setting, in every language.
+
+### Jobs 1.5.1
+
+- With VeinMining, the first ore of every vein is paid now, like the rest of the vein.
+
+### Claims 1.9.0
+
+- Claim in one click, and your chests stay safe from other players' benches and vein mining
+- A player without a party just picks land and presses Claim: a party with their name is made for them (on/off in /tempest, only while founding a party is free). /claims rename gives it a new name.
+- Crafting benches use every chest within 14 blocks (up to 64 with GrabFromFar), whoever owns it. Chests in land where the player may not open chests are now left out of the bench, so nobody crafts with your materials from outside.
+- RepairBench pays repairs from nearby chests: one that reaches chests in another party's land can't be used there.
+- With VeinMining, one break could take blocks inside other parties' claims. A vein that would reach such land is now refused, and every block inside claims stays protected.
+- The claim map no longer says "Too many: room for 0 more" to a player who has no party yet.
 
 ## 2026-12-15
 

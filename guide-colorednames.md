@@ -42,7 +42,7 @@ Players' names in a colour, in chat and over their heads. Players pick theirs in
 |---|---|---|
 | ColoredNames is on | Off: every name has the game's own colour again; what players have is kept. | On or off |
 | Colour names in chat | Only the game's own chat line; another chat mod's format is left as it is. | On or off |
-| Colour the name over players' heads | Needs Hytale Update 8; this server is older, so only chat is coloured. | On or off |
+| Colour the name over players' heads | Everyone near sees it. | On or off |
 | Who may have a name colour | Admins can also stop one player: /names admin block <player> - 0. | Everyone, Only with colorednames.use |
 | Players may buy colours | In /names, for each colour's price. The coins leave the economy. | On or off |
 
@@ -91,7 +91,7 @@ A prefix like [VIP] in front of the name, in chat and over the head. Players pic
 |---|---|---|
 | Prefixes are on | Off: no prefixes anywhere; what players have is kept. | On or off |
 | Frame around prefixes | For every prefix, in chat and over the head. | [VIP], «VIP», {VIP}, (VIP), <VIP>, \|VIP\|, ¤VIP¤, ×VIP×, VIP |
-| Prefix over the head too | Needs Hytale Update 8; this server is older, so prefixes show in chat only. | On or off |
+| Prefix over the head too | The name over the head starts with it, in the name's colour. | On or off |
 | Prefix on its own line | Over the head: [VIP] in its own colour above the name. Off: in front of the name, in the name's colour. | On or off |
 | Height of the prefix line | Blocks over the feet. Raise it if the line covers the name. | 1.5 to 4 |
 | Their own prefix | Players type their own prefix and pick its colour. Permission colorednames.prefix.custom, or bought, or a reward (prefix:custom). | Off, Permission, bought or reward, Everyone |

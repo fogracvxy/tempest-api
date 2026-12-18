@@ -2,6 +2,43 @@
 
 Every release of the Tempest plugins, newest first.
 
+## 2026-12-18
+
+### Core 1.17.2
+
+- The settings of the new Jobs crew in every language.
+
+### Jobs 1.6.0
+
+- New: the crew. Hire workers who gather for you, even while you are offline (/jobs crew, or Crew on the jobs page).
+- A worker for a job you hold (the first one is free) gathers that job's items into a crate while you play and while you are away, animated on the page. Level it up (milestones double what it gathers), buy Stamina for longer shifts and bigger crates, give a pep talk, click golden moments, then collect the crate (saved first) or sell it.
+- While you were away: a few seconds after joining, a page shows what each worker brought back, with Collect all and Sell all, and a tip when a worker stopped early. It waits until no other window is open.
+- A sound for every crew moment (hire, level up, milestone, collect, sell, golden moments, the away report), each one picked in /tempest, or none, with its loudness.
+- Admins set everything in /tempest, "Jobs crew" and "Jobs crew items": what each job's worker gathers and how fast, prices, hours, crates, a daily coin limit, the away report, the sounds and the looks.
+- Free: one worker up to level 25. Pro: a worker for every job, up to level 200.
+- Woodcutters are paid for the whole tree: the logs that fall when you cut a trunk now pay (100% by default, /tempest "Logs that fall with the tree pay").
+- Big trees' thick "full" trunk logs now pay like any log, and start the tree feller skill.
+- The felled-tree bonus now fires when the tree comes down, once per tree.
+
+## 2026-12-17
+
+### Core 1.17.1
+
+- Admin screen texts for Claims' new "Make a party on the first claim" setting, in every language.
+
+### Jobs 1.5.1
+
+- With VeinMining, the first ore of every vein is paid now, like the rest of the vein.
+
+### Claims 1.9.0
+
+- Claim in one click, and your chests stay safe from other players' benches and vein mining
+- A player without a party just picks land and presses Claim: a party with their name is made for them (on/off in /tempest, only while founding a party is free). /claims rename gives it a new name.
+- Crafting benches use every chest within 14 blocks (up to 64 with GrabFromFar), whoever owns it. Chests in land where the player may not open chests are now left out of the bench, so nobody crafts with your materials from outside.
+- RepairBench pays repairs from nearby chests: one that reaches chests in another party's land can't be used there.
+- With VeinMining, one break could take blocks inside other parties' claims. A vein that would reach such land is now refused, and every block inside claims stays protected.
+- The claim map no longer says "Too many: room for 0 more" to a player who has no party yet.
+
 ## 2026-12-15
 
 ### Core 1.17.0

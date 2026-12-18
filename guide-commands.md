@@ -233,6 +233,7 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | Command | Who can use it | What it does |
 |---|---|---|
 | `/jobs` | Everyone | Jobs: the jobs, your levels, and how to take one |
+| `/jobs crew` | Everyone | Your crew: workers who gather while you are away |
 | `/jobs info` | Everyone | Your jobs and what they paid today |
 | `/jobs join` | Everyone | Take a job |
 | `/jobs learn` | Everyone | Learn one rank of a job skill |
@@ -294,6 +295,7 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/claims plotuntrust` | Everyone | Stop trusting a player in your plot |
 | `/claims promote` | Everyone | Make a member an assistant |
 | `/claims protect` | Everyone | Admins: protect the place you stand on so nobody builds or breaks there (2 chunks each way if no size) |
+| `/claims rename` | Everyone | Give your party a new name |
 | `/claims renown` | Everyone | Your party's renown and level |
 | `/claims rule` | Everyone | Change a rule: /claims rule visitor doors on |
 | `/claims rules` | Everyone | Who may do what on your land |
