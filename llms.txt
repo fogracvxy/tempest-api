@@ -4,7 +4,7 @@
 
 
 ## Welcome
-- [Introduction](index.md): Run the Tempest plugins on your Hytale server, and build on them.
+- [Tempest for Hytale](index.md): Economy, jobs, shops, crates, quests, land claims and more for your Hytale server. Every setting in game.
 - [Plugins and downloads](plugins.md): Every Tempest plugin, what it does, whether it has a Pro edition, and where to download it.
 - [Hytale Update 8](update-8.md): What the Tempest plugins do with Hytale Update 8 (0.8): keys in Controls, names in colour over heads, words in the world, and more.
 
@@ -24,7 +24,8 @@
 - [Contracts and bounties](guide-contracts.md): Player contracts, server orders, the market, ranks and bounties.
 - [Town projects](guide-projects.md): Buildings the players build together.
 - [Town](guide-town.md): Features the town unlocks, and the mayor.
-- [Jobs](guide-jobs.md): Paid work with job levels.
+- [Jobs](guide-jobs.md): Paid work with job levels, and the crew: workers who gather while players are offline.
+- [The Jobs crew](crew.md): Workers who gather for your players, even while they are offline. New in Jobs 1.6.0.
 - [Trade](guide-trade.md): Safe trades between players.
 - [Claims](guide-claims.md): Land claims for parties: protection, the claim page and map, taxes and upkeep.
 - [Claims: spawn, land limits and protection](claims-howto.md): How parties claim land in every world, protect spawn and towns with server land, give parties more land or none at all, and keep explosions and monsters out.
@@ -43,6 +44,7 @@
 - [Big servers](big-servers.md): How the Tempest plugins hold up with hundreds of players, what was tested, and how to set up a big server or network.
 
 ## Developers: start here
+- [API introduction](api.md): Use the Tempest plugins from your own plugin or content mod, and build on them.
 - [Quick start](quick-start.md): From an empty plugin to one that pays players and reads their level, in five steps.
 - [Link your mod to Tempest](link-your-mod.md): Make your leveling, party, claims or gameplay mod work with all 16 Tempest plugins by talking to Tempest Core once.
 - [Setting up a plugin](setup.md): Dependencies, Registrations, config files and which Core is installed.

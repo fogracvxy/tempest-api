@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Jobs crew · Tempest plugins docs</title>
+<meta name="description" content="Workers who gather for your players, even while they are offline. New in Jobs 1.6.0.">
+<meta name="theme-color" content="#F1C40F">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tempest plugins for Hytale">
+<meta property="og:title" content="The Jobs crew · Tempest plugins docs">
+<meta property="og:description" content="Workers who gather for your players, even while they are offline. New in Jobs 1.6.0.">
+<meta property="og:url" content="https://fogracvxy.github.io/tempest-api/crew.html">
+<meta property="og:image" content="https://fogracvxy.github.io/tempest-api/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="The Tempest plugin suite for Hytale servers">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://fogracvxy.github.io/tempest-api/assets/og-image.jpg">
+<link rel="stylesheet" href="site.css">
+<script src="site.js"></script>
+</head>
+<body>
+<header class="top">
+  <button class="icon-btn menu-btn" id="menu" type="button" aria-label="Menu">&#9776;</button>
+  <a class="brand" href="index.html"><img class="logo" src="assets/icon-192.png" alt="">Tempest Docs</a>
+  <span class="version">Core API 57</span>
+  <div class="search"><input id="q" type="search" placeholder="Search the docs" autocomplete="off" aria-label="Search"><kbd>Ctrl K</kbd><div class="results" id="results"></div></div>
+  <nav class="top-links"><a href="javadoc.html">Javadoc</a><a href="https://discord.gg/Q9PNVCMZXK" target="_blank" rel="noopener">Discord</a><a href="https://www.curseforge.com/hytale/mods/search?search=tempest" target="_blank" rel="noopener">CurseForge</a></nav>
+  <button class="icon-btn" id="theme" type="button" aria-label="Light or dark">&#9680;</button>
+</header>
+<div class="layout">
+  <aside class="side"><h4>Welcome</h4><a href="index.html">Tempest for Hytale</a><a href="plugins.html">Plugins and downloads</a><a href="update-8.html">Hytale Update 8</a><h4>Server guide</h4><a href="server-guide.html">Server guide</a><a href="players.html">For players</a><a href="help.html">Help and problems</a><a href="guide-commands.html">All commands and permissions</a><a href="guide-core.html">Core</a><a href="guide-economy.html">Economy (Coins)</a><a href="guide-holograms.html">Holograms</a><a href="guide-shop.html">Shop</a><a href="guide-crates.html">Crates</a><a href="guide-quests.html">Quests</a><a href="guide-pass.html">Battle pass</a><a href="guide-events.html">Events</a><a href="guide-contracts.html">Contracts and bounties</a><a href="guide-projects.html">Town projects</a><a href="guide-town.html">Town</a><a href="guide-jobs.html">Jobs</a><a href="crew.html" class="here">The Jobs crew</a><a href="guide-trade.html">Trade</a><a href="guide-claims.html">Claims</a><a href="claims-howto.html">Claims: spawn and limits</a><a href="guide-colorednames.html">Coloured names</a><a href="guide-slots.html">Slot machines</a><a href="guide-lottery.html">Lottery</a><a href="guide-coinflip.html">Coinflip</a><a href="leveling-mods.html">Leveling mods</a><a href="skill-icons.html">Your own skill icons</a><a href="economies.html">Economies</a><a href="switching.html">Switching to Tempest</a><h4>Saving and networks</h4><a href="saving-and-backups.html"><span class="badge">NEW</span>Saving and backups</a><a href="networks.html"><span class="badge">NEW</span>Database and server networks</a><a href="big-servers.html"><span class="badge">NEW</span>Big servers</a><h4>Developers: start here</h4><a href="api.html">API introduction</a><a href="quick-start.html">Quick start</a><a href="link-your-mod.html">Link your mod to Tempest</a><a href="setup.html">Setting up a plugin</a><a href="versions.html">API versions</a><h4>Core API</h4><a href="money.html">Money</a><a href="actions.html">Player actions</a><a href="settings.html">Settings and menus</a><a href="hud.html">Boards, HUD and placeholders</a><a href="rewards.html">Rewards, mail and boosts</a><a href="claims.html">Land claims and renown</a><a href="world.html">Map, hub, town and demand</a><a href="safety.html">Safety and helpers</a><a href="storage.html"><span class="badge">NEW</span>Databases and networks</a><h4>Leveling and skills API</h4><a href="levels.html">Player levels</a><a href="skills.html">Skills (MMO Skill Tree)</a><a href="fishing.html">Fishing mods</a><h4>Plugin APIs</h4><a href="quests.html">Quests</a><a href="crates.html">Crates</a><a href="holograms.html">Holograms</a><a href="coinflip.html">Coinflip</a><a href="jobs.html">Jobs</a><a href="projects.html">Town projects</a><a href="pass.html">Battle pass</a><a href="colorednames.html">Name colours</a><a href="games.html">Lottery, slots and shop</a><h4>More</h4><a href="integrations.html">Integrations</a><a href="content.html">Content mods (JSON)</a><a href="rules.html">Rules of thumb</a><h4>Reference</h4><a href="javadoc.html">Javadoc</a><a href="changelog.html">Changelog</a></aside>
+  <main>
+    <div class="crumbs">Server guide</div>
+    <h1>The Jobs crew</h1>
+    <p class="lead">Workers who gather for your players, even while they are offline. New in Jobs 1.6.0.</p>
+    <article>
+<figure><img src="assets/crew/scene.jpg" alt="The crew at night: the miner, woodcutter, farmer and angler work by the cabin while their owner sleeps" loading="lazy"><figcaption>The crew at night: the miner, woodcutter, farmer and angler work by the cabin while their owner sleeps</figcaption></figure>
+<p>Players hire a worker for a job they hold. It gathers that job's items into its crate while they play <strong>and while they are away</strong>, until its hours are over or the crate is full. When they come back, the away report shows what each worker brought, and one click collects it or sells it. Players come back for their crate; the crew gives them a reason to.</p>
+<p>Everything is set in game, in <code>/tempest</code>, tabs <strong>Jobs crew</strong> and <strong>Jobs crew items</strong>. Nothing to configure by hand.</p>
+<h2 id="for-players"><a class="anchor" href="#for-players" aria-label="Link to this section">#</a>For players</h2>
+<ol><li><strong>Take a job</strong> with <code>/jobs</code> (or <code>/jobs join &lt;job&gt;</code>). A worker can only work in a job you hold.</li><li><strong>Hire a worker</strong>: <code>/jobs crew</code>, or <strong>Crew</strong> on the jobs page. Your first worker is free.</li><li><strong>Leave it working.</strong> It works for 4 hours after you last looked in (Stamina adds more), and stops early when its crate is full.</li><li><strong>Come back.</strong> A few seconds after you join, <strong>While you were away</strong> shows each worker's haul, with <strong>Collect all</strong>, <strong>Sell all</strong> and <strong>Open the crew</strong>.</li><li><p><strong>Grow it</strong> on the crew page:</p>
+<ul><li><strong>Level up</strong>: more items an hour. A worker is never above your own level in that job, so playing feeds the crew.</li><li><strong>Milestones</strong> at levels 10, 25, 50, 100, 150 and 200 each double what it gathers.</li><li><strong>Stamina</strong>: one more hour of work for each one bought.</li><li><strong>Bigger crate</strong>: room for 500 more items each time.</li><li><strong>Pep talk</strong>: double speed for 30 seconds, every 2 minutes.</li><li><strong>Golden moments</strong>: while the crew page is open, now and then a golden button appears over a worker. Click it within 20 seconds for seven times the speed for a minute.</li></ul></li><li><strong>Collect or sell.</strong> Collect puts the items in your inventory (through the mailbox, so nothing is lost when it is full); Sell turns the crate into coins at once.</li></ol>
+<p>You can rename your workers, and (when the server allows it) pick their look from eight animated workers.</p>
+<figure><img src="assets/crew/away-report.jpg" alt="While you were away: each worker&#x27;s items, why it stopped, and Collect all or Sell all" loading="lazy"><figcaption>While you were away: each worker's items, why it stopped, and Collect all or Sell all</figcaption></figure>
+<figure><img src="assets/crew/crew-page.jpg" alt="The crew page: the worker at work, its milestone, the crate and what it gathers, and the upgrades" loading="lazy"><figcaption>The crew page: the worker at work, its milestone, the crate and what it gathers, and the upgrades</figcaption></figure>
+<h2 id="for-admins"><a class="anchor" href="#for-admins" aria-label="Link to this section">#</a>For admins</h2>
+<p>Two tabs in <code>/tempest</code>. Every number below is the default; change any of them.</p>
+<div class="table"><table><thead><tr><th>Part</th><th>What you set</th></tr></thead><tbody><tr><td>The crew</td><td>Crew on or off, workers a player may have, highest worker level, worker never above its owner's job level</td></tr><tr><td>Prices</td><td>First worker free, hiring (500), level 2 (40) and how much more each level costs (15%), milestone levels and multiplier</td></tr><tr><td>Rest and the crate</td><td>Hours a worker works (4), whether workers gather while the server is off, Stamina (+1 hour each, at most 20), crate size (2,000)</td></tr><tr><td>Crate upgrades</td><td>On or off, items each upgrade adds (500), most upgrades (20), first price and growth</td></tr><tr><td>Selling and limits</td><td>Players may sell the crate, the share of the price paid (100%), <strong>most coins from the crew a day</strong> (0: no limit)</td></tr><tr><td>Players choose</td><td>What their worker gathers, renaming, picking a look</td></tr><tr><td>Pep talk and golden moments</td><td>On or off, multiplier, seconds, cooldown, chance a minute</td></tr><tr><td>Away report</td><td>The page on joining, items before it opens (10), seconds after joining (6), how long it waits for a free moment, items shown per worker, the chat line when the page does not open</td></tr><tr><td>Sounds</td><td>Crew sounds on or off, loudness, and the sound of every moment: report, hire, level up, milestone, upgrades, pep talk, golden moments, collect, sell, a failure (none at first)</td></tr></tbody></table></div>
+<p><strong>Jobs crew items</strong> has a table for each job: what its worker gathers, how many an hour at worker level 1, from which worker level, and what each sells for, plus coins an hour and the job's worker look. A miner starts with stone and copper; iron, silver, gold, emerald, thorium and diamond come at higher worker levels.</p>
+<figure><img src="assets/crew/workers.jpg" alt="Eight animated workers, one for each job" loading="lazy"><figcaption>Eight animated workers, one for each job</figcaption></figure>
+<h2 id="keeping-your-economy-healthy"><a class="anchor" href="#keeping-your-economy-healthy" aria-label="Link to this section">#</a>Keeping your economy healthy</h2>
+<ul><li><strong>Items first.</strong> Workers gather items, not money. Coins only come when a crate is sold, at your prices and your share. Lower "Share of the price paid" if crates sell for too much.</li><li><strong>Set a daily limit.</strong> "Most coins from the crew a day" is off at first. On a busy economy, set it to about what an hour of active job pay is, so playing always pays more than idling.</li><li><strong>Upgrades take coins out.</strong> Levels, Stamina and bigger crates cost more each time (15%, 40% and 60% at first), and that money leaves the economy.</li><li><strong>Playing feeds idling.</strong> With the job level cap on, a worker can only be as high as its owner's level in that job.</li><li>A level 25 miner fills a 2,000-item crate in well under an hour. If that is too fast for your server, lower the per-hour numbers in <strong>Jobs crew items</strong> or the crate size.</li></ul>
+<h2 id="free-and-pro"><a class="anchor" href="#free-and-pro" aria-label="Link to this section">#</a>Free and Pro</h2>
+<div class="table"><table><thead><tr><th></th><th>Free</th><th>Pro</th></tr></thead><tbody><tr><td>Workers</td><td>One</td><td>A worker for every job (8 at first)</td></tr><tr><td>Highest level</td><td>25</td><td>200</td></tr><tr><td>Away report, sounds, upgrades, pep talks, golden moments</td><td>Yes</td><td>Yes</td></tr></tbody></table></div>
+<p>A Pro jar replaces the free one and keeps every worker. If a server goes back to free, workers keep their level; they just cannot go past 25.</p>
+<h2 id="questions"><a class="anchor" href="#questions" aria-label="Link to this section">#</a>Questions</h2>
+<p><strong>Do workers gather while the server is off?</strong> Yes, by default: on start, the time the server was down counts. Turn off "Workers gather while the server is off" and only time the server runs counts (a quick restart never counts as downtime).</p>
+<p><strong>The away report does not open.</strong> It opens only when the crew gathered at least "Items before the page opens" (10) since the player left, and waits until no other window is open. Otherwise the chat line says it.</p>
+<p><strong>A player lets a worker go.</strong> "Dismiss worker" asks twice, then puts its crate in the player's inventory first. Hiring again costs the normal price: the free worker is once per player.</p>
+<p><strong>Turning the crew off</strong> keeps every worker for when it is on again.</p>
+<p>See also: <a href="guide-jobs.html">Jobs</a> for every job, command and setting.</p>
+    </article>
+    <nav class="pager"><a class="prev" href="guide-jobs.html"><small>Previous</small>Jobs</a><a class="next" href="guide-trade.html"><small>Next</small>Trade</a></nav>
+    <footer class="foot">Tempest plugins for Hytale by AtomicTempest. Not made or endorsed by Hypixel Studios. · <a href="crew.md">This page as Markdown</a> · <a href="llms.txt">llms.txt</a></footer>
+  </main>
+  <aside class="toc"><h5>On this page</h5><a href="#for-players">For players</a><a href="#for-admins">For admins</a><a href="#keeping-your-economy-healthy">Keeping your economy healthy</a><a href="#free-and-pro">Free and Pro</a><a href="#questions">Questions</a></aside>
+</div>
+</body>
+</html>

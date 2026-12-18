@@ -1,6 +1,6 @@
 # Jobs
 
-Paid work with job levels.
+Paid work with job levels, and the crew: workers who gather while players are offline.
 
 ## What players read in /guide
 

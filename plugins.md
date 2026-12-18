@@ -31,7 +31,7 @@ holograms...): they never break what a server already has. Core, Economy and eve
 | Tempest Battle Pass | Seasons with tiers, free and premium rewards, XP from everything players do | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-pass) |
 | Tempest Events | Server events with boosts, community goals, the server fund, supply drops | Free | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-events) |
 | Tempest Contracts | Player contracts, server orders, the market, trader ranks, bounties | Free | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-contracts) |
-| Tempest Jobs | Paid work with levels, titles, streaks, rewards; Pro adds skill trees, prestige and more | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-jobs) |
+| Tempest Jobs | Paid work with levels, titles, streaks, rewards, and [the crew](crew.html): workers who gather while players are offline; Pro adds skill trees, prestige, a worker for every job and more | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-jobs) |
 | Tempest Projects | Buildings the players build together, block by block, from donations | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-projects) |
 | Tempest Town | Features the town unlocks as it grows, and a mayor | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-town) |
 | Tempest Claims | Land claims for parties: protection, the claim page and map, taxes and upkeep | Free | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-claims) |

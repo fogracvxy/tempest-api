@@ -1,44 +1,35 @@
-# Introduction
+# Tempest for Hytale
 
-Run the Tempest plugins on your Hytale server, and build on them.
+Economy, jobs, shops, crates, quests, land claims and more for your Hytale server. Every setting in game.
 
-The Tempest plugins can be used from other plugins (Java) and from content mods that have no code (JSON assets). **Core** is the base: everything shared is in `com.atomictempest.core`
-(events, leaderboards, help, settings, HUD lines, perks, and the economy bridge). Each plugin has its own small `api`
-package.
+<div class="hero"><div><span class="new">NEW IN JOBS 1.6.0</span><p><b>The crew.</b> Workers who gather for your players while they are offline, and a "While you were away" report with everything they brought when the players come back.</p><a class="go" href="crew.html">Meet the crew</a><a class="go alt" href="plugins.html">Plugins and downloads</a></div><a href="crew.html"><img src="assets/crew/scene.jpg" alt="The Jobs crew working at night by the cabin"></a></div>
 
-| Plugin | Manifest id | API |
-|---|---|---|
-| Core | `AtomicTempest:Core` | `com.atomictempest.core` (`economy.Economies`, events, leaderboards, help, settings, HUD lines, perks) |
-| Coins | `AtomicTempest:Coins` | `com.atomictempest.coins.api.CoinsAPI` (what only Coins has), `CoinStacks` |
-| Quests | `AtomicTempest:Quests` | `com.atomictempest.quests.api.QuestsAPI` |
-| Lottery | `AtomicTempest:Lottery` | `com.atomictempest.lottery.api.LotteryAPI` |
-| SlotMachine | `AtomicTempest:SlotMachine` | `com.atomictempest.slotmachine.api.SlotMachineAPI` |
-| Shop | `AtomicTempest:Shop` | `com.atomictempest.shop.api.ShopAPI` |
-| Coinflip | `AtomicTempest:Coinflip` | `com.atomictempest.coinflip.api.CoinflipAPI`, `RoomMode` |
-| Events | `AtomicTempest:Events` | no API of its own: it turns on Core's `Boosts` (below) and has placeholders |
-| Contracts | `AtomicTempest:Contracts` | no API of its own: the `contract_deliver` action, the `contract_pay` boost kind and placeholders |
-| Projects | `AtomicTempest:Projects` | `com.atomictempest.projects.api.ProjectsAPI` (the buildings and their states); the `projects_donate` action (amount: items given), `projects_coins` (amount: coins given) and the `projects_open` placeholder |
-| Town | `AtomicTempest:Town` | no API of its own: it decides Core's `Unlocks` (below), and has the `town_unlocked`, `town_total`, `town_mayor`, `town_season` and `town_season_days` placeholders |
-| Crates | `AtomicTempest:Crates` | no API of its own: the `crate_open` action and `Announcements.BIG_WIN` |
-| Holograms | `AtomicTempest:Holograms` | `com.atomictempest.holograms.api.Holograms` (and `Hologram`, `TextArt`, `Rankings`...) |
-| Pass | `AtomicTempest:Pass` | `com.atomictempest.pass.api.PassAPI` |
-| Jobs | `AtomicTempest:Jobs` | `com.atomictempest.jobs.api.JobsAPI` |
-| Trade | `AtomicTempest:Trade` | no API of its own: the `trade_done` action |
-| Claims | `AtomicTempest:Claims` | no API of its own: it answers Core's `Claims` (below) for every plugin, the `claims_claim`, `claims_party` and `claims_renown_level` actions, party renown (API 26), and the `claims_party`, `claims_chunks`, `claims_limit`, `claims_bank` and `claims_here` placeholders |
+Tempest is a set of 18 plugins for Hytale servers. **Tempest Core** is the free base every plugin needs. Each plugin
+works on its own; installed together they connect: quests count crate openings, events boost the shop, jobs pay more
+for what contracts ask for. No config files: every setting is in game, in `/tempest`, in your players' language.
 
-With **Endless Leveling** or **MMO Skill Tree** installed, Core's `Levels` and `Skills` give every plugin player
-levels, skills and what happens in them, without depending on either mod.
+## Start here
 
-The economy can be **Tempest Economy (Coins)** or any economy registered with **VaultUnlocked** (GlymeraMerchant,
-Ecotale...): Core's `Economies` hides which. Land claims come from **Tempest Claims** or, read-only, **Simple Claims**:
-Core's `Claims` hides which.
 
-Every API class has a version constant that goes up when something is added. Everything in these APIs is safe to call
-from any thread unless it says otherwise.
 
-**Javadoc:** [Coinflip 1.1.1](javadoc/coinflip/) · [Coins 2.10.0](javadoc/coins/) · [Colorednames 1.1.0](javadoc/colorednames/) · [Core 1.17.2](javadoc/core/) · [Holograms 1.6.3](javadoc/holograms/) · [Jobs 1.6.0](javadoc/jobs/) · [Lottery 1.1.5](javadoc/lottery/) · [Pass 1.6.2](javadoc/pass/) · [Projects 1.6.3](javadoc/projects/) · [Quests 1.10.0](javadoc/quests/) · [Shop 1.9.5](javadoc/shop/) · [SlotMachine 1.5.0](javadoc/slotmachine/)
+## What's new
 
-**Jars:** from the plugins' CurseForge pages; compile against them with `compileOnly`. **Questions and help:** [Discord](https://discord.gg/Q9PNVCMZXK)
+- **Core 1.17.2** (2026-12-18): The settings of the new Jobs crew in every language.
+- **Jobs 1.6.0** (2026-12-18): New: the crew. Hire workers who gather for you, even while you are offline (/jobs crew, or Crew on the jobs page).
+- **Core 1.17.1** (2026-12-17): Admin screen texts for Claims' new "Make a party on the first claim" setting, in every language.
+- **Jobs 1.5.1** (2026-12-17): With VeinMining, the first ore of every vein is paid now, like the rest of the vein.
+- **Claims 1.9.0** (2026-12-17): Claim in one click, and your chests stay safe from other players' benches and vein mining.
+- **Core 1.17.0** (2026-12-15): Players whose head is not drawn yet get a grey head with a question mark instead of the map arrow.
+- **Coins 2.10.0** (2026-12-15): Deleted save files take their backups with them.
+- **SlotMachine 1.5.0** (2026-12-15): No more flickering parts on the Jungle machine, the Bank Vault and the other ATMs and stalls, a Jungle reel window without holes, and every theme...
+
+Every release: [Changelog](changelog.html). New releases are also posted on [Discord](https://discord.gg/Q9PNVCMZXK).
+
+## Build on Tempest
+
+Making your own plugin or content mod? Start with the [API introduction](api.html) and the
+[Quick start](quick-start.html); every class is in the [Javadoc](javadoc.html). Questions and help:
+[Discord](https://discord.gg/Q9PNVCMZXK).
 
 
 # Plugins and downloads
@@ -74,7 +65,7 @@ holograms...): they never break what a server already has. Core, Economy and eve
 | Tempest Battle Pass | Seasons with tiers, free and premium rewards, XP from everything players do | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-pass) |
 | Tempest Events | Server events with boosts, community goals, the server fund, supply drops | Free | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-events) |
 | Tempest Contracts | Player contracts, server orders, the market, trader ranks, bounties | Free | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-contracts) |
-| Tempest Jobs | Paid work with levels, titles, streaks, rewards; Pro adds skill trees, prestige and more | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-jobs) |
+| Tempest Jobs | Paid work with levels, titles, streaks, rewards, and [the crew](crew.html): workers who gather while players are offline; Pro adds skill trees, prestige, a worker for every job and more | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-jobs) |
 | Tempest Projects | Buildings the players build together, block by block, from donations | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-projects) |
 | Tempest Town | Features the town unlocks as it grows, and a mayor | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-town) |
 | Tempest Claims | Land claims for parties: protection, the claim page and map, taxes and upkeep | Free | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-claims) |
@@ -3091,7 +3082,7 @@ Tempest Projects is installed: an unlock can wait for a building to be finished.
 
 # Jobs
 
-Paid work with job levels.
+Paid work with job levels, and the crew: workers who gather while players are offline.
 
 ## What players read in /guide
 
@@ -3249,6 +3240,105 @@ Pay tables are edited on the /jobs page (EDIT tab).
 | Builder job | On: players can join the Builder job and are paid for its work. Off: players do not see it in /jobs, nobody can join it, and those who hold it are not paid for it until it is on again. | On or off |
 | Explorer job | On: players can join the Explorer job and are paid for its work. Off: players do not see it in /jobs, nobody can join it, and those who hold it are not paid for it until it is on again. | On or off |
 | Angler job | On: players can join the Angler job and are paid for its work. Off: players do not see it in /jobs, nobody can join it, and those who hold it are not paid for it until it is on again. | On or off |
+
+
+# The Jobs crew
+
+Workers who gather for your players, even while they are offline. New in Jobs 1.6.0.
+
+![The crew at night: the miner, woodcutter, farmer and angler work by the cabin while their owner sleeps](assets/crew/scene.jpg)
+
+Players hire a worker for a job they hold. It gathers that job's items into its crate while they play **and while they
+are away**, until its hours are over or the crate is full. When they come back, the away report shows what each worker
+brought, and one click collects it or sells it. Players come back for their crate; the crew gives them a reason to.
+
+Everything is set in game, in `/tempest`, tabs **Jobs crew** and **Jobs crew items**. Nothing to configure by hand.
+
+## For players
+
+1. **Take a job** with `/jobs` (or `/jobs join <job>`). A worker can only work in a job you hold.
+2. **Hire a worker**: `/jobs crew`, or **Crew** on the jobs page. Your first worker is free.
+3. **Leave it working.** It works for 4 hours after you last looked in (Stamina adds more), and stops early when its
+   crate is full.
+4. **Come back.** A few seconds after you join, **While you were away** shows each worker's haul, with
+   **Collect all**, **Sell all** and **Open the crew**.
+5. **Grow it** on the crew page:
+   - **Level up**: more items an hour. A worker is never above your own level in that job, so playing feeds the crew.
+   - **Milestones** at levels 10, 25, 50, 100, 150 and 200 each double what it gathers.
+   - **Stamina**: one more hour of work for each one bought.
+   - **Bigger crate**: room for 500 more items each time.
+   - **Pep talk**: double speed for 30 seconds, every 2 minutes.
+   - **Golden moments**: while the crew page is open, now and then a golden button appears over a worker. Click it
+     within 20 seconds for seven times the speed for a minute.
+6. **Collect or sell.** Collect puts the items in your inventory (through the mailbox, so nothing is lost when it is
+   full); Sell turns the crate into coins at once.
+
+You can rename your workers, and (when the server allows it) pick their look from eight animated workers.
+
+![While you were away: each worker's items, why it stopped, and Collect all or Sell all](assets/crew/away-report.jpg)
+
+![The crew page: the worker at work, its milestone, the crate and what it gathers, and the upgrades](assets/crew/crew-page.jpg)
+
+## For admins
+
+Two tabs in `/tempest`. Every number below is the default; change any of them.
+
+| Part | What you set |
+|---|---|
+| The crew | Crew on or off, workers a player may have, highest worker level, worker never above its owner's job level |
+| Prices | First worker free, hiring (500), level 2 (40) and how much more each level costs (15%), milestone levels and multiplier |
+| Rest and the crate | Hours a worker works (4), whether workers gather while the server is off, Stamina (+1 hour each, at most 20), crate size (2,000) |
+| Crate upgrades | On or off, items each upgrade adds (500), most upgrades (20), first price and growth |
+| Selling and limits | Players may sell the crate, the share of the price paid (100%), **most coins from the crew a day** (0: no limit) |
+| Players choose | What their worker gathers, renaming, picking a look |
+| Pep talk and golden moments | On or off, multiplier, seconds, cooldown, chance a minute |
+| Away report | The page on joining, items before it opens (10), seconds after joining (6), how long it waits for a free moment, items shown per worker, the chat line when the page does not open |
+| Sounds | Crew sounds on or off, loudness, and the sound of every moment: report, hire, level up, milestone, upgrades, pep talk, golden moments, collect, sell, a failure (none at first) |
+
+**Jobs crew items** has a table for each job: what its worker gathers, how many an hour at worker level 1, from which
+worker level, and what each sells for, plus coins an hour and the job's worker look. A miner starts with stone and
+copper; iron, silver, gold, emerald, thorium and diamond come at higher worker levels.
+
+![Eight animated workers, one for each job](assets/crew/workers.jpg)
+
+## Keeping your economy healthy
+
+- **Items first.** Workers gather items, not money. Coins only come when a crate is sold, at your prices and your
+  share. Lower "Share of the price paid" if crates sell for too much.
+- **Set a daily limit.** "Most coins from the crew a day" is off at first. On a busy economy, set it to about what an
+  hour of active job pay is, so playing always pays more than idling.
+- **Upgrades take coins out.** Levels, Stamina and bigger crates cost more each time (15%, 40% and 60% at first), and
+  that money leaves the economy.
+- **Playing feeds idling.** With the job level cap on, a worker can only be as high as its owner's level in that job.
+- A level 25 miner fills a 2,000-item crate in well under an hour. If that is too fast for your server, lower the
+  per-hour numbers in **Jobs crew items** or the crate size.
+
+## Free and Pro
+
+| | Free | Pro |
+|---|---|---|
+| Workers | One | A worker for every job (8 at first) |
+| Highest level | 25 | 200 |
+| Away report, sounds, upgrades, pep talks, golden moments | Yes | Yes |
+
+A Pro jar replaces the free one and keeps every worker. If a server goes back to free, workers keep their level; they
+just cannot go past 25.
+
+## Questions
+
+**Do workers gather while the server is off?** Yes, by default: on start, the time the server was down counts. Turn
+off "Workers gather while the server is off" and only time the server runs counts (a quick restart never counts as
+downtime).
+
+**The away report does not open.** It opens only when the crew gathered at least "Items before the page opens" (10)
+since the player left, and waits until no other window is open. Otherwise the chat line says it.
+
+**A player lets a worker go.** "Dismiss worker" asks twice, then puts its crate in the player's inventory first.
+Hiring again costs the normal price: the free worker is once per player.
+
+**Turning the crew off** keeps every worker for when it is on again.
+
+See also: [Jobs](guide-jobs.html) for every job, command and setting.
 
 
 # Trade
@@ -5628,6 +5718,49 @@ With a database far away (tens of milliseconds), two things are slower. Neither 
 | Finishing a quest | Up to 2 seconds before the reward is given |
 
 A database in the same region as the game servers has neither. Both are being improved.
+
+
+# API introduction
+
+Use the Tempest plugins from your own plugin or content mod, and build on them.
+
+The Tempest plugins can be used from other plugins (Java) and from content mods that have no code (JSON assets). **Core** is the base: everything shared is in `com.atomictempest.core`
+(events, leaderboards, help, settings, HUD lines, perks, and the economy bridge). Each plugin has its own small `api`
+package.
+
+| Plugin | Manifest id | API |
+|---|---|---|
+| Core | `AtomicTempest:Core` | `com.atomictempest.core` (`economy.Economies`, events, leaderboards, help, settings, HUD lines, perks) |
+| Coins | `AtomicTempest:Coins` | `com.atomictempest.coins.api.CoinsAPI` (what only Coins has), `CoinStacks` |
+| Quests | `AtomicTempest:Quests` | `com.atomictempest.quests.api.QuestsAPI` |
+| Lottery | `AtomicTempest:Lottery` | `com.atomictempest.lottery.api.LotteryAPI` |
+| SlotMachine | `AtomicTempest:SlotMachine` | `com.atomictempest.slotmachine.api.SlotMachineAPI` |
+| Shop | `AtomicTempest:Shop` | `com.atomictempest.shop.api.ShopAPI` |
+| Coinflip | `AtomicTempest:Coinflip` | `com.atomictempest.coinflip.api.CoinflipAPI`, `RoomMode` |
+| Events | `AtomicTempest:Events` | no API of its own: it turns on Core's `Boosts` (below) and has placeholders |
+| Contracts | `AtomicTempest:Contracts` | no API of its own: the `contract_deliver` action, the `contract_pay` boost kind and placeholders |
+| Projects | `AtomicTempest:Projects` | `com.atomictempest.projects.api.ProjectsAPI` (the buildings and their states); the `projects_donate` action (amount: items given), `projects_coins` (amount: coins given) and the `projects_open` placeholder |
+| Town | `AtomicTempest:Town` | no API of its own: it decides Core's `Unlocks` (below), and has the `town_unlocked`, `town_total`, `town_mayor`, `town_season` and `town_season_days` placeholders |
+| Crates | `AtomicTempest:Crates` | no API of its own: the `crate_open` action and `Announcements.BIG_WIN` |
+| Holograms | `AtomicTempest:Holograms` | `com.atomictempest.holograms.api.Holograms` (and `Hologram`, `TextArt`, `Rankings`...) |
+| Pass | `AtomicTempest:Pass` | `com.atomictempest.pass.api.PassAPI` |
+| Jobs | `AtomicTempest:Jobs` | `com.atomictempest.jobs.api.JobsAPI` |
+| Trade | `AtomicTempest:Trade` | no API of its own: the `trade_done` action |
+| Claims | `AtomicTempest:Claims` | no API of its own: it answers Core's `Claims` (below) for every plugin, the `claims_claim`, `claims_party` and `claims_renown_level` actions, party renown (API 26), and the `claims_party`, `claims_chunks`, `claims_limit`, `claims_bank` and `claims_here` placeholders |
+
+With **Endless Leveling** or **MMO Skill Tree** installed, Core's `Levels` and `Skills` give every plugin player
+levels, skills and what happens in them, without depending on either mod.
+
+The economy can be **Tempest Economy (Coins)** or any economy registered with **VaultUnlocked** (GlymeraMerchant,
+Ecotale...): Core's `Economies` hides which. Land claims come from **Tempest Claims** or, read-only, **Simple Claims**:
+Core's `Claims` hides which.
+
+Every API class has a version constant that goes up when something is added. Everything in these APIs is safe to call
+from any thread unless it says otherwise.
+
+**Javadoc:** [Coinflip 1.1.1](javadoc/coinflip/) · [Coins 2.10.0](javadoc/coins/) · [Colorednames 1.1.0](javadoc/colorednames/) · [Core 1.17.2](javadoc/core/) · [Holograms 1.6.3](javadoc/holograms/) · [Jobs 1.6.0](javadoc/jobs/) · [Lottery 1.1.5](javadoc/lottery/) · [Pass 1.6.2](javadoc/pass/) · [Projects 1.6.3](javadoc/projects/) · [Quests 1.10.0](javadoc/quests/) · [Shop 1.9.5](javadoc/shop/) · [SlotMachine 1.5.0](javadoc/slotmachine/)
+
+**Jars:** from the plugins' CurseForge pages; compile against them with `compileOnly`. **Questions and help:** [Discord](https://discord.gg/Q9PNVCMZXK)
 
 
 # Quick start

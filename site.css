@@ -100,6 +100,20 @@ blockquote { margin: 14px 0; padding: 4px 16px; border-left: 3px solid var(--lin
 hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0; }
 
 /* Cards on the start page */
+figure { margin: 18px 0 24px; }
+figure img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line);
+  box-shadow: 0 6px 22px rgba(0,0,0,.18); }
+figcaption { margin-top: 8px; font-size: 13px; color: var(--muted); text-align: center; }
+.hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 22px; align-items: center; margin: 4px 0 26px; }
+.hero img { width: 100%; border-radius: 14px; border: 1px solid var(--line); box-shadow: 0 8px 26px rgba(0,0,0,.22); }
+.hero p { margin: 0 0 12px; }
+.hero .go { display: inline-block; margin: 4px 8px 0 0; padding: 8px 14px; border-radius: 10px; font-weight: 600;
+  background: var(--accent); color: #fff; }
+.hero .go.alt { background: var(--bg-soft); color: var(--text); border: 1px solid var(--line); }
+.hero .go:hover { text-decoration: none; filter: brightness(1.08); }
+.new { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .05em; color: var(--accent);
+  background: var(--accent-soft); border-radius: 999px; padding: 2px 9px; margin-bottom: 6px; }
+@media (max-width: 860px) { .hero { grid-template-columns: 1fr; } }
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; margin: 18px 0 26px; }
 .card { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg-soft); color: var(--text); }
 .card:hover { border-color: var(--accent); text-decoration: none; }
