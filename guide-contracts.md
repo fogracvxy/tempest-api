@@ -2,11 +2,52 @@
 
 Player contracts, server orders, the market, ranks and bounties.
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+Contracts are the server's job board and market in one: the server and other players ask for items and pay for them,
+players sell items to each other, and anyone can put a bounty on a player.
 
-### Contracts
+### How to start
+
+- Type **`/contracts`**. Look for contracts that ask for what you already have, and press **DELIVER**: the items leave
+  your inventory and you are paid at once.
+- **Server orders** start again every day or week, so there is always something to deliver.
+
+### Ways to earn
+
+- **Deliver** to server orders and to players' contracts.
+- **Sell on the market** (Market tab): your items wait there and buyers pay you at once. The 7-day prices show what things are worth.
+- **Contractor ranks**: every item you deliver to a server order counts towards your rank (Courier, Trader, Merchant,
+  Tycoon), and higher ranks earn more from server orders.
+- **Bounties** (`/contracts bounties`): kill a player with a bounty on them and the money is yours.
+
+### When you need something
+
+- **Post a contract** (`/contracts post`, or the Post tab): pick an item, how many and the total reward. The reward is
+  taken when you post (plus a small fee) and paid to whoever delivers. Collect the items in **My contracts**
+  (`/contracts mine`); money not used comes back when the contract ends.
+- **Buy on the market** with one click, cheapest first.
+- **Put a bounty** on a player in the Bounties tab. If nobody claims it, the money comes back when it ends, without
+  the fee.
+
+### Tips
+
+- Jobs pay extra for work that brings in what server orders want, on servers with [Jobs](guide-jobs.html).
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/contracts` (/contract) | Open the contracts board: deliver items for money, or ask for the items you need |
+| `/contracts bounties` (/bounty) | Bounties: put money on a player, or hunt one down |
+| `/contracts mine` | Your contracts: collect what was delivered |
+| `/contracts post` | Post a contract: ask for items and pay for them |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Contracts
 
 - The contracts board: the server and other players want items and pay for them. Deliver what you have, or post an order for what you need.
 
@@ -30,6 +71,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - Every item you deliver to a server order counts towards your rank: Courier, Trader, Merchant and Tycoon earn more from server orders.
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 

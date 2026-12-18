@@ -2,11 +2,54 @@
 
 Features the town unlocks, and the mayor.
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+The whole server is one town. There is nothing to found or join: everyone works on the same unlocks, and the town
+switches new features on as it grows (savings interest once the bank stands, player stalls once the market hall is
+built, a festival on a date).
 
-### Town
+### How to start
+
+- Type **`/town`**: every unlock, what it gives, and what is still needed, with the building's percent done.
+- Most unlocks wait for a town building: help build it in **`/projects`** (see [Town projects](guide-projects.html)).
+  Others come on a date, after another unlock, or when enough parties or players reach a level.
+
+### The mayor
+
+On servers with a mayor, **whoever gives the most to town projects during a term becomes mayor** (`/mayor` shows who
+leads, the time left and your own points: coins and items given both count). The mayor can, a few times a term:
+
+- give everyone a boost for a while (`/mayor boost`),
+- reward a player who helped the town (`/mayor reward <player>`),
+- fine a player who misbehaved (`/mayor fine <player>`).
+
+### Town seasons
+
+On servers with seasons, the town grows again from nothing every season: buildings come down and players donate them
+back up, block by block. The best builders of the season can win prizes. `/town season` shows the season, its top
+builders and the past seasons.
+
+### Tips
+
+- Unlocks are announced in chat, so you know when something new opens.
+- Many unlocks ask for donations from several different players, so every small gift helps.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/mayor` | Town: who the mayor is and how to become mayor |
+| `/mayor boost` | Mayor: give everyone a boost for a while |
+| `/mayor fine` | Mayor: fine a player who misbehaved |
+| `/mayor reward` | Mayor: reward a player who helped the town |
+| `/town` | Town: what the town has unlocked and what it still needs |
+| `/town season` | Show the town's season and its top builders |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Town
 
 - The whole server is one town, and it unlocks new features as it grows. /town shows what is unlocked and what is still needed.
 
@@ -14,6 +57,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - Some unlocks wait for a town building to be finished: donate to it with /projects. Others come on a date or after another unlock.
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 

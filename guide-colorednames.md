@@ -2,15 +2,69 @@
 
 Names in colour, prefixes, titles, nicknames and chat styles, in chat and over heads.
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+Make your name stand out: a colour for your name in chat and over your head, and on many servers also prefixes like
+[VIP], titles, bold or italic names, a chat colour and a nickname.
 
-### Name colours
+### How to start
+
+- Type **`/names`**. Every colour is a card that shows **your own name** in it, and one button uses or buys it.
+  "No colour" gives your plain name back.
+- The tabs (Colours, Prefixes, Titles, Style, Chat, Auras, Nickname) show what this server offers.
+
+### How to get a colour
+
+Each server chooses, colour by colour:
+
+- **Free** for everyone: use it in one click.
+- **With a rank**: players with that rank have it.
+- **Bought** with in-game coins.
+- **As a prize** from crates, quests, the battle pass and events, for some days or for good. The best players of the
+  weekly events often win a gold name for a week.
+
+### Try it, gift it
+
+- **Try before you buy**: TRY puts a colour on your name, in chat and over your head, for a short while, free. Some
+  servers limit how many tries you get a day. (`/names try <colour>`)
+- **Gift a colour**: type a friend's name under the colour and pay its price. Their name changes at once, with a
+  message saying who sent it. (`/names gift <player> <colour>`)
+
+### More ways to stand out
+
+- **A colour of your own** (`/names custom #56BDEC`), where the server allows it: it must be bright enough to read, and
+  colours kept for staff are refused.
+- **Name style**: bold, italic or both (`/names style`). **Chat colour** for your messages (`/names chatcolor`).
+- **Nickname** in chat and over your head, with a ~ in front (`/names nick`). It can never be another player's name.
+- On some servers also: names that fade from one colour to another, rainbow names, and auras around you.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/names` (/colorednames, /namecolor) | Pick the colour of your name |
+| `/names buy` | Buy a name colour |
+| `/names chatcolor` | Colour of your chat text, like #D8E6F0, or off |
+| `/names custom` | Use your own colour, like #56BDEC |
+| `/names gift` | Buy a name colour for another player |
+| `/names nick` | Your nickname, or off |
+| `/names style` | Bold or italic name: bold, italic, bolditalic or off |
+| `/names try` | Try a name colour for a moment before buying it |
+| `/names use` | Show a name colour you have (or off) |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Name colours
 
 - Give your name a colour, in chat and over your head.
 - Some colours are free, some come with a rank or as rewards, some can be bought with coins, and on some servers you can pick any colour you like.
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 

@@ -2,11 +2,53 @@
 
 Server events with boosts, community goals and the server fund.
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+Server events make the whole server better for a while: Gold Rush (ores pay more), Monster Hunt, XP Frenzy, Market
+Day, Lucky Hour, fishing tournaments, or the server's own. While one is on, a title tells everyone, and the board on
+the right counts down the time left and the goal.
 
-### Server events
+### How to start
+
+- Type **`/events`**: what is on now, what is coming and when, the community goal, and past events with their winners.
+- Many servers run events on a weekly schedule (for example Friday evening), with a warning a few minutes before.
+  Some also start short surprise events now and then.
+
+### How to win
+
+- **Boosts**: during an event, the things it boosts simply pay more: monster and ore gold, daily rewards, quest
+  rewards, battle pass XP, shop prices, server orders or job pay, whatever that event raises.
+- **The community goal**: what you do for the goal (monsters defeated, ores mined, fish caught...) counts for the whole
+  server. When the goal is reached, **everyone who did at least 1% of it gets the reward**.
+- **Overdrive**: some events have stages. After the goal comes a bigger one, every boost grows stronger, and the goal
+  reward is paid again.
+- **Top three**: the three players who did the most win prizes at the end.
+- **Supply drops**: during an event a crate can land near a random player and show on the map. The first to reach it
+  wins what is inside.
+
+### The server fund
+
+Everyone can put money in the server fund (`/events`, or `/events give 500`). When it is full, its event starts for the
+whole server. Big gifts are announced.
+
+### Good to know
+
+- Only one event runs at a time, so boosts never pile up.
+- Slot machines, the lottery and coinflip are **never** boosted: their odds stay as shown.
+- Blocks you placed yourself and broke again count for nothing.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/events` (/event) | Server events: what is on, what is coming, and the community goal |
+| `/events give` (/fund) | Put money in the server fund: when it is full, an event starts for everyone |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Server events
 
 - Server events make things better for a while: more gold from monsters and ores, bigger rewards, more battle pass XP, better shop prices.
 - Next: Monster Hunt. /events shows when.
@@ -23,6 +65,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - Everyone can put money in the server fund (/events, or /events give 500). When it is full, Gold Rush starts for the whole server.
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 

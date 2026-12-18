@@ -100,6 +100,7 @@ blockquote { margin: 14px 0; padding: 4px 16px; border-left: 3px solid var(--lin
 hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0; }
 
 /* Cards on the start page */
+main img { max-width: 100%; height: auto; }
 figure { margin: 18px 0 24px; }
 figure img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line);
   box-shadow: 0 6px 22px rgba(0,0,0,.18); }

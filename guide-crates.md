@@ -2,11 +2,45 @@
 
 Crates, keys, prizes and crate blocks.
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+Crates hold prizes: items, coins, keys, name colours and whatever the server chose. You pay (with coins, a key, or
+both), the strip spins, and it stops on your prize.
 
-### Crates
+### How to start
+
+- Type **`/crates`**. Every crate shows its price, the prizes it can give, its rarest prize and that prize's chance.
+- Press **Open**. Press **x10** to open ten at once for ten times the price: you get all ten prizes straight away,
+  listed by rarity.
+- **Crate blocks** in the world open their crate when you press F on them. Hold the crate's key to open it at once.
+
+### Keys and prizes
+
+- Some crates need a **crate key**. Keys come from other crates, rewards and admins.
+  Right-click a key to see which crates it opens.
+- Items go into your inventory; what does not fit drops at your feet. Coins go into your wallet.
+- Win an Epic prize or better and the whole server hears about it.
+
+### Good to know
+
+- **The prize is decided the moment you pay.** Closing the page or pressing Skip does not change it, and you still
+  get it.
+- **Pity**: some crates promise an Epic or better prize after a number of opens in a row without one. The crate's card
+  shows how close you are.
+- A crate marked (locked) is only for players with a certain rank.
+- Crates are a game of luck: the chances are shown on every card, so you always know what you pay for.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/crates` (/crate) | Open crates for prizes |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Crates
 
 
 **Opening crates**
@@ -26,6 +60,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - Some crates have a pity: after so many opens in a row without an Epic or better prize, the next one is always Epic or better. The card shows how close you are.
 - Win a Epic prize or better and the whole server hears about it.
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 

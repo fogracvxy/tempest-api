@@ -20,8 +20,8 @@
 <meta property="og:image:alt" content="The Tempest plugin suite for Hytale servers">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://fogracvxy.github.io/tempest-api/assets/og-image.jpg">
-<link rel="stylesheet" href="site.css">
-<script src="site.js"></script>
+<link rel="stylesheet" href="site.css?v=0c0dd505f2">
+<script src="site.js?v=2261959002"></script>
 </head>
 <body>
 <header class="top">
@@ -39,15 +39,25 @@
     <h1>Lottery</h1>
     
     <article>
-<h2 id="what-players-read-in-guide"><a class="anchor" href="#what-players-read-in-guide" aria-label="Link to this section">#</a>What players read in /guide</h2>
-<p>The <code>/guide</code> pages of this plugin, as a player sees them on a test server (numbers are examples).</p>
-<h3 id="lottery"><a class="anchor" href="#lottery" aria-label="Link to this section">#</a>Lottery</h3>
+<h2 id="for-players"><a class="anchor" href="#for-players" aria-label="Link to this section">#</a>For players</h2>
+<p>The lottery is a pot everyone buys into. Every ticket adds to the pot, one ticket is drawn when the round ends, and its owner wins the pot (or the share the server chose).</p>
+<h3 id="how-to-play"><a class="anchor" href="#how-to-play" aria-label="Link to this section">#</a>How to play</h3>
+<ul><li>Type <strong><code>/lottery</code></strong> (<code>/lotto</code>) to see the pot, the tickets sold, how many are yours and the time to the next drawing. The pot and the countdown can also show next to your money counter.</li><li>Buy tickets with <strong><code>/lottery buy &lt;amount&gt;</code></strong>, or with the Buy buttons on the lottery's <code>/guide</code> page.</li><li>The more tickets you hold, the better your chance: <code>/guide</code> shows yours in percent once you have tickets.</li></ul>
+<h3 id="good-to-know"><a class="anchor" href="#good-to-know" aria-label="Link to this section">#</a>Good to know</h3>
+<ul><li>Your tickets are kept if the server restarts. If you are offline when you win, the coins still go to your wallet.</li><li>Some servers limit how many tickets one player may hold a round, or need a few different players for a drawing (with fewer, all tickets stay in for the next one).</li><li>Server events never boost the lottery: the chance you see is the chance you get.</li><li>It is a game of luck: buy only what you are happy to lose.</li></ul>
+<h3 id="commands-you-use"><a class="anchor" href="#commands-you-use" aria-label="Link to this section">#</a>Commands you use</h3>
+<div class="table"><table><thead><tr><th>Command</th><th>What it does</th></tr></thead><tbody><tr><td><code>/lottery</code> (/lotto)</td><td>Buy lottery tickets and check status</td></tr><tr><td><code>/lottery buy</code></td><td>Buy lottery tickets</td></tr></tbody></table></div>
+<h3 id="in-the-game-guide"><a class="anchor" href="#in-the-game-guide" aria-label="Link to this section">#</a>In the game: /guide</h3>
+<p>The same help is in game, in your language: type <code>/guide</code> and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).</p>
+<h4 id="lottery"><a class="anchor" href="#lottery" aria-label="Link to this section">#</a>Lottery</h4>
 <p><strong>How it works</strong></p>
 <ul><li>Buy tickets for 100 copper each. Every 30 minutes one ticket is drawn, and its owner wins the whole pot. The more tickets you have, the better your chance.</li></ul>
 <p><strong>This round</strong></p>
 <ul><li>Pot: 0 copper</li><li>Tickets sold: 0. Yours: 0</li><li>Drawing in: 29 minutes</li></ul>
 <p><strong>Good to know</strong></p>
 <ul><li>Your tickets are kept if the server restarts. If you are offline when you win, the coins still go to your wallet.</li></ul>
+<h2 id="for-admins"><a class="anchor" href="#for-admins" aria-label="Link to this section">#</a>For admins</h2>
+<p>Everything below is for the server's owner and staff: every command with who may use it, and every setting in <code>/tempest</code>.</p>
 <h2 id="commands"><a class="anchor" href="#commands" aria-label="Link to this section">#</a>Commands</h2>
 <div class="table"><table><thead><tr><th>Command</th><th>Who can use it</th><th>What it does</th></tr></thead><tbody><tr><td><code>/lottery</code> (/lotto)</td><td>Everyone</td><td>Buy lottery tickets and check status</td></tr><tr><td><code>/lottery buy</code></td><td>Everyone</td><td>Buy lottery tickets</td></tr></tbody></table></div>
 <h2 id="settings"><a class="anchor" href="#settings" aria-label="Link to this section">#</a>Settings</h2>
@@ -68,7 +78,7 @@
     <nav class="pager"><a class="prev" href="guide-slots.html"><small>Previous</small>Slot machines</a><a class="next" href="guide-coinflip.html"><small>Next</small>Coinflip</a></nav>
     <footer class="foot">Tempest plugins for Hytale by AtomicTempest. Not made or endorsed by Hypixel Studios. · <a href="guide-lottery.md">This page as Markdown</a> · <a href="llms.txt">llms.txt</a></footer>
   </main>
-  <aside class="toc"><h5>On this page</h5><a href="#what-players-read-in-guide">What players read in /guide</a><a href="#lottery" class="sub">Lottery</a><a href="#commands">Commands</a><a href="#settings">Settings</a><a href="#lottery-2" class="sub">Lottery</a></aside>
+  <aside class="toc"><h5>On this page</h5><a href="#for-players">For players</a><a href="#how-to-play" class="sub">How to play</a><a href="#good-to-know" class="sub">Good to know</a><a href="#commands-you-use" class="sub">Commands you use</a><a href="#in-the-game-guide" class="sub">In the game: /guide</a><a href="#for-admins">For admins</a><a href="#commands">Commands</a><a href="#settings">Settings</a><a href="#lottery-2" class="sub">Lottery</a></aside>
 </div>
 </body>
 </html>

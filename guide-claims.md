@@ -2,11 +2,119 @@
 
 Land claims for parties: protection, the claim page and map, taxes and upkeep.
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+Claims keep your builds safe. Your party claims chunks of the world (32 x 32 blocks, from the ground to the sky), and on
+claimed land only your party decides who may build, break, open chests and fight.
 
-### Land claims
+### How to start
+
+1. Stand where you want land and type **`/claims claim`**. Your first claim makes a party with your name, or found one
+   first with `/claims create <name>`.
+2. **`/claims`** shows how much land you hold and may hold; **`/claims map`** shows the claims around you, and you can
+   pick chunks to claim right on it. `/claims auto` claims while you walk.
+3. Invite friends with **`/claims invite <player>`**; they answer with `/claims join`.
+
+One party is enough for every world: its land in all worlds counts together.
+
+### Deciding who may do what
+
+- **`/claims rules`** shows a table: members, allies and visitors, each for building, breaking, using blocks, chests,
+  doors, benches, seats, picking up items and hurting animals. Click a cell, or type `/claims rule visitor doors on`.
+- `/claims trust <player>` trusts one player; `/claims ally <party>` trusts a whole party.
+- **Areas** give part of your land its own rules: a farm friends may harvest, a shop visitors may open. Stand in it and
+  type `/claims area Farm`.
+- `/claims show` outlines the land around you; with Hytale Update 8 you can also bind a key for it in Settings,
+  Controls.
+
+### Getting more land
+
+A party may hold more land with more members, with chunks you buy (`/claims buy`) or earn as rewards, and with what the
+server gives for levels, ranks and town buildings. Where the server asks for upkeep, keep money in the party bank with
+`/claims deposit`.
+
+### Party renown
+
+Everything your party does (quests, contracts, job pay, events, town projects, the land it holds) gives it **renown**.
+Renown raises the party's level, which never goes down and brings more land and perks. `/claims renown` shows your
+level, what comes next and your party's story. On some servers the parties with the most renown each season win prizes
+for every member.
+
+### Plots
+
+The server's own land can have plots for players: a market stall, a house in town. Stand in one and type `/claims plot`
+to see its price and rent, then `/claims plotbuy <price>`. `/claims plots` lists the plots for sale.
+
+### Tips
+
+- Claim your base before you build big: on claimed land, other players only build, break or open chests where your
+  rules allow it.
+- Shops, ATMs, crates and slot machines stay usable for everyone, also on claimed land.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/claims` | Your party and its land |
+| `/claims ally` | Trust another party on your land |
+| `/claims area` | Put the chunk you stand on into an area of your land: /claims area Farm (- takes it out) |
+| `/claims areadelete` | Delete an area (its chunks follow the whole land again) |
+| `/claims areakeeper` | Owner: make a member keeper of an area (they change its rules and trusted players); again to stop |
+| `/claims arearule` | Change a rule in one area: /claims arearule Farm visitor doors on |
+| `/claims areatrust` | Trust a player in one area only: /claims areatrust Farm Steve |
+| `/claims areauntrust` | Stop trusting a player in an area |
+| `/claims auto` | Claim while you walk, on or off |
+| `/claims bank` | Keep the party's money in one of your /bank accounts |
+| `/claims buy` | Buy one more chunk for your limit |
+| `/claims cancel` | Stop the claim waiting for /claims confirm |
+| `/claims claim` | Claim the chunk you stand in |
+| `/claims claimat` | Claim a chunk by its numbers (the map uses this) |
+| `/claims color` | The colour of your party: /claims color #4FC3F7 |
+| `/claims confirm` | Claim the chunk /claims claim showed you |
+| `/claims create` | Found a party |
+| `/claims demote` | Make an assistant a member again |
+| `/claims deposit` | Put money into the party bank |
+| `/claims disband` | End your party and free its land |
+| `/claims flags` | Show or hide the claim flags on your world map |
+| `/claims forgive` | Forgive a member's tax debt (owner or assistant) |
+| `/claims info` | Your party and its land in chat |
+| `/claims invite` | Invite a player to your party |
+| `/claims join` | Join a party that invited you or is open |
+| `/claims kick` | Remove a member from your party |
+| `/claims leave` | Leave your party |
+| `/claims list` | The parties with the most land |
+| `/claims map` | A map of the claims around you |
+| `/claims open` | Let anyone join your party, on or off |
+| `/claims paytax` | Pay what you owe your party in taxes |
+| `/claims plot` | The plot you stand in: who holds it, its price and rent |
+| `/claims plotbuy` | Buy the plot you stand in, for the price /claims plot shows |
+| `/claims plotleave` | Give one of your plots up |
+| `/claims plotrules` | Change your plot's rules and who you trust there |
+| `/claims plots` | Plots for sale on server land, and yours |
+| `/claims plottrust` | Trust a player in your plot: they build there too |
+| `/claims plotuntrust` | Stop trusting a player in your plot |
+| `/claims promote` | Make a member an assistant |
+| `/claims rename` | Give your party a new name |
+| `/claims renown` | Your party's renown and level |
+| `/claims rule` | Change a rule: /claims rule visitor doors on |
+| `/claims rules` | Who may do what on your land |
+| `/claims select` | Pick a chunk to claim (the map uses this) |
+| `/claims show` | Outline the claimed land around you |
+| `/claims tax` | The tax each member pays the party each time (0 = none) |
+| `/claims trust` | Trust one player on your land |
+| `/claims unally` | Stop trusting a party |
+| `/claims unclaim` | Give back the chunk you stand in |
+| `/claims unlinkbank` | Keep the party's money in Claims again |
+| `/claims untrust` | Stop trusting a player |
+| `/claims withdraw` | Take money out of the party bank (owner) |
+| `/claims worktax` | The party's share of members' job pay, in percent |
+| `/claims zone` | Leaders: no monsters spawning, or safe from monsters, on your land (-) or an area |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Land claims
 
 - A party claims chunks of the world (32 x 32 blocks, from the ground to the sky). On claimed land only the party decides who may build, break, open chests and fight.
 
@@ -40,7 +148,14 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - Everything your party does gives it renown: quests, contracts, job pay, events, town projects and the land it holds. Renown raises the party's level, which never goes down and brings more land and the perks the server chose. /claims renown shows your level, perks, what comes next and your party's story.
 - Each season the parties with the most renown win prizes for every member. Games of chance, shop trades and payments never count, new members earn after their first day, and each member has a daily limit per kind of action.
 
-**Admins also read:**
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
+
+In `/guide`, admins also read:
+
+**Land claims**
 
 
 **For admins: spawn and towns**
@@ -52,7 +167,6 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - 3. Go to another world and do step 2 again; the same land may be in many places.
 - 4. /claims town rules Spawn sets what visitors may do.
 - Or do it by clicking: type /claims town, give the new land a name, click chunks on the map, then Claim. /claims town list shows all server land, and /claims town delete Spawn removes one at once and frees its land.
-
 
 ## Commands
 

@@ -20,8 +20,8 @@
 <meta property="og:image:alt" content="The Tempest plugin suite for Hytale servers">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://fogracvxy.github.io/tempest-api/assets/og-image.jpg">
-<link rel="stylesheet" href="site.css">
-<script src="site.js"></script>
+<link rel="stylesheet" href="site.css?v=0c0dd505f2">
+<script src="site.js?v=2261959002"></script>
 </head>
 <body>
 <header class="top">
@@ -39,14 +39,27 @@
     <h1>Trade</h1>
     <p class="lead">Safe trades between players.</p>
     <article>
-<h2 id="what-players-read-in-guide"><a class="anchor" href="#what-players-read-in-guide" aria-label="Link to this section">#</a>What players read in /guide</h2>
-<p>The <code>/guide</code> pages of this plugin, as a player sees them on a test server (numbers are examples).</p>
-<h3 id="trade"><a class="anchor" href="#trade" aria-label="Link to this section">#</a>Trade</h3>
+<h2 id="for-players"><a class="anchor" href="#for-players" aria-label="Link to this section">#</a>For players</h2>
+<p>Trade lets you swap items and coins with another player in a window where both must agree, so nobody can be cheated.</p>
+<h3 id="how-to-trade"><a class="anchor" href="#how-to-trade" aria-label="Link to this section">#</a>How to trade</h3>
+<ol><li>Type <strong><code>/trade &lt;player&gt;</code></strong> to ask them. They answer with <code>/trade &lt;your name&gt;</code> or <code>/trade accept</code> (or <code>/trade deny</code>).</li><li>In the window, click an item of yours, choose how many and add it. Add coins too if you like, where the server allows coins in trades.</li><li>When both players press <strong>Ready</strong>, a short countdown runs and the trade is done.</li></ol>
+<p>With Hytale Update 8 you can also bind <strong>Trade</strong> to a key in the game's Settings, Controls: press it while looking at a player to ask them, or to accept their request. Some servers ask you to stand near each other to trade.</p>
+<h3 id="why-nobody-can-be-cheated"><a class="anchor" href="#why-nobody-can-be-cheated" aria-label="Link to this section">#</a>Why nobody can be cheated</h3>
+<ul><li>What you offer is held safely by the server until the trade is done, and goes back if the trade is cancelled, the window closes or a player leaves.</li><li>Any change makes both players not ready and stops the countdown, so nobody can swap an item at the last moment.</li></ul>
+<h3 id="tips"><a class="anchor" href="#tips" aria-label="Link to this section">#</a>Tips</h3>
+<ul><li>Read the other side of the window before you press Ready: what you see is exactly what you get.</li><li><code>/trade toggle</code> stops trade requests from reaching you, and turns them on again.</li></ul>
+<h3 id="commands-you-use"><a class="anchor" href="#commands-you-use" aria-label="Link to this section">#</a>Commands you use</h3>
+<div class="table"><table><thead><tr><th>Command</th><th>What it does</th></tr></thead><tbody><tr><td><code>/trade</code></td><td>Trade with a player: /trade &lt;player&gt;, or accept, deny, toggle, open</td></tr></tbody></table></div>
+<h3 id="in-the-game-guide"><a class="anchor" href="#in-the-game-guide" aria-label="Link to this section">#</a>In the game: /guide</h3>
+<p>The same help is in game, in your language: type <code>/guide</code> and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).</p>
+<h4 id="trade"><a class="anchor" href="#trade" aria-label="Link to this section">#</a>Trade</h4>
 <ul><li>Trade items and coins safely with another player, in a window where both must agree.</li></ul>
 <p><strong>How to trade</strong></p>
 <ul><li>/trade &lt;player&gt; asks them; they answer /trade &lt;your name&gt; or /trade accept. In the window, click an item of yours, choose how many and add it; add coins if you like. When both press Ready, a short countdown runs and the trade is done.</li></ul>
 <p><strong>Why nobody can be cheated</strong></p>
 <ul><li>What you offer is held safely until the trade is done, and goes back if it is cancelled, the window closes or a player leaves. Any change makes both players not ready and stops the countdown, so nobody can swap an item at the last moment.</li></ul>
+<h2 id="for-admins"><a class="anchor" href="#for-admins" aria-label="Link to this section">#</a>For admins</h2>
+<p>Everything below is for the server's owner and staff: every command with who may use it, and every setting in <code>/tempest</code>.</p>
 <h2 id="commands"><a class="anchor" href="#commands" aria-label="Link to this section">#</a>Commands</h2>
 <div class="table"><table><thead><tr><th>Command</th><th>Who can use it</th><th>What it does</th></tr></thead><tbody><tr><td><code>/trade</code></td><td>Everyone</td><td>Trade with a player: /trade &lt;player&gt;, or accept, deny, toggle, open</td></tr></tbody></table></div>
 <h2 id="settings"><a class="anchor" href="#settings" aria-label="Link to this section">#</a>Settings</h2>
@@ -71,7 +84,7 @@
     <nav class="pager"><a class="prev" href="crew.html"><small>Previous</small>The Jobs crew</a><a class="next" href="guide-claims.html"><small>Next</small>Claims</a></nav>
     <footer class="foot">Tempest plugins for Hytale by AtomicTempest. Not made or endorsed by Hypixel Studios. · <a href="guide-trade.md">This page as Markdown</a> · <a href="llms.txt">llms.txt</a></footer>
   </main>
-  <aside class="toc"><h5>On this page</h5><a href="#what-players-read-in-guide">What players read in /guide</a><a href="#trade" class="sub">Trade</a><a href="#commands">Commands</a><a href="#settings">Settings</a><a href="#trade-2" class="sub">Trade</a></aside>
+  <aside class="toc"><h5>On this page</h5><a href="#for-players">For players</a><a href="#how-to-trade" class="sub">How to trade</a><a href="#why-nobody-can-be-cheated" class="sub">Why nobody can be cheated</a><a href="#tips" class="sub">Tips</a><a href="#commands-you-use" class="sub">Commands you use</a><a href="#in-the-game-guide" class="sub">In the game: /guide</a><a href="#for-admins">For admins</a><a href="#commands">Commands</a><a href="#settings">Settings</a><a href="#trade-2" class="sub">Trade</a></aside>
 </div>
 </body>
 </html>

@@ -2,11 +2,43 @@
 
 Buildings the players build together.
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+Town projects are buildings the whole server builds together. An admin marks a plot with a building's plan, and
+every stone, plank and coin players donate goes up as real blocks right away, so everyone sees the town grow.
 
-### Town projects
+### How to start
+
+- Type **`/projects`**: every building under way, what it still needs and how far it has come. Building sites can also
+  show on your world map (M).
+- Gather what a project needs and press **GIVE**: it hands over what you carry of that item, up to what is still
+  needed. On servers that allow it, coins can be given too.
+
+### Why help
+
+- **The town unlocks things** when buildings are finished: a bank that pays interest, a market for player stalls, more
+  jobs. `/town` shows what each building unlocks (see [Town](guide-town.html)).
+- **Finish rewards**: on some servers everyone who gave at least a set share gets a reward when the building is done.
+- Donations count towards contractor ranks, party renown and, where the town has a mayor, becoming mayor.
+
+### Staying safe
+
+- A plot under construction cannot be changed by hand, and creatures and explosions cannot break it.
+- If a block would land on you, you are moved aside. `/projects out` takes you out of a plot.
+- If a project is cancelled, everything given to it goes back.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/projects` (/project) | See the town projects and donate to them |
+| `/projects out` | Leave a plot under construction |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Town projects
 
 - The town builds together: every donation raises the building on its plot, block by block.
 
@@ -18,6 +50,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - Plots under construction cannot be changed by hand. If a block would land on you, you are moved aside; /projects out takes you out of a plot. A cancelled project gives everything back.
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 

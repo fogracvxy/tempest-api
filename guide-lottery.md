@@ -1,10 +1,37 @@
 # Lottery
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+The lottery is a pot everyone buys into. Every ticket adds to the pot, one ticket is drawn when the round ends, and its
+owner wins the pot (or the share the server chose).
 
-### Lottery
+### How to play
+
+- Type **`/lottery`** (`/lotto`) to see the pot, the tickets sold, how many are yours and the time to the next drawing.
+  The pot and the countdown can also show next to your money counter.
+- Buy tickets with **`/lottery buy <amount>`**, or with the Buy buttons on the lottery's `/guide` page.
+- The more tickets you hold, the better your chance: `/guide` shows yours in percent once you have tickets.
+
+### Good to know
+
+- Your tickets are kept if the server restarts. If you are offline when you win, the coins still go to your wallet.
+- Some servers limit how many tickets one player may hold a round, or need a few different players for a drawing (with
+  fewer, all tickets stay in for the next one).
+- Server events never boost the lottery: the chance you see is the chance you get.
+- It is a game of luck: buy only what you are happy to lose.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/lottery` (/lotto) | Buy lottery tickets and check status |
+| `/lottery buy` | Buy lottery tickets |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Lottery
 
 
 **How it works**
@@ -21,6 +48,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - Your tickets are kept if the server restarts. If you are offline when you win, the coins still go to your wallet.
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 

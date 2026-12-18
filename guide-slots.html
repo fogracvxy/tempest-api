@@ -20,8 +20,8 @@
 <meta property="og:image:alt" content="The Tempest plugin suite for Hytale servers">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://fogracvxy.github.io/tempest-api/assets/og-image.jpg">
-<link rel="stylesheet" href="site.css">
-<script src="site.js"></script>
+<link rel="stylesheet" href="site.css?v=0c0dd505f2">
+<script src="site.js?v=2261959002"></script>
 </head>
 <body>
 <header class="top">
@@ -39,9 +39,21 @@
     <h1>Slot machines</h1>
     
     <article>
-<h2 id="what-players-read-in-guide"><a class="anchor" href="#what-players-read-in-guide" aria-label="Link to this section">#</a>What players read in /guide</h2>
-<p>The <code>/guide</code> pages of this plugin, as a player sees them on a test server (numbers are examples).</p>
-<h3 id="slot-machines"><a class="anchor" href="#slot-machines" aria-label="Link to this section">#</a>Slot machines</h3>
+<h2 id="for-players"><a class="anchor" href="#for-players" aria-label="Link to this section">#</a>For players</h2>
+<p>Slot machines stand in the world (they are on your map). Pay a bet, pull, and line up three of the same symbol to win.</p>
+<h3 id="how-to-play"><a class="anchor" href="#how-to-play" aria-label="Link to this section">#</a>How to play</h3>
+<ol><li>Walk up to a slot machine and press <strong>F</strong>. The spin takes your bet from your wallet.</li><li>Three of the same symbol wins your bet times that symbol's payout. <code>/guide</code> (Slot machines) lists what each symbol pays on your server.</li><li>Winnings come out of the machine as coins. For a short while only you can pick them up; after that, anyone can.</li></ol>
+<h3 id="your-bet"><a class="anchor" href="#your-bet" aria-label="Link to this section">#</a>Your bet</h3>
+<p>Crouch and press F on a machine, or type <strong><code>/slotbet</code></strong>, to choose how much each spin costs. Every prize is your bet times the payout, so a bigger bet wins bigger, and loses bigger.</p>
+<h3 id="the-jackpot"><a class="anchor" href="#the-jackpot" aria-label="Link to this section">#</a>The jackpot</h3>
+<p>Three sevens win the jackpot: a payout plus the pot. Part of every lost spin goes into the pot, so it grows until someone wins it. <strong><code>/jackpot</code></strong> shows it now. On most servers only the highest bet wins the whole pot; a smaller bet wins a share.</p>
+<h3 id="good-to-know"><a class="anchor" href="#good-to-know" aria-label="Link to this section">#</a>Good to know</h3>
+<ul><li>A machine takes one spin at a time: if someone else is spinning, wait for the reels to stop.</li><li>Slot machines are a game of luck. Some spins win big, but <strong>over many spins they pay back less than you put in</strong>. Server events never change their odds.</li><li>Some servers set a daily limit on what you can bet in the games of chance.</li></ul>
+<h3 id="commands-you-use"><a class="anchor" href="#commands-you-use" aria-label="Link to this section">#</a>Commands you use</h3>
+<div class="table"><table><thead><tr><th>Command</th><th>What it does</th></tr></thead><tbody><tr><td><code>/jackpot</code></td><td>Show the slot machine jackpot</td></tr><tr><td><code>/slotbet</code></td><td>Choose how much each slot machine spin costs</td></tr></tbody></table></div>
+<h3 id="in-the-game-guide"><a class="anchor" href="#in-the-game-guide" aria-label="Link to this section">#</a>In the game: /guide</h3>
+<p>The same help is in game, in your language: type <code>/guide</code> and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).</p>
+<h4 id="slot-machines"><a class="anchor" href="#slot-machines" aria-label="Link to this section">#</a>Slot machines</h4>
 <p><strong>How to play</strong></p>
 <ul><li>Walk up to a slot machine and press F. Each spin takes your bet from your wallet; line up three of the same symbol to win.</li></ul>
 <p><strong>Your bet</strong></p>
@@ -54,6 +66,8 @@
 <ul><li>Winnings come out of the machine as coins. For 90 seconds only you can pick them up; after that, anyone can.</li></ul>
 <p><strong>Good to know</strong></p>
 <ul><li>A machine takes one spin at a time. If someone else is spinning, wait for the reels to stop.</li><li>The machines are a game of luck. Some spins win big, but over many spins they pay back less than you put in.</li><li>Only admins can build slot machines on this server.</li></ul>
+<h2 id="for-admins"><a class="anchor" href="#for-admins" aria-label="Link to this section">#</a>For admins</h2>
+<p>Everything below is for the server's owner and staff: every command with who may use it, and every setting in <code>/tempest</code>.</p>
 <h2 id="commands"><a class="anchor" href="#commands" aria-label="Link to this section">#</a>Commands</h2>
 <div class="table"><table><thead><tr><th>Command</th><th>Who can use it</th><th>What it does</th></tr></thead><tbody><tr><td><code>/jackpot</code></td><td>Everyone</td><td>Show the slot machine jackpot</td></tr><tr><td><code>/slotbet</code></td><td>Everyone</td><td>Choose how much each slot machine spin costs</td></tr><tr><td><code>/slotstats</code></td><td><code>slotmachine.admin.stats</code></td><td>Show slot machine totals and payback</td></tr><tr><td><code>/slotstats reset</code></td><td><code>slotmachine.admin.stats</code></td><td>Start the slot machine totals again from zero</td></tr><tr><td><code>/slottheme</code></td><td><code>slotmachine.admin.theme</code></td><td>Gives you a slot machine with the chosen theme</td></tr><tr><td><code>/slottoken</code></td><td><code>slotmachine.admin.token</code></td><td>Gives you a slot machine token</td></tr></tbody></table></div>
 <h2 id="settings"><a class="anchor" href="#settings" aria-label="Link to this section">#</a>Settings</h2>
@@ -85,7 +99,7 @@
     <nav class="pager"><a class="prev" href="guide-colorednames.html"><small>Previous</small>Coloured names</a><a class="next" href="guide-lottery.html"><small>Next</small>Lottery</a></nav>
     <footer class="foot">Tempest plugins for Hytale by AtomicTempest. Not made or endorsed by Hypixel Studios. · <a href="guide-slots.md">This page as Markdown</a> · <a href="llms.txt">llms.txt</a></footer>
   </main>
-  <aside class="toc"><h5>On this page</h5><a href="#what-players-read-in-guide">What players read in /guide</a><a href="#slot-machines" class="sub">Slot machines</a><a href="#commands">Commands</a><a href="#settings">Settings</a><a href="#slot-machine" class="sub">Slot Machine</a><a href="#slot-prizes" class="sub">Slot Prizes</a></aside>
+  <aside class="toc"><h5>On this page</h5><a href="#for-players">For players</a><a href="#how-to-play" class="sub">How to play</a><a href="#your-bet" class="sub">Your bet</a><a href="#the-jackpot" class="sub">The jackpot</a><a href="#good-to-know" class="sub">Good to know</a><a href="#commands-you-use" class="sub">Commands you use</a><a href="#in-the-game-guide" class="sub">In the game: /guide</a><a href="#for-admins">For admins</a><a href="#commands">Commands</a><a href="#settings">Settings</a><a href="#slot-machine" class="sub">Slot Machine</a><a href="#slot-prizes" class="sub">Slot Prizes</a></aside>
 </div>
 </body>
 </html>

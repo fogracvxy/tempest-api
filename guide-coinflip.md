@@ -1,10 +1,45 @@
 # Coinflip
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+Coinflip is heads or tails against another player: both put in the same stake, the coin flips, and the winner takes
+the pot.
 
-### Coinflip
+### How to play
+
+- Type **`/coinflip`** (`/cf`) to see the open rooms. Join one to play against its owner, or watch a flip.
+- To make your own room, pick a stake and a side: `/cf create <amount> [heads|tails]`. Your stake is held while the
+  room is open. When someone joins with the same stake, the coin flips.
+- A room nobody joins closes after a while and your stake comes back; `/coinflip cancel` closes your rooms at once.
+
+### Fair, and you can check it
+
+- Every room has a secret seed from the start. Its fingerprint (SHA-256) is shown while the room is open, so it cannot
+  be changed later. After the flip the seed is shown, and anyone can work out the result again (`/guide`, Coinflip,
+  explains how).
+- If the server restarts, open rooms close and their stakes come back. A coin already in the air is paid out.
+
+### Good to know
+
+- Some servers keep a small share of each pot (a house fee), so the winner gets a little less than both stakes.
+- Your wins, losses and profit are on the Coinflip page of `/guide`.
+- It is a game of luck: stake only what you are happy to lose.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/coinflip` (/cf) | Open the coinflip rooms |
+| `/coinflip cancel` | Close your open rooms and get your stakes back |
+| `/coinflip create` | Open a room with a stake |
+| `/coinflip join` | Join a player's room |
+| `/coinflip list` | List the open rooms in chat |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Coinflip
 
 
 **How it works**
@@ -24,10 +59,16 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - Won 1, lost 2. Profit: +850 copper (staked 2,150 copper in all).
 
-**Admins also read:**
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
+
+In `/guide`, admins also read:
+
+**Coinflip**
 
 - Won 2, lost 1. Profit: -850 copper (staked 2,150 copper in all).
-
 
 ## Commands
 

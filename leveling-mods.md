@@ -331,3 +331,17 @@ Only with Endless Leveling: community goals for dungeons, wave gates and raids a
 | Start an event when a raid starts | Only when no other event is on. Events must be switched on. | On or off |
 | Event it starts | The event that starts by itself when an Endless Leveling raid starts. Make and change events in /events, Manage. | Gold Rush, Monster Hunt, XP Frenzy, Market Day, Lucky Hour |
 | For how long (minutes) | 0: the event's own length | 0 to 10080 |
+
+
+### Claims leveling
+
+`/tempest` → Claims leveling. Who can change it: `tempest.admin` or `tempest.admin.claimsleveling`.
+
+#### Land for levels
+
+A party's claim limit grows with its owner's level in the leveling mod.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Levels for one more chunk | 10: a level 30 owner's party holds 3 more chunks. 0 = off. Counted from the level of the party's owner. Land already claimed is never taken away when the number shrinks. | 0 to 1000 |
+| Most chunks from levels | The most chunks a party can get from its owner's level. | 0 to 1000 |

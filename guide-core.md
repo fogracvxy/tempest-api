@@ -2,11 +2,79 @@
 
 The base: /tempest, /guide, the board, the mailbox, rank perks, the map, boosters.
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+Core is the base of every Tempest server. You never "use" Core itself, but it gives you the things every other plugin
+shares: the help screen, your money counter, the board on the right, your mailbox and the keys.
 
-### Money counter
+### Start here
+
+- Type **`/guide`**. It shows a page for every Tempest plugin this server has, in your language. When you do not know
+  how something works, look there first.
+- The number in the corner of your screen is your money (in copper). When it changes, the gain or loss flashes green or
+  red beside it. `/hud` hides it; `/hud top`, `/hud left` and `/hud low` move it.
+- The board on the right shows what matters right now (an event, the lottery pot, your quest). `/board` picks what it
+  shows, or hides it.
+
+### Things worth knowing
+
+- **Your mailbox** (`/mail`): rewards and items that did not fit in your bag, or came while you were away, wait here
+  for you. Nothing is dropped on the ground.
+- **The map** (`/places`): shops, crates, ATMs, building sites, claims and your own places can show on your world map
+  (M). `/places` chooses what your map shows.
+- **Keys**: the server adds keys to the game's Settings, Controls (open the Tempest menu, ping a spot for your party,
+  trade, show land). None is bound at first: click one there and press the key you want. Your own keys ("My key 1"...)
+  run a command you choose in `/keybinds`.
+- **Language**: you get your game's language. `/language` picks another one for this server's menus and messages,
+  where the server allows it.
+- **Bring a friend**: `/invite` shows your invite code. A friend types `/invite <code>` on their first day, and once they
+  have played long enough you both get a reward, on servers that switch invite codes on.
+- **Party frames**: with friends in a party, their health shows on your screen. `/partyhud` hides, moves or changes them.
+- `/serverinfo` (`/rules`) shows the server's rules and info.
+
+### Tips
+
+- Every Tempest page has a **?** or help text: you rarely need to type more than the first command.
+- A command that answers "not on this server" or "closed" was switched off by the admins.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/board` (/sidebar) | Pick what your board on the right of the screen shows, or hide it |
+| `/fishlog` | Open your fishing log: your catches and the server's records |
+| `/guide` (/serverhelp) | How the server's shop, crates, quests and money work |
+| `/hud` (/coinhud) | Show or hide your money counter (/hud top, left or low moves it) |
+| `/hud left` | Money counter in the top left corner |
+| `/hud low` | Money counter on the right side, lower down |
+| `/hud top` | Money counter in a row along the top, right of centre |
+| `/invite` | Your invite code, to bring a friend |
+| `/keybinds` (/keybind) | The keys this server adds to Settings, Controls, and your own |
+| `/keybinds clear` | Takes the command off one of your own keys |
+| `/keybinds list` | Lists the keys in chat |
+| `/keybinds set` | Puts a command on one of your own keys |
+| `/language` | Pick the language of this server's menus and messages |
+| `/mail` (/mailbox) | Open your mailbox: rewards and items kept for you |
+| `/partyhud` (/pframes) | Show or hide your party frames (/partyhud move, left, right, compact, self...) |
+| `/partyhud compact` | Pick the style of your party frames |
+| `/partyhud full` | Pick the style of your party frames |
+| `/partyhud left` | Move your party frames here |
+| `/partyhud leftbottom` | Move your party frames here |
+| `/partyhud leftmiddle` | Move your party frames here |
+| `/partyhud move` | Move your party frames with arrows, and pick their place and style |
+| `/partyhud right` | Move your party frames here |
+| `/partyhud rightbottom` | Move your party frames here |
+| `/partyhud rightmiddle` | Move your party frames here |
+| `/partyhud self` | Show or hide your own frame among your party |
+| `/places` | Places on the world map, and what your map shows |
+| `/serverinfo` (/rules, /info) | The server's rules and info |
+| `/tempest` (/casino) | Tempest: the settings menu for admins, the help screen for players |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Money counter
 
 - The number in the corner of your screen is your balance in copper. When it changes, the gain or loss flashes beside it in green or red.
 - Next to it you may see short notes: a daily reward waiting, the slot machine jackpot, the lottery pot, a quest you are tracking, or what the shop pays for the item in your hand.
@@ -16,7 +84,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - It is shown, in the "top" position.
 - /hud hides or shows it. /hud top, /hud left and /hud low move it.
 
-### Keys
+#### Keys
 
 - This server adds keys to the game's Settings, Controls. None of them comes with a key bound, so nothing clashes with the game's own: click one there, then press the key you want.
 
@@ -29,6 +97,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - You have 3 keys of your own in Controls ("My key 1"...). Choose what each one runs in /keybinds.
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 

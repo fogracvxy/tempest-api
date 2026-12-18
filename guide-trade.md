@@ -2,11 +2,43 @@
 
 Safe trades between players.
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+Trade lets you swap items and coins with another player in a window where both must agree, so nobody can be
+cheated.
 
-### Trade
+### How to trade
+
+1. Type **`/trade <player>`** to ask them. They answer with `/trade <your name>` or `/trade accept` (or `/trade deny`).
+2. In the window, click an item of yours, choose how many and add it. Add coins too if you like, where the server
+   allows coins in trades.
+3. When both players press **Ready**, a short countdown runs and the trade is done.
+
+With Hytale Update 8 you can also bind **Trade** to a key in the game's Settings, Controls: press it while looking at
+a player to ask them, or to accept their request. Some servers ask you to stand near each other to trade.
+
+### Why nobody can be cheated
+
+- What you offer is held safely by the server until the trade is done, and goes back if the trade is cancelled, the
+  window closes or a player leaves.
+- Any change makes both players not ready and stops the countdown, so nobody can swap an item at the last moment.
+
+### Tips
+
+- Read the other side of the window before you press Ready: what you see is exactly what you get.
+- `/trade toggle` stops trade requests from reaching you, and turns them on again.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/trade` | Trade with a player: /trade <player>, or accept, deny, toggle, open |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Trade
 
 - Trade items and coins safely with another player, in a window where both must agree.
 
@@ -18,6 +50,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - What you offer is held safely until the trade is done, and goes back if it is cancelled, the window closes or a player leaves. Any change makes both players not ready and stops the countdown, so nobody can swap an item at the last moment.
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 

@@ -2,11 +2,59 @@
 
 Wallets, coins, banks, daily rewards and ore and monster gold.
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+Coins are the server's money. You earn them by playing, keep them safe in your wallet, and spend them in the shop, on
+crates, names, land and everything else the server offers. Every price is counted in copper; iron, silver, gold,
+emerald and diamond coins are worth more copper each (`/guide`, Welcome, shows how much on your server).
 
-### Welcome
+### How to start
+
+- Open your wallet with **`/wallet`** (`/bal`), or at an ATM (they are on your map).
+- Claim your free reward with **`/daily`**, and come back tomorrow: every day in a row gives a bigger reward. Miss a
+  day and you start again from day 1.
+
+### How to earn
+
+- **Fight**: creatures drop coins; tougher ones drop more.
+- **Mine**: ores sometimes drop coins, and rarer ores drop more. Ores that players placed never do.
+- **Sell** what you do not need at the shop (see [Shop](guide-shop.html)).
+- **Work and help**: jobs, quests, contracts, events and the battle pass all pay, on servers that have them.
+- **Daily rewards** with `/daily`.
+
+### Keeping and moving money
+
+- Coins in your **wallet are safe**. Coins you carry as items are not: you can drop or lose them like anything else.
+  Press "Put all my coins in" in the wallet, or hold a coin and right-click, to put them away.
+- **Pay a friend** with `/pay <player> <amount>`, or "Pay a player" in the wallet.
+- **Save together** in a shared bank (`/bank`): everyone in it can put coins in; only the owner and the members they
+  allow can take coins out, and the history shows who did what.
+- The bottom of the wallet shows your latest gains and spending.
+
+### Tips
+
+- See who leads the server with `/leaderboards` (`/ranks`) or `/baltop`: the richest, the top earners, the biggest wins.
+- The slot machines and the lottery can win big, but over time luck costs more than it pays.
+- Ranks on some servers come with perks (bigger daily rewards, better shop prices): your wallet's help page lists yours.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/baltop` (/rich) | Show the richest players |
+| `/bank` (/banks) | Your shared bank accounts |
+| `/bank open` | Open one bank by name |
+| `/coins` (/coinhelp) | Help for coins, the wallet, banks and daily rewards |
+| `/daily` | Open the daily reward calendar |
+| `/leaderboards` (/leaderboard, /ranks) | The richest players, biggest winners and best traders |
+| `/pay` | Send money from your wallet to another player |
+| `/wallet` (/balance, /bal) | Open your wallet: balance, coins, payments and history |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Welcome
 
 - Coins are the money on this server. You earn them, keep them in your wallet, and spend them on what the server offers.
 - Your balance: 12,901 copper.
@@ -42,11 +90,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - -Town projects
 - Pick a page on the left to read more. Open this screen any time with /coins.
 
-**Admins also read:**
-
-- Your balance: 24,800 copper.
-
-### Wallet and ATM
+#### Wallet and ATM
 
 
 **Your wallet**
@@ -75,18 +119,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - An ATM opens the same wallet, and pays out with a shower of coins. ATMs are shown on your map.
 - Only admins can build ATMs on this server.
 
-**Admins also read:**
-
-
-**Your rank perks: VIP**
-
-- Daily rewards +100%
-- Shop prices -15%
-- Shop sell prices +10%
-- Payment fee -100%
-- Quest rewards +50%
-
-### Earning coins
+#### Earning coins
 
 
 **Fighting**
@@ -123,7 +156,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - Trade with other players and pay each other with /pay or the wallet.
 
-### Daily rewards
+#### Daily rewards
 
 - Your reward for day 1 is ready! Open the calendar to claim it.
 
@@ -141,7 +174,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - Day 6: 120 copper
 - Day 7: 250 copper
 
-### Shared banks
+#### Shared banks
 
 
 **Saving up together**
@@ -160,13 +193,13 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - Steves_Team: 1,000 copper
 
-### Leaderboards
+#### Leaderboards
 
 - See who leads the server: the richest players, the top earners, the biggest single wins, and the best at the slot machines, the lottery and the shop, as far as this server has them.
 - Each board shows the top 10, and your own place under it.
 - Open them with /leaderboards (or /ranks).
 
-### All commands
+#### All commands
 
 
 **Claims**
@@ -271,6 +304,27 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - /trade  -Trade with a player
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
+
+In `/guide`, admins also read:
+
+**Welcome**
+
+- Your balance: 24,800 copper.
+
+**Wallet and ATM**
+
+
+**Your rank perks: VIP**
+
+- Daily rewards +100%
+- Shop prices -15%
+- Shop sell prices +10%
+- Payment fee -100%
+- Quest rewards +50%
 
 ## Commands
 

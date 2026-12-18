@@ -270,50 +270,51 @@ With a Pro plugin installed, `/tempest texts` lets you reword any text.
 
 # For players
 
-What you can do on a server with the Tempest plugins, and the commands for it. Your server may not have every plugin.
+New on a server with the Tempest plugins? Start here: your first steps, then a page for everything you can do.
 
-Start with **/guide**: it shows what this server has, how each part works and how to begin. Everything below opens a
-page in game; you rarely need to type more than the command.
+You joined a server that runs the Tempest plugins: money, jobs, quests, crates, land claims and more. Your server may not
+have every plugin, and its admins choose the numbers, so prices and rewards differ from server to server. **In game,
+`/guide` always shows what your server has**, in your language.
 
-Which of these you have depends on the plugins your server installed and the settings it chose. A command that
-answers "not on this server" or "closed" was switched off by the admins.
+## Your first ten minutes
 
-## Money
+1. **Type `/guide`.** It lists every part of the server, how it works and how to begin. The Tempest menu key (Settings,
+   Controls) opens it too.
+2. **Claim your daily reward** with `/daily`, and come back tomorrow for a bigger one.
+3. **Take a job** in `/jobs`: you get paid for mining, cutting trees, farming and hunting, which you do anyway.
+4. **Pick a quest** from the board in `/quests`: it finishes while you play.
+5. **Claim your land** before you build big: stand on it and type `/claims claim`.
+6. **Look at `/pass`**: everything above also earns battle pass XP and its rewards.
 
-| Command | What it does |
-|---|---|
-| `/wallet` (`/balance`, `/bal`) | Your balance, coins, payments and history |
-| `/pay <player> <amount>` | Send money from your wallet to another player |
-| `/bank` | Bank accounts you share with friends |
-| `/daily` | The daily reward calendar: come back each day for more |
-| `/baltop`, `/leaderboards` | The richest players, the biggest winners and the best traders |
-| `/coins` | Help for coins, the wallet, banks and daily rewards |
+Your money is the number in the corner of your screen. Coins in your wallet (`/wallet`) are safe; coins you carry can be
+dropped and lost, so put them in.
 
-## Buying, selling and trading
+## Everything you can do
 
-| Command | What it does |
-|---|---|
-| `/shop` | The server shop (some servers only open it at stalls in the world) |
-| `/sell hand`, `/sell all` | Sell what you hold, or everything the shop buys |
-| `/stall` | Players' stalls: the market, and finding what you want to buy |
-| `/trade <player>` | A safe trade with another player: both see everything, and a countdown before it happens |
-| `/contracts` | Deliver items for money, or ask for the items you need |
+Each page starts with a part for players: what it is, how to start, how to earn or win, the commands and tips.
 
-## Things to do
+### Money and trading
 
-| Command | What it does |
-|---|---|
-| `/quests`, `/achievements` | Your quests, the quest board and your achievements |
-| `/pass` | The battle pass: tiers, rewards and your XP |
-| `/jobs` | Jobs: take one, earn pay and levels for your work |
-| `/events` | What is on, what is coming, and the community goal |
-| `/projects` | The town's buildings under way: donate to help build them |
-| `/town`, `/mayor` | What the town has unlocked, what it needs next, and its mayor |
-| `/claims` | Your party and its land: claim it, protect it, invite friends |
-| `/crates` | Open crates for prizes |
-| `/lottery` | Buy lottery tickets and see the pot |
-| `/coinflip` | Coinflip rooms against other players |
-| `/jackpot`, `/slotbet` | The slot machine jackpot, and how much each spin costs |
+<div class="cards"><a class="card" href="guide-economy.html#for-players"><b>Money (Economy)</b><span>Your wallet, earning coins, daily rewards, paying friends, shared banks</span></a><a class="card" href="guide-shop.html#for-players"><b>Shop</b><span>Buy and sell, daily deals, players' stalls</span></a><a class="card" href="guide-contracts.html#for-players"><b>Contracts and bounties</b><span>Deliver items for money, the market, ranks, bounties</span></a><a class="card" href="guide-trade.html#for-players"><b>Trade</b><span>Swap items and coins safely with another player</span></a></div>
+
+### Work and goals
+
+<div class="cards"><a class="card" href="guide-jobs.html#for-players"><b>Jobs</b><span>Paid work with levels, and a crew that gathers while you are away</span></a><a class="card" href="guide-quests.html#for-players"><b>Quests</b><span>The quest board, achievements, the daily sweep, quest ranks</span></a><a class="card" href="guide-pass.html#for-players"><b>Battle pass</b><span>Earn XP, climb the tiers, claim free and premium rewards</span></a><a class="card" href="guide-events.html#for-players"><b>Events</b><span>Boosts, community goals, prizes, supply drops, the server fund</span></a></div>
+
+### Land and the town
+
+<div class="cards"><a class="card" href="guide-claims.html#for-players"><b>Claims</b><span>Your party's land: claim it, set who may do what, grow it</span></a><a class="card" href="guide-town.html#for-players"><b>Town</b><span>What the town unlocks as it grows, the mayor, seasons</span></a><a class="card" href="guide-projects.html#for-players"><b>Town projects</b><span>Buildings everyone builds together, block by block</span></a></div>
+
+### Games of luck
+
+<div class="cards"><a class="card" href="guide-crates.html#for-players"><b>Crates</b><span>Open crates for prizes, keys, pity</span></a><a class="card" href="guide-slots.html#for-players"><b>Slot machines</b><span>Bets, payouts and the jackpot</span></a><a class="card" href="guide-lottery.html#for-players"><b>Lottery</b><span>Tickets, the pot and the drawing</span></a><a class="card" href="guide-coinflip.html#for-players"><b>Coinflip</b><span>Heads or tails against another player, provably fair</span></a></div>
+
+Games of luck can win big, but over time they cost more than they pay. Server events never change their odds, and some
+servers set a daily limit on what you can bet.
+
+### You and your screen
+
+<div class="cards"><a class="card" href="guide-core.html#for-players"><b>The basics (Core)</b><span>/guide, your money counter, the board, the mailbox, the map, keys</span></a><a class="card" href="guide-colorednames.html#for-players"><b>Coloured names</b><span>Name colours, prefixes, titles, nicknames, try and gift</span></a><a class="card" href="guide-holograms.html#for-players"><b>Holograms</b><span>Floating signs, live top lists, clickable signs</span></a></div>
 
 ## Your screen and settings
 
@@ -325,12 +326,13 @@ answers "not on this server" or "closed" was switched off by the admins.
 | `/partyhud` | Show, hide or move your party frames |
 | `/places` | Places on the world map, and what your map shows |
 | `/mail` | Your mailbox: rewards and items kept for you when your bag was full or you were away |
-| `/names` | The colour of your name, in chat and over your head |
-| `/names try <colour>` | Wear a colour for 60 seconds before buying it |
-| `/names gift <player> <colour>` | Buy a colour for a friend |
 | `/keybinds` | The keys this server adds to Settings, Controls, and your own keys (below) |
+| `/language` | The language of this server's menus and messages |
 | `/invite` | Your invite code, to bring a friend |
 | `/serverinfo` (`/rules`) | The server's rules and info |
+
+Every command of every plugin is in [All commands and permissions](guide-commands.html) ("Everyone" means you can use
+it).
 
 ## Keys
 
@@ -347,6 +349,12 @@ the command yourself.
 
 Everything is in English, German, Spanish, French, Italian, Polish, Brazilian Portuguese and Russian. You get your
 game's language, unless the server chose one language for everyone.
+
+## When something does not work
+
+- A command that answers "not on this server" or "closed" was switched off by the admins.
+- Lost a reward because your bag was full? Look in `/mail`.
+- Anything else: ask your server's staff.
 
 
 # Help and problems
@@ -781,11 +789,79 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 
 The base: /tempest, /guide, the board, the mailbox, rank perks, the map, boosters.
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+Core is the base of every Tempest server. You never "use" Core itself, but it gives you the things every other plugin
+shares: the help screen, your money counter, the board on the right, your mailbox and the keys.
 
-### Money counter
+### Start here
+
+- Type **`/guide`**. It shows a page for every Tempest plugin this server has, in your language. When you do not know
+  how something works, look there first.
+- The number in the corner of your screen is your money (in copper). When it changes, the gain or loss flashes green or
+  red beside it. `/hud` hides it; `/hud top`, `/hud left` and `/hud low` move it.
+- The board on the right shows what matters right now (an event, the lottery pot, your quest). `/board` picks what it
+  shows, or hides it.
+
+### Things worth knowing
+
+- **Your mailbox** (`/mail`): rewards and items that did not fit in your bag, or came while you were away, wait here
+  for you. Nothing is dropped on the ground.
+- **The map** (`/places`): shops, crates, ATMs, building sites, claims and your own places can show on your world map
+  (M). `/places` chooses what your map shows.
+- **Keys**: the server adds keys to the game's Settings, Controls (open the Tempest menu, ping a spot for your party,
+  trade, show land). None is bound at first: click one there and press the key you want. Your own keys ("My key 1"...)
+  run a command you choose in `/keybinds`.
+- **Language**: you get your game's language. `/language` picks another one for this server's menus and messages,
+  where the server allows it.
+- **Bring a friend**: `/invite` shows your invite code. A friend types `/invite <code>` on their first day, and once they
+  have played long enough you both get a reward, on servers that switch invite codes on.
+- **Party frames**: with friends in a party, their health shows on your screen. `/partyhud` hides, moves or changes them.
+- `/serverinfo` (`/rules`) shows the server's rules and info.
+
+### Tips
+
+- Every Tempest page has a **?** or help text: you rarely need to type more than the first command.
+- A command that answers "not on this server" or "closed" was switched off by the admins.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/board` (/sidebar) | Pick what your board on the right of the screen shows, or hide it |
+| `/fishlog` | Open your fishing log: your catches and the server's records |
+| `/guide` (/serverhelp) | How the server's shop, crates, quests and money work |
+| `/hud` (/coinhud) | Show or hide your money counter (/hud top, left or low moves it) |
+| `/hud left` | Money counter in the top left corner |
+| `/hud low` | Money counter on the right side, lower down |
+| `/hud top` | Money counter in a row along the top, right of centre |
+| `/invite` | Your invite code, to bring a friend |
+| `/keybinds` (/keybind) | The keys this server adds to Settings, Controls, and your own |
+| `/keybinds clear` | Takes the command off one of your own keys |
+| `/keybinds list` | Lists the keys in chat |
+| `/keybinds set` | Puts a command on one of your own keys |
+| `/language` | Pick the language of this server's menus and messages |
+| `/mail` (/mailbox) | Open your mailbox: rewards and items kept for you |
+| `/partyhud` (/pframes) | Show or hide your party frames (/partyhud move, left, right, compact, self...) |
+| `/partyhud compact` | Pick the style of your party frames |
+| `/partyhud full` | Pick the style of your party frames |
+| `/partyhud left` | Move your party frames here |
+| `/partyhud leftbottom` | Move your party frames here |
+| `/partyhud leftmiddle` | Move your party frames here |
+| `/partyhud move` | Move your party frames with arrows, and pick their place and style |
+| `/partyhud right` | Move your party frames here |
+| `/partyhud rightbottom` | Move your party frames here |
+| `/partyhud rightmiddle` | Move your party frames here |
+| `/partyhud self` | Show or hide your own frame among your party |
+| `/places` | Places on the world map, and what your map shows |
+| `/serverinfo` (/rules, /info) | The server's rules and info |
+| `/tempest` (/casino) | Tempest: the settings menu for admins, the help screen for players |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Money counter
 
 - The number in the corner of your screen is your balance in copper. When it changes, the gain or loss flashes beside it in green or red.
 - Next to it you may see short notes: a daily reward waiting, the slot machine jackpot, the lottery pot, a quest you are tracking, or what the shop pays for the item in your hand.
@@ -795,7 +871,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - It is shown, in the "top" position.
 - /hud hides or shows it. /hud top, /hud left and /hud low move it.
 
-### Keys
+#### Keys
 
 - This server adds keys to the game's Settings, Controls. None of them comes with a key bound, so nothing clashes with the game's own: click one there, then press the key you want.
 
@@ -808,6 +884,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - You have 3 keys of your own in Controls ("My key 1"...). Choose what each one runs in /keybinds.
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 
@@ -1400,11 +1480,59 @@ How these look on the map and who gets them. To change one of them, use /places.
 
 Wallets, coins, banks, daily rewards and ore and monster gold.
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+Coins are the server's money. You earn them by playing, keep them safe in your wallet, and spend them in the shop, on
+crates, names, land and everything else the server offers. Every price is counted in copper; iron, silver, gold,
+emerald and diamond coins are worth more copper each (`/guide`, Welcome, shows how much on your server).
 
-### Welcome
+### How to start
+
+- Open your wallet with **`/wallet`** (`/bal`), or at an ATM (they are on your map).
+- Claim your free reward with **`/daily`**, and come back tomorrow: every day in a row gives a bigger reward. Miss a
+  day and you start again from day 1.
+
+### How to earn
+
+- **Fight**: creatures drop coins; tougher ones drop more.
+- **Mine**: ores sometimes drop coins, and rarer ores drop more. Ores that players placed never do.
+- **Sell** what you do not need at the shop (see [Shop](guide-shop.html)).
+- **Work and help**: jobs, quests, contracts, events and the battle pass all pay, on servers that have them.
+- **Daily rewards** with `/daily`.
+
+### Keeping and moving money
+
+- Coins in your **wallet are safe**. Coins you carry as items are not: you can drop or lose them like anything else.
+  Press "Put all my coins in" in the wallet, or hold a coin and right-click, to put them away.
+- **Pay a friend** with `/pay <player> <amount>`, or "Pay a player" in the wallet.
+- **Save together** in a shared bank (`/bank`): everyone in it can put coins in; only the owner and the members they
+  allow can take coins out, and the history shows who did what.
+- The bottom of the wallet shows your latest gains and spending.
+
+### Tips
+
+- See who leads the server with `/leaderboards` (`/ranks`) or `/baltop`: the richest, the top earners, the biggest wins.
+- The slot machines and the lottery can win big, but over time luck costs more than it pays.
+- Ranks on some servers come with perks (bigger daily rewards, better shop prices): your wallet's help page lists yours.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/baltop` (/rich) | Show the richest players |
+| `/bank` (/banks) | Your shared bank accounts |
+| `/bank open` | Open one bank by name |
+| `/coins` (/coinhelp) | Help for coins, the wallet, banks and daily rewards |
+| `/daily` | Open the daily reward calendar |
+| `/leaderboards` (/leaderboard, /ranks) | The richest players, biggest winners and best traders |
+| `/pay` | Send money from your wallet to another player |
+| `/wallet` (/balance, /bal) | Open your wallet: balance, coins, payments and history |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Welcome
 
 - Coins are the money on this server. You earn them, keep them in your wallet, and spend them on what the server offers.
 - Your balance: 12,901 copper.
@@ -1440,11 +1568,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - -Town projects
 - Pick a page on the left to read more. Open this screen any time with /coins.
 
-**Admins also read:**
-
-- Your balance: 24,800 copper.
-
-### Wallet and ATM
+#### Wallet and ATM
 
 
 **Your wallet**
@@ -1473,18 +1597,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - An ATM opens the same wallet, and pays out with a shower of coins. ATMs are shown on your map.
 - Only admins can build ATMs on this server.
 
-**Admins also read:**
-
-
-**Your rank perks: VIP**
-
-- Daily rewards +100%
-- Shop prices -15%
-- Shop sell prices +10%
-- Payment fee -100%
-- Quest rewards +50%
-
-### Earning coins
+#### Earning coins
 
 
 **Fighting**
@@ -1521,7 +1634,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - Trade with other players and pay each other with /pay or the wallet.
 
-### Daily rewards
+#### Daily rewards
 
 - Your reward for day 1 is ready! Open the calendar to claim it.
 
@@ -1539,7 +1652,7 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - Day 6: 120 copper
 - Day 7: 250 copper
 
-### Shared banks
+#### Shared banks
 
 
 **Saving up together**
@@ -1558,13 +1671,13 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - Steves_Team: 1,000 copper
 
-### Leaderboards
+#### Leaderboards
 
 - See who leads the server: the richest players, the top earners, the biggest single wins, and the best at the slot machines, the lottery and the shop, as far as this server has them.
 - Each board shows the top 10, and your own place under it.
 - Open them with /leaderboards (or /ranks).
 
-### All commands
+#### All commands
 
 
 **Claims**
@@ -1669,6 +1782,27 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - /trade  -Trade with a player
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
+
+In `/guide`, admins also read:
+
+**Welcome**
+
+- Your balance: 24,800 copper.
+
+**Wallet and ATM**
+
+
+**Your rank perks: VIP**
+
+- Daily rewards +100%
+- Shop prices -15%
+- Shop sell prices +10%
+- Payment fee -100%
+- Quest rewards +50%
 
 ## Commands
 
@@ -1949,52 +2083,131 @@ For scoreboards, chat formats and placeholder plugins: {coins_balance}, {coins_b
 
 Floating text and top lists.
 
-## What players read in /guide
+## For players
 
-- Admins: change, move or delete a hologram; /holo lists them
-- Admins: a new hologram like another, where you stand
-- Admins: floating text where you stand; | starts a new line, {placeholders} work
-- Admins: fetch a picture from an https link for holograms
-- Admins: a menu of all holograms: teleport to, edit and delete them
-- Admins: a picture (PNG, JPG or GIF, animated in Pro) where you stand, facing you
-- Admins: give a picture a new name; holograms that show it follow
-- Admins: a live top list where you stand, such as top:money 5; /holo boards lists them
+Holograms are the floating signs, top lists and pictures the admins put up around the server. Players have no
+commands for them; there is nothing to set up. What you can do with them:
+
+- **Read them in your language.** Text from the Tempest plugins is shown in the language your game is set to.
+- **Check the top lists.** A hologram such as "Richest players" updates by itself: the richest, the top earners, the
+  biggest wins, quest points, the battle pass and more. First place can stand on top as a statue, in their own look.
+  Get there and it is you.
+- **Use the clickable ones.** When a hologram can be used, "Press [F] to use" shows as you look at it. Pressing it runs
+  what the admins chose: open a menu, teleport you, give you a message. Some only work for players with a rank, and some
+  make you wait a few seconds before you use them again.
+- **Live numbers** on them (the lottery pot, the time left in an event, your own balance) are filled in for you, so two
+  players can read different numbers on the same sign.
+
+Holograms only appear while you are near them and cost your game nothing when you are not.
+
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 
-All of them need `holograms.admin`.
+| Command | Who can use it | What it does |
+|---|---|---|
+| `/holo` (/hologram, /holograms) | `holograms.admin` | Floating text: list, create, edit, move or delete holograms |
+| `/holo boards` (/tops) | `holograms.admin` | List the top lists a hologram can show |
+| `/holo clicktest` | `holograms.admin` | Put up three click boxes to test the F prompt |
+| `/holo copy` | `holograms.admin` | Copy a hologram to where you stand |
+| `/holo create` | `holograms.admin` | Make a hologram where you stand |
+| `/holo delete` (/remove) | `holograms.admin` | Delete a hologram |
+| `/holo deletepicture` | `holograms.admin` | Delete a picture no hologram shows |
+| `/holo download` (/fetch) | `holograms.admin` | Fetch a picture from an https link |
+| `/holo edit` | `holograms.admin` | Change a hologram's text |
+| `/holo menu` (/gui) | `holograms.admin` | Open the hologram menu: teleport to, edit and delete holograms |
+| `/holo move` | `holograms.admin` | Move a hologram to where you stand |
+| `/holo picture` (/image) | `holograms.admin` | Show a picture where you stand |
+| `/holo pictures` (/images) | `holograms.admin` | List the pictures holograms can show |
+| `/holo renamepicture` | `holograms.admin` | Give a picture a new name (holograms that show it follow) |
+| `/holo stats` | `holograms.admin` | Show how holograms are doing: pieces, sendings, drawing time |
 
-| Command | What it does |
-|---|---|
-| `/holo boards` | List the top lists a hologram can show |
-| `/holo clicktest` | Put up three click boxes to test the F prompt |
-| `/holo copy` | Copy a hologram to where you stand |
-| `/holo create` | Make a hologram where you stand |
-| `/holo delete` | Delete a hologram |
-| `/holo deletepicture` | Delete a picture no hologram shows |
-| `/holo download` | Fetch a picture from an https link |
-| `/holo edit` | Change a hologram's text |
-| `/holo` | Floating text: list, create, edit, move or delete holograms |
-| `/holo link` | An https link to a PNG, JPG or GIF |
-| `/holo menu` | Open the hologram menu: teleport to, edit and delete holograms |
-| `/holo move` | Move a hologram to where you stand |
-| `/holo newname` | The new name |
-| `/holo picture` | Show a picture where you stand |
-| `/holo picturename` | The picture's name |
-| `/holo pictures` | List the pictures holograms can show |
-| `/holo renamepicture` | Give a picture a new name (holograms that show it follow) |
-| `/holo stats` | Show how holograms are doing: pieces, sendings, drawing time |
+
+## Settings
+
+Every setting is changed in game with `/tempest` and saved at once; nothing needs a restart. Amounts of 0 are off unless the setting says otherwise.
+
+### Holograms
+
+`/tempest` → Holograms. Who can change it: `tempest.admin` or `tempest.admin.holograms`.
+
+Floating text from /holo and from other plugins (crate blocks).
+
+| Setting | What it does | Values |
+|---|---|---|
+| Show holograms | Off: no floating text or floating items, from any plugin. | On or off |
+| Seen from (blocks) | Shown only to players this close; each hologram can have its own in /holo menu. | 8 to 256 |
+| Line spacing (blocks) | The gap between two lines of one hologram. | 0.15 to 1 |
+| Refresh placeholders (seconds) | How often {placeholders} and top lists update (0 = never). | 0 to 600 |
+| Refresh coloured text (seconds) | Coloured holograms with placeholders or top lists are drawn again at most this often. Each time, players in that world load textures again (a short stutter), so slower is smoother. | 15 to 3600 |
+| Pictures from links | Admins may fetch pictures from https links in /holo menu. Off: only files in universe/mods/holograms/pictures. | On or off |
+| Pictures in empty lists | A painted picture in /holo menu while there are no holograms. Off: only the text. | On or off |
+
+#### Free edition
+
+The Pro edition adds: any number of holograms and top lists, pages that take turns (a line of ---), animated pictures (GIFs play).
 
 
 # Shop
 
 The server shop, stalls and their shelves.
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+The shop is where you buy what you need and sell what you do not, for coins. Depending on the server, you open it
+with `/shop` anywhere, or only at **shop stalls** in the world (they are on your map: walk up and press F).
 
-### Shop
+### How to start
+
+- Open the shop and use the tabs at the top to see one kind of item at a time. **Buy** takes one, **x10** takes ten.
+  The price is for one item, paid from your wallet.
+- **Sell** gives one item to the shop; **All** sells every one you carry. `/sell hand` sells what you hold, and
+  `/sell all` sells everything the shop buys at once.
+
+### Earn more, pay less
+
+- **Hold an item** to see what the shop pays for it, right next to your money counter.
+- **Daily deals**: every day a few items are cheaper for everyone. Look for **DEAL** in the shop.
+- Worn tools and weapons sell for less; broken ones cannot be sold until they are repaired.
+- Server events (Market Day) can raise what the shop pays, and some ranks get better prices.
+
+### Players' stalls
+
+On servers with player stalls, other players sell and buy things too:
+
+- `/stall` opens the market. `/stall find <item>` shows who sells or buys an item, and `/stall way` shows the way to a
+  stall on your map and compass.
+- `/stall buy` gets you a stall of your own, where the server sells them. Fill its shelves and set your prices.
+  `/stall sales` shows your last sales and purchases.
+
+### Tips
+
+- Before you sell a stack, compare what the shop pays with player stalls and with [contracts](guide-contracts.html):
+  a server order or a player may pay more.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/sell` | Sell items to the shop |
+| `/sell all` | Sell every item the shop buys |
+| `/sell hand` | Sell the item in your hand |
+| `/shop` | Open the shop |
+| `/stall` | Players' stalls: the market, or buy and find |
+| `/stall buy` | Buy a stall of your own |
+| `/stall find` | Who sells and buys an item |
+| `/stall open` | Open a player stall (from its menu on the map) |
+| `/stall sales` | Your last sales and purchases at player stalls |
+| `/stall way` | Show the way to a player stall on your map and compass |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Shop
 
 
 **Trading**
@@ -2015,6 +2228,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - Use the tabs at the top of the shop to see one kind of item at a time.
 - Only admins can build shop stalls on this server.
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 
@@ -2247,11 +2464,45 @@ Every stall plays its own animation; these go on top of it.
 
 Crates, keys, prizes and crate blocks.
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+Crates hold prizes: items, coins, keys, name colours and whatever the server chose. You pay (with coins, a key, or
+both), the strip spins, and it stops on your prize.
 
-### Crates
+### How to start
+
+- Type **`/crates`**. Every crate shows its price, the prizes it can give, its rarest prize and that prize's chance.
+- Press **Open**. Press **x10** to open ten at once for ten times the price: you get all ten prizes straight away,
+  listed by rarity.
+- **Crate blocks** in the world open their crate when you press F on them. Hold the crate's key to open it at once.
+
+### Keys and prizes
+
+- Some crates need a **crate key**. Keys come from other crates, rewards and admins.
+  Right-click a key to see which crates it opens.
+- Items go into your inventory; what does not fit drops at your feet. Coins go into your wallet.
+- Win an Epic prize or better and the whole server hears about it.
+
+### Good to know
+
+- **The prize is decided the moment you pay.** Closing the page or pressing Skip does not change it, and you still
+  get it.
+- **Pity**: some crates promise an Epic or better prize after a number of opens in a row without one. The crate's card
+  shows how close you are.
+- A crate marked (locked) is only for players with a certain rank.
+- Crates are a game of luck: the chances are shown on every card, so you always know what you pay for.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/crates` (/crate) | Open crates for prizes |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Crates
 
 
 **Opening crates**
@@ -2271,6 +2522,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - Some crates have a pity: after so many opens in a row without an Epic or better prize, the next one is always Epic or better. The card shows how close you are.
 - Win a Epic prize or better and the whole server hears about it.
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 
@@ -2381,11 +2636,47 @@ Everyone online gets crate keys at once, after a ten-second countdown in chat. S
 
 Quests, achievements, ranks, the daily sweep and server quests.
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+Quests give you goals and pay you for them: mine this, defeat that, sell, craft, explore. Achievements are the long
+goals of all your time on the server.
 
-### Quests and achievements
+### How to start
+
+- Type **`/quests`** and pick quests from the **quest board**. You can do a few at a time (3 on most servers).
+- Play as usual: progress counts by itself, and the bars show how far you are. When you finish, the reward goes
+  straight to you. Your first quest also shows under your money counter.
+- **`/achievements`** lists every achievement and how close you are. They count by themselves, pay once, and some stay
+  secret until you find them.
+
+### How to earn more
+
+- **Daily and weekly quests** come back when they reset, so you can earn them again.
+- **The featured quest** of the day pays more.
+- **The daily sweep**: finish a few daily quests in one day for a bonus, bigger for every day in a row.
+- **Quest points and ranks**: every finished quest and achievement gives quest points. Your rank grows from Wanderer to
+  Legend, and higher ranks earn more from quests.
+- **Server quests** count everyone's progress together. When the target is reached, everyone who helped enough is paid,
+  and the top helper gets more.
+
+### Tips
+
+- Take quests that match what you already do (a miner takes mining quests): they finish while you work.
+- Quests also give battle pass XP and party renown on servers with [Pass](guide-pass.html) and
+  [Claims](guide-claims.html).
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/achievements` (/achievement, /ach) | Your achievements and how close you are |
+| `/quests` (/quest) | Your quests and the quest board |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Quests and achievements
 
 
 **Achievements**
@@ -2408,6 +2699,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - The bars show how far along you are. When you finish, the reward goes straight into your wallet. Your first quest also shows under your coin counter.
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 
@@ -2480,16 +2775,63 @@ The Pro edition adds: any number of achievements and quests, a daily rotation: a
 
 Seasons, tiers, free and premium rewards.
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+The battle pass is a season of rewards. You earn pass XP by playing, climb the tiers, and every tier has a **free**
+reward for everyone and a **premium** reward for players with premium.
 
-### Battle pass
+### How to start
+
+- Type **`/pass`**. The track shows every tier side by side, what each one gives and where you are. Click a card to see
+  the reward, its tier and how much XP is left. Prefer rows? Switch to the list view.
+- When you reach a tier, its reward glows: click it to claim it, or press **Claim all** to take everything that is
+  ready.
+
+### How to earn XP
+
+The **Earn XP** tab in `/pass` lists every way to earn XP on your server, how much each gives and how much of today's
+limit is left. Usually:
+
+- finishing daily, weekly and one-time quests and achievements,
+- each minute you play (standing still earns nothing),
+- your first login of the day,
+- playing the server's games: slot spins, lottery tickets, crates and coinflips,
+- job levels and level-ups in a leveling mod, on servers that have them.
+
+Server events like **XP Frenzy** raise all of it for a while.
+
+### Premium
+
+Premium unlocks the second reward of every tier you reach. Depending on the server you buy it
+in `/pass` with **in-game coins**, it comes with a rank, or it is handed out at events. The plugin never sells it for
+real money.
+
+### Good to know
+
+- A season has a start and often an end (`/pass` shows the days left). A new season starts everyone again.
+- Every claim is saved before the reward is given: double clicks or a server restart never lose or double a reward.
+- The season leaderboard shows who is furthest along.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/pass` (/battlepass) | Open the battle pass: tiers, rewards and your XP |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Battle pass
 
 - Season 1: 30 tiers. Each tier has a free reward and a premium reward.
 - Earn XP by finishing quests, playing, logging in each day and playing the server's games.
 - Unlock premium in /pass for 5,000 copper of in-game money.
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 
@@ -2564,11 +2906,53 @@ Thank you for supporting Pass.
 
 Server events with boosts, community goals and the server fund.
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+Server events make the whole server better for a while: Gold Rush (ores pay more), Monster Hunt, XP Frenzy, Market
+Day, Lucky Hour, fishing tournaments, or the server's own. While one is on, a title tells everyone, and the board on
+the right counts down the time left and the goal.
 
-### Server events
+### How to start
+
+- Type **`/events`**: what is on now, what is coming and when, the community goal, and past events with their winners.
+- Many servers run events on a weekly schedule (for example Friday evening), with a warning a few minutes before.
+  Some also start short surprise events now and then.
+
+### How to win
+
+- **Boosts**: during an event, the things it boosts simply pay more: monster and ore gold, daily rewards, quest
+  rewards, battle pass XP, shop prices, server orders or job pay, whatever that event raises.
+- **The community goal**: what you do for the goal (monsters defeated, ores mined, fish caught...) counts for the whole
+  server. When the goal is reached, **everyone who did at least 1% of it gets the reward**.
+- **Overdrive**: some events have stages. After the goal comes a bigger one, every boost grows stronger, and the goal
+  reward is paid again.
+- **Top three**: the three players who did the most win prizes at the end.
+- **Supply drops**: during an event a crate can land near a random player and show on the map. The first to reach it
+  wins what is inside.
+
+### The server fund
+
+Everyone can put money in the server fund (`/events`, or `/events give 500`). When it is full, its event starts for the
+whole server. Big gifts are announced.
+
+### Good to know
+
+- Only one event runs at a time, so boosts never pile up.
+- Slot machines, the lottery and coinflip are **never** boosted: their odds stay as shown.
+- Blocks you placed yourself and broke again count for nothing.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/events` (/event) | Server events: what is on, what is coming, and the community goal |
+| `/events give` (/fund) | Put money in the server fund: when it is full, an event starts for everyone |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Server events
 
 - Server events make things better for a while: more gold from monsters and ores, bigger rewards, more battle pass XP, better shop prices.
 - Next: Monster Hunt. /events shows when.
@@ -2585,6 +2969,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - Everyone can put money in the server fund (/events, or /events give 500). When it is full, Gold Rush starts for the whole server.
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 
@@ -2679,11 +3067,52 @@ Crates an event drops near players, shown on the map, for whoever reaches them f
 
 Player contracts, server orders, the market, ranks and bounties.
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+Contracts are the server's job board and market in one: the server and other players ask for items and pay for them,
+players sell items to each other, and anyone can put a bounty on a player.
 
-### Contracts
+### How to start
+
+- Type **`/contracts`**. Look for contracts that ask for what you already have, and press **DELIVER**: the items leave
+  your inventory and you are paid at once.
+- **Server orders** start again every day or week, so there is always something to deliver.
+
+### Ways to earn
+
+- **Deliver** to server orders and to players' contracts.
+- **Sell on the market** (Market tab): your items wait there and buyers pay you at once. The 7-day prices show what things are worth.
+- **Contractor ranks**: every item you deliver to a server order counts towards your rank (Courier, Trader, Merchant,
+  Tycoon), and higher ranks earn more from server orders.
+- **Bounties** (`/contracts bounties`): kill a player with a bounty on them and the money is yours.
+
+### When you need something
+
+- **Post a contract** (`/contracts post`, or the Post tab): pick an item, how many and the total reward. The reward is
+  taken when you post (plus a small fee) and paid to whoever delivers. Collect the items in **My contracts**
+  (`/contracts mine`); money not used comes back when the contract ends.
+- **Buy on the market** with one click, cheapest first.
+- **Put a bounty** on a player in the Bounties tab. If nobody claims it, the money comes back when it ends, without
+  the fee.
+
+### Tips
+
+- Jobs pay extra for work that brings in what server orders want, on servers with [Jobs](guide-jobs.html).
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/contracts` (/contract) | Open the contracts board: deliver items for money, or ask for the items you need |
+| `/contracts bounties` (/bounty) | Bounties: put money on a player, or hunt one down |
+| `/contracts mine` | Your contracts: collect what was delivered |
+| `/contracts post` | Post a contract: ask for items and pay for them |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Contracts
 
 - The contracts board: the server and other players want items and pay for them. Deliver what you have, or post an order for what you need.
 
@@ -2707,6 +3136,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - Every item you deliver to a server order counts towards your rank: Courier, Trader, Merchant and Tycoon earn more from server orders.
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 
@@ -2839,11 +3272,43 @@ Chat lines and the Tempest board.
 
 Buildings the players build together.
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+Town projects are buildings the whole server builds together. An admin marks a plot with a building's plan, and
+every stone, plank and coin players donate goes up as real blocks right away, so everyone sees the town grow.
 
-### Town projects
+### How to start
+
+- Type **`/projects`**: every building under way, what it still needs and how far it has come. Building sites can also
+  show on your world map (M).
+- Gather what a project needs and press **GIVE**: it hands over what you carry of that item, up to what is still
+  needed. On servers that allow it, coins can be given too.
+
+### Why help
+
+- **The town unlocks things** when buildings are finished: a bank that pays interest, a market for player stalls, more
+  jobs. `/town` shows what each building unlocks (see [Town](guide-town.html)).
+- **Finish rewards**: on some servers everyone who gave at least a set share gets a reward when the building is done.
+- Donations count towards contractor ranks, party renown and, where the town has a mayor, becoming mayor.
+
+### Staying safe
+
+- A plot under construction cannot be changed by hand, and creatures and explosions cannot break it.
+- If a block would land on you, you are moved aside. `/projects out` takes you out of a plot.
+- If a project is cancelled, everything given to it goes back.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/projects` (/project) | See the town projects and donate to them |
+| `/projects out` | Leave a plot under construction |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Town projects
 
 - The town builds together: every donation raises the building on its plot, block by block.
 
@@ -2855,6 +3320,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - Plots under construction cannot be changed by hand. If a block would land on you, you are moved aside; /projects out takes you out of a plot. A cancelled project gives everything back.
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 
@@ -2998,11 +3467,54 @@ The views of the placing panel.
 
 Features the town unlocks, and the mayor.
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+The whole server is one town. There is nothing to found or join: everyone works on the same unlocks, and the town
+switches new features on as it grows (savings interest once the bank stands, player stalls once the market hall is
+built, a festival on a date).
 
-### Town
+### How to start
+
+- Type **`/town`**: every unlock, what it gives, and what is still needed, with the building's percent done.
+- Most unlocks wait for a town building: help build it in **`/projects`** (see [Town projects](guide-projects.html)).
+  Others come on a date, after another unlock, or when enough parties or players reach a level.
+
+### The mayor
+
+On servers with a mayor, **whoever gives the most to town projects during a term becomes mayor** (`/mayor` shows who
+leads, the time left and your own points: coins and items given both count). The mayor can, a few times a term:
+
+- give everyone a boost for a while (`/mayor boost`),
+- reward a player who helped the town (`/mayor reward <player>`),
+- fine a player who misbehaved (`/mayor fine <player>`).
+
+### Town seasons
+
+On servers with seasons, the town grows again from nothing every season: buildings come down and players donate them
+back up, block by block. The best builders of the season can win prizes. `/town season` shows the season, its top
+builders and the past seasons.
+
+### Tips
+
+- Unlocks are announced in chat, so you know when something new opens.
+- Many unlocks ask for donations from several different players, so every small gift helps.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/mayor` | Town: who the mayor is and how to become mayor |
+| `/mayor boost` | Mayor: give everyone a boost for a while |
+| `/mayor fine` | Mayor: fine a player who misbehaved |
+| `/mayor reward` | Mayor: reward a player who helped the town |
+| `/town` | Town: what the town has unlocked and what it still needs |
+| `/town season` | Show the town's season and its top builders |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Town
 
 - The whole server is one town, and it unlocks new features as it grows. /town shows what is unlocked and what is still needed.
 
@@ -3010,6 +3522,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - Some unlocks wait for a town building to be finished: donate to it with /projects. Others come on a date or after another unlock.
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 
@@ -3084,15 +3600,83 @@ Tempest Projects is installed: an unlock can wait for a building to be finished.
 
 Paid work with job levels, and the crew: workers who gather while players are offline.
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+Jobs pay you for what you already do in the world: mining ores, cutting trees, harvesting crops, hunting, crafting,
+building, exploring and fishing. Each job has its own level, and the higher it is, the more it pays.
 
-### Jobs
+### How to start
+
+- Type **`/jobs`**: every job, what it pays for, your level in it, and a button to take it. Or type `/jobs join miner`.
+- You hold one job at first; some servers give more job slots, with ranks or as the town grows.
+- Then just play. Each pay shows on a bar under your money counter (job, level, XP), and the money arrives every few
+  seconds in one line, without chat spam. `/jobs info` shows your jobs and what they paid today.
+
+### The jobs
+
+- **Miner**: ores, more with a better pickaxe and deep underground.
+- **Woodcutter**: tree trunks; cutting a tree's last log pays a bonus for the whole tree.
+- **Farmer**: ripe crops.
+- **Hunter**: creatures, paid by how strong they are.
+- **Crafter**: crafting gear and supplies.
+- **Builder**: blocks you place that stay standing for a few minutes.
+- **Explorer**: zones and places you discover for the first time.
+- **Angler**: fish, treasure and monsters from the water, more for rarer fish (with a fishing mod). The first fish of
+  each kind pays double.
+
+Your server may have changed these or added its own jobs; `/jobs` shows what it has.
+
+### Earning more
+
+- **Levels**: every level pays a little more (up to double on most servers), and level milestones can give rewards.
+- **Streaks**: doing the same work quickly, one action after another, builds a streak for extra pay (you hear it
+  rise).
+- **Rested bonus**: time away from a job builds up bonus XP for when you come back.
+- **Titles**: your level earns you a title, such as "Master Miner".
+- **Boosts**: server events, rush hours and boosters can raise job pay for a while; work that brings in what server
+  orders want pays extra.
+- On some servers also: **daily work orders** (`/jobs orders`), **skills** to learn with points from your levels
+  (`/jobs skills`, `/jobs learn`), and **prestige** at the top level for a lasting bonus (`/jobs prestige`).
+
+### Your crew
+
+**`/jobs crew`** hires a worker for a job you have (the first one is free). It gathers that job's items into its crate,
+**also while you are offline**, until its hours are over or the crate is full. When you come back, a "While you were
+away" page shows what it brought: **Collect all** or **Sell all** in one click. Read more in
+[The Jobs crew](crew.html).
+
+### Fair play
+
+Blocks players placed never pay when broken, creative mode never earns, and killing creatures in one spot again and
+again pays less and less. Some servers also cap how much a job pays in an hour.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/jobs` | Jobs: the jobs, your levels, and how to take one |
+| `/jobs crew` | Your crew: workers who gather while you are away |
+| `/jobs info` | Your jobs and what they paid today |
+| `/jobs join` | Take a job |
+| `/jobs learn` | Learn one rank of a job skill |
+| `/jobs leave` | Leave a job |
+| `/jobs orders` | Today's work orders |
+| `/jobs prestige` | Start a job at its top level again at level 1, for a lasting bonus |
+| `/jobs skills` | A job's skills, ranks and points |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Jobs
 
 - Take a job and get paid for your work: mining ores, cutting trees, harvesting crops, hunting mobs.
 - Each job has its own level: the higher it is, the more it pays. /jobs join miner takes one.
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 
@@ -3242,6 +3826,292 @@ Pay tables are edited on the /jobs page (EDIT tab).
 | Angler job | On: players can join the Angler job and are paid for its work. Off: players do not see it in /jobs, nobody can join it, and those who hold it are not paid for it until it is on again. | On or off |
 
 
+### Jobs extras
+
+`/tempest` → Jobs extras. Who can change it: `tempest.admin` or `tempest.admin.jobsextras`.
+
+#### Titles
+
+A title for each band of job levels ("Master Miner" from level 40), on the jobs page, in placeholders ({jobs_title}) and in chat.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Job titles are on | Players get a title by job level (Master Miner): on /jobs, in chat and in {jobs_title}. Off: no titles anywhere. | On or off |
+| Titles by level | From this job level, this title. The words novice, apprentice, journeyman, expert, master and grandmaster are translated for each player; others show as typed. Colour in chat: that title's own, like #E67E22; empty for the chat title's colour below. | Text |
+| Title in front of chat lines | On: "[Master Miner] Steve: hi", the player's best job. Works with other chat mods: the title goes in front of their format. Off if your chat mod shows it already ({jobs_title}). | On or off |
+| Chat title: how it looks | {title} is the title: [{title}]  <{title}>  {title} \| {title} is the title. [{title}] gives [Master Miner]; <{title}> gives <Master Miner>. | Text |
+| Chat title: colour | A title with its own colour in the list above keeps it The colour of the title in chat. A title with its own colour in "Titles by level" keeps its own. | A colour |
+| Chat title: with the job's name | On: Master Miner. Off: Master On: Master Miner. Off: Master. | On or off |
+| Chat title: of which job | The player's best job (highest prestige, then level), or the job they worked last. | The player's best job, The job they worked last |
+
+#### Rested bonus
+
+Time away from work builds up extra job XP for the next work, like being rested in an MMO.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Rested bonus is on | Time away from work builds up extra job XP for the next work, like being rested in an MMO, so players who come back get a boost. | On or off |
+| Rested: builds up per hour (% of a level) | 5: twenty hours away fill one level How fast rested XP builds up while a player is away. At 5%, twenty hours away fill one level. | 0 to 100 |
+| Rested: the most (% of a level) | Rested XP never builds up past this much. | 0 to 1000 |
+| Rested: more job XP while it lasts (%) | 100 doubles job XP until it is used up How much more job XP work gives while rested XP lasts. 100 doubles it. | 0 to 1000 |
+| Rested: away at least (minutes) | Shorter breaks build up nothing Breaks shorter than this build up nothing. | 5 to 1440 |
+
+#### Milestones
+
+Rewards for the work a player has ever done in a job: 1,000 ores mined, 10,000 crops...
+
+| Setting | What it does | Values |
+|---|---|---|
+| Milestones are on | Money for the work a player has ever done in a job: 1,000 ores, 10,000 crops... each once. | On or off |
+| Milestones | At this much work done, this much money (times the pay scale). Counted for each job: blocks broken, crops harvested, mobs defeated, items crafted, blocks placed, places found. | Text |
+| Milestones told to everyone from | 0: never; smaller ones only tell the player Milestones of this much work or more are told to everyone in chat; smaller ones only tell the player. 0: never told to everyone. | 0 to 1000000000 |
+
+#### Level road and level ups
+
+What the next levels give, on the jobs page and next to the XP bar; a title across the screen at each level up with what it gave.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Show what the next levels give | A skill point, a skill that opens, a title, the level reward, prestige On: /jobs shows "Coming up", the next levels that give something (a skill point, a skill, a title, a reward, prestige), and the XP line names the very next one. | On or off |
+| A title across the screen at each level up | Bigger every 25 levels and at the top level On: a big title across the screen at each level up, with what the level gave. Bigger every 25 levels and at the top level. | On or off |
+| A help line for players with no job | How jobs work, on the PAY tab On: a player with no job sees one line on how jobs work, on the PAY tab. | On or off |
+| A title across the screen for a full journal or a rare find | On: a big title across the screen when a player fills a job's journal or makes a rare find (with a sound). | On or off |
+| Jobs shown as a good start | Job ids with commas; marked on the list for players with no job yet. Empty: none Job ids with commas: miner, woodcutter, farmer. These show "Good start" on the list for players with no job yet. Empty: none. | Text |
+
+#### Job journal
+
+Each entry of a job's pay list is something to find: the first time a player works it, it goes in their journal for a little money; the whole list pays more and is told to everyone.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Job journal is on | Each entry of a job's pay list is something to find: the first time a player works it, it goes in their journal for a little money; the whole list pays more. Kept when a job is left. | On or off |
+| Journal: money for each new find | Times the pay scale; 0: none The money for each new entry in the journal, times the pay scale. 0: none. | 0 to 1000000000 |
+| Journal: money for the whole list | Times the pay scale The money for finding every entry of a job's list, times the pay scale. | 0 to 1000000000 |
+| Journal: a full list is told to everyone | On: a line in chat for everyone when a player fills a job's journal. | On or off |
+
+#### Look
+
+How jobs look on /jobs.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Prestige badges | Pro: a badge on the job page, grander with each prestige Pro, with prestige on: a player who prestiged a job sees a painted badge on the corner of its emblem at the top of the job page, from wood to a crowned crystal. The highest prestige you allow gets the crown; the badges in between are shared out evenly. Your own pictures prestige_1 to prestige_9 in your icon pack replace them. | On or off |
+| Painted job emblems | Off: each job shows its item On: each job shows a painted emblem on its card and its page instead of its item. A job of your own gets one from a picture named job_<its id> in your icon pack (the manual, Jobs, 21.12.7). | On or off |
+
+
+### Jobs crew
+
+`/tempest` → Jobs crew. Who can change it: `tempest.admin` or `tempest.admin.jobscrew`.
+
+#### The crew
+
+Players hire workers for the jobs they hold (/jobs crew). A worker gathers its job's items into a crate while the player plays and while they are away, until it is tired or the crate is full.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Crew on | Off: nobody can hire or see workers; the workers players have are kept for when it is on again. | On or off |
+| Workers a player may have | Free edition: 1; Pro: up to one per job | 0 to 20 |
+| Highest worker level | Free edition: up to 25; Pro: up to 1,000 | 1 to 1000 |
+| Worker never above its owner's job level | On: players raise their worker only as far as their own level in that job, so playing feeds the crew. | On or off |
+
+#### Prices
+
+Coins paid for workers and upgrades leave the economy.
+
+| Setting | What it does | Values |
+|---|---|---|
+| First worker free |  | On or off |
+| Hiring a worker |  | 0 to 1000000000 |
+| Level 2 costs |  | 0 to 1000000000 |
+| Each level costs more (%) | 15% is the classic idle-game curve | 0 to 100 |
+| Milestone levels | Commas: at each, everything gathered is multiplied | Text |
+| Milestone multiplier |  | 1 to 10 |
+
+#### Rest and the crate
+
+A worker works for some hours after the player last looked in; Stamina adds hours. It stops when its crate is full.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Hours a worker works |  | 0.25 to 168 |
+| Workers gather while the server is off | Off: time the server was down does not count; only time it runs. | On or off |
+| Hours each Stamina adds |  | 0 to 24 |
+| Most Stamina |  | 0 to 100 |
+| First Stamina costs |  | 0 to 1000000000 |
+| Each Stamina costs more (%) |  | 0 to 200 |
+| Items a crate holds |  | 10 to 1000000 |
+
+#### Crate upgrades
+
+Players buy a bigger crate for each worker; each upgrade costs more.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Crate upgrades on |  | On or off |
+| Items each upgrade adds |  | 1 to 1000000 |
+| Most upgrades |  | 0 to 1000 |
+| First upgrade costs |  | 0 to 1000000000 |
+| Each upgrade costs more (%) |  | 0 to 300 |
+
+#### Selling and limits
+
+| Setting | What it does | Values |
+|---|---|---|
+| Players may sell the crate | Sells everything in the crate at the prices in each job's table below, in coins. | On or off |
+| Share of the price paid (%) |  | 0 to 100 |
+| Most coins from the crew a day | 0 is no limit | 0 to 1000000000000 |
+
+#### Players choose
+
+| Setting | What it does | Values |
+|---|---|---|
+| Players pick what their worker gathers | Items a player turns off are not gathered; the worker's time goes to the others, so they come faster. | On or off |
+| Players rename their workers |  | On or off |
+| Players pick their worker's look |  | On or off |
+
+#### Pep talk and golden moments
+
+Short boosts for players who look in.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Pep talk |  | On or off |
+| Pep talk multiplier |  | 1 to 20 |
+| Pep talk seconds |  | 1 to 3600 |
+| Seconds between pep talks |  | 5 to 86400 |
+| Golden moments | While a player's crew page is open, each minute this chance of a golden button over one worker; a click in time boosts it. | On or off |
+| Golden moment chance a minute (%) |  | 0 to 100 |
+| Golden moment multiplier |  | 1 to 50 |
+| Golden moment seconds |  | 1 to 3600 |
+| Seconds to click a golden moment |  | 3 to 600 |
+
+#### Away report
+
+When a player with workers joins: what the crew gathered while they were away.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Away report page on joining | On: a few seconds after joining, when no other window is open, a page shows each worker's items with Collect all and Sell all. | On or off |
+| Items before the page opens | Fewer: only the chat line | 1 to 1000000 |
+| Seconds after joining |  | 1 to 120 |
+| Seconds to wait for a free moment | Then the chat line says it instead | 0 to 3600 |
+| Items shown per worker |  | 1 to 6 |
+| Chat line on joining | When the page does not open: one chat line with what the crates hold. | On or off |
+
+#### Sounds
+
+What players hear on the crew page and the away report. Pick none for silence.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Crew sounds |  | On or off |
+| Loudness (%) |  | 0 to 100 |
+| Away report opens |  | SFX_Memories_Unlock_Local, None |
+| Worker hired |  | SFX_Memories_Unlock_Local, None |
+| Worker levels up | A little higher at each level | SFX_Discovery_Z1_Short, None |
+| Milestone reached |  | SFX_Discovery_Z3_Medium, None |
+| Stamina or a bigger crate bought |  | SFX_Crystal_Hit, None |
+| Pep talk given |  | SFX_Discovery_Z1_Medium, None |
+| Golden moment appears |  | SFX_Drop_Items_Gems, None |
+| Golden moment clicked |  | SFX_Chest_Legendary_Open, None |
+| Items collected |  | SFX_Drag_Items_Gems, None |
+| Crate sold |  | SFX_Coins_Land, None |
+| Something fails | Not enough coins, nothing to collect... | None |
+
+
+### Jobs crew items
+
+`/tempest` → Jobs crew items. Who can change it: `tempest.admin` or `tempest.admin.jobscrewitems`.
+
+#### Miner
+
+What a worker of this job gathers, an hour at worker level 1 (times its level and milestones).
+
+| Setting | What it does | Values |
+|---|---|---|
+| Workers for this job |  | On or off |
+| What the worker gathers | Per hour: how many at worker level 1. From level: the worker level it starts at. Coins each: what one sells for from the crate. | Text |
+| Coins an hour | At worker level 1, besides the items | 0 to 1000000 |
+| Look |  | Miner, Woodcutter, Farmer, Hunter, Crafter, Builder, Explorer, Angler |
+
+#### Woodcutter
+
+What a worker of this job gathers, an hour at worker level 1 (times its level and milestones).
+
+| Setting | What it does | Values |
+|---|---|---|
+| Workers for this job |  | On or off |
+| What the worker gathers | Per hour: how many at worker level 1. From level: the worker level it starts at. Coins each: what one sells for from the crate. | Text |
+| Coins an hour | At worker level 1, besides the items | 0 to 1000000 |
+| Look |  | Miner, Woodcutter, Farmer, Hunter, Crafter, Builder, Explorer, Angler |
+
+#### Farmer
+
+What a worker of this job gathers, an hour at worker level 1 (times its level and milestones).
+
+| Setting | What it does | Values |
+|---|---|---|
+| Workers for this job |  | On or off |
+| What the worker gathers | Per hour: how many at worker level 1. From level: the worker level it starts at. Coins each: what one sells for from the crate. | Text |
+| Coins an hour | At worker level 1, besides the items | 0 to 1000000 |
+| Look |  | Miner, Woodcutter, Farmer, Hunter, Crafter, Builder, Explorer, Angler |
+
+#### Hunter
+
+What a worker of this job gathers, an hour at worker level 1 (times its level and milestones).
+
+| Setting | What it does | Values |
+|---|---|---|
+| Workers for this job |  | On or off |
+| What the worker gathers | Per hour: how many at worker level 1. From level: the worker level it starts at. Coins each: what one sells for from the crate. | Text |
+| Coins an hour | At worker level 1, besides the items | 0 to 1000000 |
+| Look |  | Miner, Woodcutter, Farmer, Hunter, Crafter, Builder, Explorer, Angler |
+
+#### Crafter
+
+What a worker of this job gathers, an hour at worker level 1 (times its level and milestones).
+
+| Setting | What it does | Values |
+|---|---|---|
+| Workers for this job |  | On or off |
+| What the worker gathers | Per hour: how many at worker level 1. From level: the worker level it starts at. Coins each: what one sells for from the crate. | Text |
+| Coins an hour | At worker level 1, besides the items | 0 to 1000000 |
+| Look |  | Miner, Woodcutter, Farmer, Hunter, Crafter, Builder, Explorer, Angler |
+
+#### Builder
+
+What a worker of this job gathers, an hour at worker level 1 (times its level and milestones).
+
+| Setting | What it does | Values |
+|---|---|---|
+| Workers for this job |  | On or off |
+| What the worker gathers | Per hour: how many at worker level 1. From level: the worker level it starts at. Coins each: what one sells for from the crate. | Text |
+| Coins an hour | At worker level 1, besides the items | 0 to 1000000 |
+| Look |  | Miner, Woodcutter, Farmer, Hunter, Crafter, Builder, Explorer, Angler |
+
+#### Explorer
+
+What a worker of this job gathers, an hour at worker level 1 (times its level and milestones).
+
+| Setting | What it does | Values |
+|---|---|---|
+| Workers for this job |  | On or off |
+| What the worker gathers | Per hour: how many at worker level 1. From level: the worker level it starts at. Coins each: what one sells for from the crate. | Text |
+| Coins an hour | At worker level 1, besides the items | 0 to 1000000 |
+| Look |  | Miner, Woodcutter, Farmer, Hunter, Crafter, Builder, Explorer, Angler |
+
+#### Angler
+
+What a worker of this job gathers, an hour at worker level 1 (times its level and milestones).
+
+| Setting | What it does | Values |
+|---|---|---|
+| Workers for this job |  | On or off |
+| What the worker gathers | Per hour: how many at worker level 1. From level: the worker level it starts at. Coins each: what one sells for from the crate. | Text |
+| Coins an hour | At worker level 1, besides the items | 0 to 1000000 |
+| Look |  | Miner, Woodcutter, Farmer, Hunter, Crafter, Builder, Explorer, Angler |
+
+
 # The Jobs crew
 
 Workers who gather for your players, even while they are offline. New in Jobs 1.6.0.
@@ -3345,11 +4215,43 @@ See also: [Jobs](guide-jobs.html) for every job, command and setting.
 
 Safe trades between players.
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+Trade lets you swap items and coins with another player in a window where both must agree, so nobody can be
+cheated.
 
-### Trade
+### How to trade
+
+1. Type **`/trade <player>`** to ask them. They answer with `/trade <your name>` or `/trade accept` (or `/trade deny`).
+2. In the window, click an item of yours, choose how many and add it. Add coins too if you like, where the server
+   allows coins in trades.
+3. When both players press **Ready**, a short countdown runs and the trade is done.
+
+With Hytale Update 8 you can also bind **Trade** to a key in the game's Settings, Controls: press it while looking at
+a player to ask them, or to accept their request. Some servers ask you to stand near each other to trade.
+
+### Why nobody can be cheated
+
+- What you offer is held safely by the server until the trade is done, and goes back if the trade is cancelled, the
+  window closes or a player leaves.
+- Any change makes both players not ready and stops the countdown, so nobody can swap an item at the last moment.
+
+### Tips
+
+- Read the other side of the window before you press Ready: what you see is exactly what you get.
+- `/trade toggle` stops trade requests from reaching you, and turns them on again.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/trade` | Trade with a player: /trade <player>, or accept, deny, toggle, open |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Trade
 
 - Trade items and coins safely with another player, in a window where both must agree.
 
@@ -3361,6 +4263,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - What you offer is held safely until the trade is done, and goes back if it is cancelled, the window closes or a player leaves. Any change makes both players not ready and stops the countdown, so nobody can swap an item at the last moment.
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 
@@ -3429,11 +4335,119 @@ Pick an item in the list to add it; the X takes one out.
 
 Land claims for parties: protection, the claim page and map, taxes and upkeep.
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+Claims keep your builds safe. Your party claims chunks of the world (32 x 32 blocks, from the ground to the sky), and on
+claimed land only your party decides who may build, break, open chests and fight.
 
-### Land claims
+### How to start
+
+1. Stand where you want land and type **`/claims claim`**. Your first claim makes a party with your name, or found one
+   first with `/claims create <name>`.
+2. **`/claims`** shows how much land you hold and may hold; **`/claims map`** shows the claims around you, and you can
+   pick chunks to claim right on it. `/claims auto` claims while you walk.
+3. Invite friends with **`/claims invite <player>`**; they answer with `/claims join`.
+
+One party is enough for every world: its land in all worlds counts together.
+
+### Deciding who may do what
+
+- **`/claims rules`** shows a table: members, allies and visitors, each for building, breaking, using blocks, chests,
+  doors, benches, seats, picking up items and hurting animals. Click a cell, or type `/claims rule visitor doors on`.
+- `/claims trust <player>` trusts one player; `/claims ally <party>` trusts a whole party.
+- **Areas** give part of your land its own rules: a farm friends may harvest, a shop visitors may open. Stand in it and
+  type `/claims area Farm`.
+- `/claims show` outlines the land around you; with Hytale Update 8 you can also bind a key for it in Settings,
+  Controls.
+
+### Getting more land
+
+A party may hold more land with more members, with chunks you buy (`/claims buy`) or earn as rewards, and with what the
+server gives for levels, ranks and town buildings. Where the server asks for upkeep, keep money in the party bank with
+`/claims deposit`.
+
+### Party renown
+
+Everything your party does (quests, contracts, job pay, events, town projects, the land it holds) gives it **renown**.
+Renown raises the party's level, which never goes down and brings more land and perks. `/claims renown` shows your
+level, what comes next and your party's story. On some servers the parties with the most renown each season win prizes
+for every member.
+
+### Plots
+
+The server's own land can have plots for players: a market stall, a house in town. Stand in one and type `/claims plot`
+to see its price and rent, then `/claims plotbuy <price>`. `/claims plots` lists the plots for sale.
+
+### Tips
+
+- Claim your base before you build big: on claimed land, other players only build, break or open chests where your
+  rules allow it.
+- Shops, ATMs, crates and slot machines stay usable for everyone, also on claimed land.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/claims` | Your party and its land |
+| `/claims ally` | Trust another party on your land |
+| `/claims area` | Put the chunk you stand on into an area of your land: /claims area Farm (- takes it out) |
+| `/claims areadelete` | Delete an area (its chunks follow the whole land again) |
+| `/claims areakeeper` | Owner: make a member keeper of an area (they change its rules and trusted players); again to stop |
+| `/claims arearule` | Change a rule in one area: /claims arearule Farm visitor doors on |
+| `/claims areatrust` | Trust a player in one area only: /claims areatrust Farm Steve |
+| `/claims areauntrust` | Stop trusting a player in an area |
+| `/claims auto` | Claim while you walk, on or off |
+| `/claims bank` | Keep the party's money in one of your /bank accounts |
+| `/claims buy` | Buy one more chunk for your limit |
+| `/claims cancel` | Stop the claim waiting for /claims confirm |
+| `/claims claim` | Claim the chunk you stand in |
+| `/claims claimat` | Claim a chunk by its numbers (the map uses this) |
+| `/claims color` | The colour of your party: /claims color #4FC3F7 |
+| `/claims confirm` | Claim the chunk /claims claim showed you |
+| `/claims create` | Found a party |
+| `/claims demote` | Make an assistant a member again |
+| `/claims deposit` | Put money into the party bank |
+| `/claims disband` | End your party and free its land |
+| `/claims flags` | Show or hide the claim flags on your world map |
+| `/claims forgive` | Forgive a member's tax debt (owner or assistant) |
+| `/claims info` | Your party and its land in chat |
+| `/claims invite` | Invite a player to your party |
+| `/claims join` | Join a party that invited you or is open |
+| `/claims kick` | Remove a member from your party |
+| `/claims leave` | Leave your party |
+| `/claims list` | The parties with the most land |
+| `/claims map` | A map of the claims around you |
+| `/claims open` | Let anyone join your party, on or off |
+| `/claims paytax` | Pay what you owe your party in taxes |
+| `/claims plot` | The plot you stand in: who holds it, its price and rent |
+| `/claims plotbuy` | Buy the plot you stand in, for the price /claims plot shows |
+| `/claims plotleave` | Give one of your plots up |
+| `/claims plotrules` | Change your plot's rules and who you trust there |
+| `/claims plots` | Plots for sale on server land, and yours |
+| `/claims plottrust` | Trust a player in your plot: they build there too |
+| `/claims plotuntrust` | Stop trusting a player in your plot |
+| `/claims promote` | Make a member an assistant |
+| `/claims rename` | Give your party a new name |
+| `/claims renown` | Your party's renown and level |
+| `/claims rule` | Change a rule: /claims rule visitor doors on |
+| `/claims rules` | Who may do what on your land |
+| `/claims select` | Pick a chunk to claim (the map uses this) |
+| `/claims show` | Outline the claimed land around you |
+| `/claims tax` | The tax each member pays the party each time (0 = none) |
+| `/claims trust` | Trust one player on your land |
+| `/claims unally` | Stop trusting a party |
+| `/claims unclaim` | Give back the chunk you stand in |
+| `/claims unlinkbank` | Keep the party's money in Claims again |
+| `/claims untrust` | Stop trusting a player |
+| `/claims withdraw` | Take money out of the party bank (owner) |
+| `/claims worktax` | The party's share of members' job pay, in percent |
+| `/claims zone` | Leaders: no monsters spawning, or safe from monsters, on your land (-) or an area |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Land claims
 
 - A party claims chunks of the world (32 x 32 blocks, from the ground to the sky). On claimed land only the party decides who may build, break, open chests and fight.
 
@@ -3467,7 +4481,14 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - Everything your party does gives it renown: quests, contracts, job pay, events, town projects and the land it holds. Renown raises the party's level, which never goes down and brings more land and the perks the server chose. /claims renown shows your level, perks, what comes next and your party's story.
 - Each season the parties with the most renown win prizes for every member. Games of chance, shop trades and payments never count, new members earn after their first day, and each member has a daily limit per kind of action.
 
-**Admins also read:**
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
+
+In `/guide`, admins also read:
+
+**Land claims**
 
 
 **For admins: spawn and towns**
@@ -3479,7 +4500,6 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - 3. Go to another world and do step 2 again; the same land may be in many places.
 - 4. /claims town rules Spawn sets what visitors may do.
 - Or do it by clicking: type /claims town, give the new land a name, click chunks on the map, then Claim. /claims town list shows all server land, and /claims town delete Spawn removes one at once and frees its land.
-
 
 ## Commands
 
@@ -4175,15 +5195,69 @@ party, the area or a plot (title, chat or off in `/tempest`).
 
 Names in colour, prefixes, titles, nicknames and chat styles, in chat and over heads.
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+Make your name stand out: a colour for your name in chat and over your head, and on many servers also prefixes like
+[VIP], titles, bold or italic names, a chat colour and a nickname.
 
-### Name colours
+### How to start
+
+- Type **`/names`**. Every colour is a card that shows **your own name** in it, and one button uses or buys it.
+  "No colour" gives your plain name back.
+- The tabs (Colours, Prefixes, Titles, Style, Chat, Auras, Nickname) show what this server offers.
+
+### How to get a colour
+
+Each server chooses, colour by colour:
+
+- **Free** for everyone: use it in one click.
+- **With a rank**: players with that rank have it.
+- **Bought** with in-game coins.
+- **As a prize** from crates, quests, the battle pass and events, for some days or for good. The best players of the
+  weekly events often win a gold name for a week.
+
+### Try it, gift it
+
+- **Try before you buy**: TRY puts a colour on your name, in chat and over your head, for a short while, free. Some
+  servers limit how many tries you get a day. (`/names try <colour>`)
+- **Gift a colour**: type a friend's name under the colour and pay its price. Their name changes at once, with a
+  message saying who sent it. (`/names gift <player> <colour>`)
+
+### More ways to stand out
+
+- **A colour of your own** (`/names custom #56BDEC`), where the server allows it: it must be bright enough to read, and
+  colours kept for staff are refused.
+- **Name style**: bold, italic or both (`/names style`). **Chat colour** for your messages (`/names chatcolor`).
+- **Nickname** in chat and over your head, with a ~ in front (`/names nick`). It can never be another player's name.
+- On some servers also: names that fade from one colour to another, rainbow names, and auras around you.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/names` (/colorednames, /namecolor) | Pick the colour of your name |
+| `/names buy` | Buy a name colour |
+| `/names chatcolor` | Colour of your chat text, like #D8E6F0, or off |
+| `/names custom` | Use your own colour, like #56BDEC |
+| `/names gift` | Buy a name colour for another player |
+| `/names nick` | Your nickname, or off |
+| `/names style` | Bold or italic name: bold, italic, bolditalic or off |
+| `/names try` | Try a name colour for a moment before buying it |
+| `/names use` | Show a name colour you have (or off) |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Name colours
 
 - Give your name a colour, in chat and over your head.
 - Some colours are free, some come with a rank or as rewards, some can be bought with coins, and on some servers you can pick any colour you like.
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 
@@ -4340,11 +5414,47 @@ Thank you for supporting ColoredNames.
 
 # Slot machines
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+Slot machines stand in the world (they are on your map). Pay a bet, pull, and line up three of the same symbol to win.
 
-### Slot machines
+### How to play
+
+1. Walk up to a slot machine and press **F**. The spin takes your bet from your wallet.
+2. Three of the same symbol wins your bet times that symbol's payout. `/guide` (Slot machines) lists what each symbol
+   pays on your server.
+3. Winnings come out of the machine as coins. For a short while only you can pick them up; after that, anyone can.
+
+### Your bet
+
+Crouch and press F on a machine, or type **`/slotbet`**, to choose how much each spin costs. Every prize is your bet
+times the payout, so a bigger bet wins bigger, and loses bigger.
+
+### The jackpot
+
+Three sevens win the jackpot: a payout plus the pot. Part of every lost spin goes into the pot, so it grows until
+someone wins it. **`/jackpot`** shows it now. On most servers only the highest bet wins the whole pot; a smaller bet wins
+a share.
+
+### Good to know
+
+- A machine takes one spin at a time: if someone else is spinning, wait for the reels to stop.
+- Slot machines are a game of luck. Some spins win big, but **over many spins they pay back less than you put in**.
+  Server events never change their odds.
+- Some servers set a daily limit on what you can bet in the games of chance.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/jackpot` | Show the slot machine jackpot |
+| `/slotbet` | Choose how much each slot machine spin costs |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Slot machines
 
 
 **How to play**
@@ -4377,6 +5487,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - The machines are a game of luck. Some spins win big, but over many spins they pay back less than you put in.
 - Only admins can build slot machines on this server.
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 
@@ -4485,11 +5599,38 @@ Three sevens wins a pot that grows from lost bets.
 
 # Lottery
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+The lottery is a pot everyone buys into. Every ticket adds to the pot, one ticket is drawn when the round ends, and its
+owner wins the pot (or the share the server chose).
 
-### Lottery
+### How to play
+
+- Type **`/lottery`** (`/lotto`) to see the pot, the tickets sold, how many are yours and the time to the next drawing.
+  The pot and the countdown can also show next to your money counter.
+- Buy tickets with **`/lottery buy <amount>`**, or with the Buy buttons on the lottery's `/guide` page.
+- The more tickets you hold, the better your chance: `/guide` shows yours in percent once you have tickets.
+
+### Good to know
+
+- Your tickets are kept if the server restarts. If you are offline when you win, the coins still go to your wallet.
+- Some servers limit how many tickets one player may hold a round, or need a few different players for a drawing (with
+  fewer, all tickets stay in for the next one).
+- Server events never boost the lottery: the chance you see is the chance you get.
+- It is a game of luck: buy only what you are happy to lose.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/lottery` (/lotto) | Buy lottery tickets and check status |
+| `/lottery buy` | Buy lottery tickets |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Lottery
 
 
 **How it works**
@@ -4506,6 +5647,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - Your tickets are kept if the server restarts. If you are offline when you win, the coins still go to your wallet.
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 
@@ -4566,11 +5711,46 @@ Players buy tickets; every drawing one ticket wins the pot.
 
 # Coinflip
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+Coinflip is heads or tails against another player: both put in the same stake, the coin flips, and the winner takes
+the pot.
 
-### Coinflip
+### How to play
+
+- Type **`/coinflip`** (`/cf`) to see the open rooms. Join one to play against its owner, or watch a flip.
+- To make your own room, pick a stake and a side: `/cf create <amount> [heads|tails]`. Your stake is held while the
+  room is open. When someone joins with the same stake, the coin flips.
+- A room nobody joins closes after a while and your stake comes back; `/coinflip cancel` closes your rooms at once.
+
+### Fair, and you can check it
+
+- Every room has a secret seed from the start. Its fingerprint (SHA-256) is shown while the room is open, so it cannot
+  be changed later. After the flip the seed is shown, and anyone can work out the result again (`/guide`, Coinflip,
+  explains how).
+- If the server restarts, open rooms close and their stakes come back. A coin already in the air is paid out.
+
+### Good to know
+
+- Some servers keep a small share of each pot (a house fee), so the winner gets a little less than both stakes.
+- Your wins, losses and profit are on the Coinflip page of `/guide`.
+- It is a game of luck: stake only what you are happy to lose.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/coinflip` (/cf) | Open the coinflip rooms |
+| `/coinflip cancel` | Close your open rooms and get your stakes back |
+| `/coinflip create` | Open a room with a stake |
+| `/coinflip join` | Join a player's room |
+| `/coinflip list` | List the open rooms in chat |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Coinflip
 
 
 **How it works**
@@ -4590,10 +5770,16 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 
 - Won 1, lost 2. Profit: +850 copper (staked 2,150 copper in all).
 
-**Admins also read:**
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
+
+In `/guide`, admins also read:
+
+**Coinflip**
 
 - Won 2, lost 1. Profit: -850 copper (staked 2,150 copper in all).
-
 
 ## Commands
 
@@ -4982,6 +6168,20 @@ Only with Endless Leveling: community goals for dungeons, wave gates and raids a
 | Start an event when a raid starts | Only when no other event is on. Events must be switched on. | On or off |
 | Event it starts | The event that starts by itself when an Endless Leveling raid starts. Make and change events in /events, Manage. | Gold Rush, Monster Hunt, XP Frenzy, Market Day, Lucky Hour |
 | For how long (minutes) | 0: the event's own length | 0 to 10080 |
+
+
+### Claims leveling
+
+`/tempest` → Claims leveling. Who can change it: `tempest.admin` or `tempest.admin.claimsleveling`.
+
+#### Land for levels
+
+A party's claim limit grows with its owner's level in the leveling mod.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Levels for one more chunk | 10: a level 30 owner's party holds 3 more chunks. 0 = off. Counted from the level of the party's owner. Land already claimed is never taken away when the number shrinks. | 0 to 1000 |
+| Most chunks from levels | The most chunks a party can get from its owner's level. | 0 to 1000 |
 
 
 # Your own skill icons

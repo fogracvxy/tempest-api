@@ -2,16 +2,63 @@
 
 Seasons, tiers, free and premium rewards.
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+The battle pass is a season of rewards. You earn pass XP by playing, climb the tiers, and every tier has a **free**
+reward for everyone and a **premium** reward for players with premium.
 
-### Battle pass
+### How to start
+
+- Type **`/pass`**. The track shows every tier side by side, what each one gives and where you are. Click a card to see
+  the reward, its tier and how much XP is left. Prefer rows? Switch to the list view.
+- When you reach a tier, its reward glows: click it to claim it, or press **Claim all** to take everything that is
+  ready.
+
+### How to earn XP
+
+The **Earn XP** tab in `/pass` lists every way to earn XP on your server, how much each gives and how much of today's
+limit is left. Usually:
+
+- finishing daily, weekly and one-time quests and achievements,
+- each minute you play (standing still earns nothing),
+- your first login of the day,
+- playing the server's games: slot spins, lottery tickets, crates and coinflips,
+- job levels and level-ups in a leveling mod, on servers that have them.
+
+Server events like **XP Frenzy** raise all of it for a while.
+
+### Premium
+
+Premium unlocks the second reward of every tier you reach. Depending on the server you buy it
+in `/pass` with **in-game coins**, it comes with a rank, or it is handed out at events. The plugin never sells it for
+real money.
+
+### Good to know
+
+- A season has a start and often an end (`/pass` shows the days left). A new season starts everyone again.
+- Every claim is saved before the reward is given: double clicks or a server restart never lose or double a reward.
+- The season leaderboard shows who is furthest along.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/pass` (/battlepass) | Open the battle pass: tiers, rewards and your XP |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Battle pass
 
 - Season 1: 30 tiers. Each tier has a free reward and a premium reward.
 - Earn XP by finishing quests, playing, logging in each day and playing the server's games.
 - Unlock premium in /pass for 5,000 copper of in-game money.
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 

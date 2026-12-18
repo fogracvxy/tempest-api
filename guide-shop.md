@@ -2,11 +2,59 @@
 
 The server shop, stalls and their shelves.
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+The shop is where you buy what you need and sell what you do not, for coins. Depending on the server, you open it
+with `/shop` anywhere, or only at **shop stalls** in the world (they are on your map: walk up and press F).
 
-### Shop
+### How to start
+
+- Open the shop and use the tabs at the top to see one kind of item at a time. **Buy** takes one, **x10** takes ten.
+  The price is for one item, paid from your wallet.
+- **Sell** gives one item to the shop; **All** sells every one you carry. `/sell hand` sells what you hold, and
+  `/sell all` sells everything the shop buys at once.
+
+### Earn more, pay less
+
+- **Hold an item** to see what the shop pays for it, right next to your money counter.
+- **Daily deals**: every day a few items are cheaper for everyone. Look for **DEAL** in the shop.
+- Worn tools and weapons sell for less; broken ones cannot be sold until they are repaired.
+- Server events (Market Day) can raise what the shop pays, and some ranks get better prices.
+
+### Players' stalls
+
+On servers with player stalls, other players sell and buy things too:
+
+- `/stall` opens the market. `/stall find <item>` shows who sells or buys an item, and `/stall way` shows the way to a
+  stall on your map and compass.
+- `/stall buy` gets you a stall of your own, where the server sells them. Fill its shelves and set your prices.
+  `/stall sales` shows your last sales and purchases.
+
+### Tips
+
+- Before you sell a stack, compare what the shop pays with player stalls and with [contracts](guide-contracts.html):
+  a server order or a player may pay more.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/sell` | Sell items to the shop |
+| `/sell all` | Sell every item the shop buys |
+| `/sell hand` | Sell the item in your hand |
+| `/shop` | Open the shop |
+| `/stall` | Players' stalls: the market, or buy and find |
+| `/stall buy` | Buy a stall of your own |
+| `/stall find` | Who sells and buys an item |
+| `/stall open` | Open a player stall (from its menu on the map) |
+| `/stall sales` | Your last sales and purchases at player stalls |
+| `/stall way` | Show the way to a player stall on your map and compass |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Shop
 
 
 **Trading**
@@ -27,6 +75,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - Use the tabs at the top of the shop to see one kind of item at a time.
 - Only admins can build shop stalls on this server.
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 

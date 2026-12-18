@@ -20,8 +20,8 @@
 <meta property="og:image:alt" content="The Tempest plugin suite for Hytale servers">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://fogracvxy.github.io/tempest-api/assets/og-image.jpg">
-<link rel="stylesheet" href="site.css">
-<script src="site.js"></script>
+<link rel="stylesheet" href="site.css?v=0c0dd505f2">
+<script src="site.js?v=2261959002"></script>
 </head>
 <body>
 <header class="top">
@@ -39,14 +39,26 @@
     <h1>Town projects</h1>
     <p class="lead">Buildings the players build together.</p>
     <article>
-<h2 id="what-players-read-in-guide"><a class="anchor" href="#what-players-read-in-guide" aria-label="Link to this section">#</a>What players read in /guide</h2>
-<p>The <code>/guide</code> pages of this plugin, as a player sees them on a test server (numbers are examples).</p>
-<h3 id="town-projects"><a class="anchor" href="#town-projects" aria-label="Link to this section">#</a>Town projects</h3>
+<h2 id="for-players"><a class="anchor" href="#for-players" aria-label="Link to this section">#</a>For players</h2>
+<p>Town projects are buildings the whole server builds together. An admin marks a plot with a building's plan, and every stone, plank and coin players donate goes up as real blocks right away, so everyone sees the town grow.</p>
+<h3 id="how-to-start"><a class="anchor" href="#how-to-start" aria-label="Link to this section">#</a>How to start</h3>
+<ul><li>Type <strong><code>/projects</code></strong>: every building under way, what it still needs and how far it has come. Building sites can also show on your world map (M).</li><li>Gather what a project needs and press <strong>GIVE</strong>: it hands over what you carry of that item, up to what is still needed. On servers that allow it, coins can be given too.</li></ul>
+<h3 id="why-help"><a class="anchor" href="#why-help" aria-label="Link to this section">#</a>Why help</h3>
+<ul><li><strong>The town unlocks things</strong> when buildings are finished: a bank that pays interest, a market for player stalls, more jobs. <code>/town</code> shows what each building unlocks (see <a href="guide-town.html">Town</a>).</li><li><strong>Finish rewards</strong>: on some servers everyone who gave at least a set share gets a reward when the building is done.</li><li>Donations count towards contractor ranks, party renown and, where the town has a mayor, becoming mayor.</li></ul>
+<h3 id="staying-safe"><a class="anchor" href="#staying-safe" aria-label="Link to this section">#</a>Staying safe</h3>
+<ul><li>A plot under construction cannot be changed by hand, and creatures and explosions cannot break it.</li><li>If a block would land on you, you are moved aside. <code>/projects out</code> takes you out of a plot.</li><li>If a project is cancelled, everything given to it goes back.</li></ul>
+<h3 id="commands-you-use"><a class="anchor" href="#commands-you-use" aria-label="Link to this section">#</a>Commands you use</h3>
+<div class="table"><table><thead><tr><th>Command</th><th>What it does</th></tr></thead><tbody><tr><td><code>/projects</code> (/project)</td><td>See the town projects and donate to them</td></tr><tr><td><code>/projects out</code></td><td>Leave a plot under construction</td></tr></tbody></table></div>
+<h3 id="in-the-game-guide"><a class="anchor" href="#in-the-game-guide" aria-label="Link to this section">#</a>In the game: /guide</h3>
+<p>The same help is in game, in your language: type <code>/guide</code> and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).</p>
+<h4 id="town-projects"><a class="anchor" href="#town-projects" aria-label="Link to this section">#</a>Town projects</h4>
 <ul><li>The town builds together: every donation raises the building on its plot, block by block.</li></ul>
 <p><strong>Donating</strong></p>
 <ul><li>/projects shows what each project needs. GIVE hands over what you carry, up to what is still needed.</li></ul>
 <p><strong>Staying safe</strong></p>
 <ul><li>Plots under construction cannot be changed by hand. If a block would land on you, you are moved aside; /projects out takes you out of a plot. A cancelled project gives everything back.</li></ul>
+<h2 id="for-admins"><a class="anchor" href="#for-admins" aria-label="Link to this section">#</a>For admins</h2>
+<p>Everything below is for the server's owner and staff: every command with who may use it, and every setting in <code>/tempest</code>.</p>
 <h2 id="commands"><a class="anchor" href="#commands" aria-label="Link to this section">#</a>Commands</h2>
 <div class="table"><table><thead><tr><th>Command</th><th>Who can use it</th><th>What it does</th></tr></thead><tbody><tr><td><code>/projects</code> (/project)</td><td>Everyone</td><td>See the town projects and donate to them</td></tr><tr><td><code>/projects after</code></td><td><code>projects.admin</code></td><td>Open a project for donations only after another one is finished</td></tr><tr><td><code>/projects cancel</code></td><td><code>projects.admin</code></td><td>Cancel a project: everything goes back</td></tr><tr><td><code>/projects coins</code></td><td><code>projects.admin</code></td><td>Set the coin goal of a project</td></tr><tr><td><code>/projects finish</code></td><td><code>projects.admin</code></td><td>Finish a project now: the whole building goes up</td></tr><tr><td><code>/projects list</code></td><td><code>projects.admin</code></td><td>List every project</td></tr><tr><td><code>/projects lostfound</code></td><td><code>projects.admin</code></td><td>What the chests of buildings that came down held</td></tr><tr><td><code>/projects lostfound take</code></td><td><code>projects.admin</code></td><td>Take everything in the lost and found</td></tr><tr><td><code>/projects material</code></td><td><code>projects.admin</code></td><td>Change a material of a project (0 takes it off)</td></tr><tr><td><code>/projects new</code></td><td><code>projects.admin</code></td><td>Pick a prefab and place a new project</td></tr><tr><td><code>/projects out</code></td><td>Everyone</td><td>Leave a plot under construction</td></tr><tr><td><code>/projects pause</code></td><td><code>projects.admin</code></td><td>Pause a project</td></tr><tr><td><code>/projects place</code></td><td><code>projects.admin</code></td><td>Go back to the plot you are placing</td></tr><tr><td><code>/projects plan</code></td><td><code>projects.admin</code></td><td>Mark a plot for a prefab where you stand</td></tr><tr><td><code>/projects prefabs</code></td><td><code>projects.admin</code></td><td>Find prefabs by name</td></tr><tr><td><code>/projects rebuild</code></td><td><code>projects.admin</code></td><td>Build a project again from nothing on the same plot</td></tr><tr><td><code>/projects remove</code></td><td><code>projects.admin</code></td><td>Take an ended project off the list</td></tr><tr><td><code>/projects resume</code></td><td><code>projects.admin</code></td><td>Go on with a paused project</td></tr><tr><td><code>/projects reward</code></td><td><code>projects.admin</code></td><td>Add a console command run for each donor at the end</td></tr><tr><td><code>/projects rewarditems</code></td><td><code>projects.admin</code></td><td>Pro: items every donor gets at the end (none clears them)</td></tr><tr><td><code>/projects season</code></td><td><code>projects.admin</code></td><td>Choose what a new town season does with a project</td></tr><tr><td><code>/projects start</code></td><td><code>projects.admin</code></td><td>Start the project on the marked plot</td></tr><tr><td><code>/projects stop</code></td><td><code>projects.admin</code></td><td>Stop a project: what stands stays</td></tr></tbody></table></div>
 <h2 id="settings"><a class="anchor" href="#settings" aria-label="Link to this section">#</a>Settings</h2>
@@ -81,7 +93,7 @@
     <nav class="pager"><a class="prev" href="guide-contracts.html"><small>Previous</small>Contracts and bounties</a><a class="next" href="guide-town.html"><small>Next</small>Town</a></nav>
     <footer class="foot">Tempest plugins for Hytale by AtomicTempest. Not made or endorsed by Hypixel Studios. · <a href="guide-projects.md">This page as Markdown</a> · <a href="llms.txt">llms.txt</a></footer>
   </main>
-  <aside class="toc"><h5>On this page</h5><a href="#what-players-read-in-guide">What players read in /guide</a><a href="#town-projects" class="sub">Town projects</a><a href="#commands">Commands</a><a href="#settings">Settings</a><a href="#projects" class="sub">Projects</a><a href="#placing" class="sub">Placing</a></aside>
+  <aside class="toc"><h5>On this page</h5><a href="#for-players">For players</a><a href="#how-to-start" class="sub">How to start</a><a href="#why-help" class="sub">Why help</a><a href="#staying-safe" class="sub">Staying safe</a><a href="#commands-you-use" class="sub">Commands you use</a><a href="#in-the-game-guide" class="sub">In the game: /guide</a><a href="#for-admins">For admins</a><a href="#commands">Commands</a><a href="#settings">Settings</a><a href="#projects" class="sub">Projects</a><a href="#placing" class="sub">Placing</a></aside>
 </div>
 </body>
 </html>

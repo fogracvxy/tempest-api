@@ -20,8 +20,8 @@
 <meta property="og:image:alt" content="The Tempest plugin suite for Hytale servers">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://fogracvxy.github.io/tempest-api/assets/og-image.jpg">
-<link rel="stylesheet" href="site.css">
-<script src="site.js"></script>
+<link rel="stylesheet" href="site.css?v=0c0dd505f2">
+<script src="site.js?v=2261959002"></script>
 </head>
 <body>
 <header class="top">
@@ -39,9 +39,21 @@
     <h1>Contracts and bounties</h1>
     <p class="lead">Player contracts, server orders, the market, ranks and bounties.</p>
     <article>
-<h2 id="what-players-read-in-guide"><a class="anchor" href="#what-players-read-in-guide" aria-label="Link to this section">#</a>What players read in /guide</h2>
-<p>The <code>/guide</code> pages of this plugin, as a player sees them on a test server (numbers are examples).</p>
-<h3 id="contracts"><a class="anchor" href="#contracts" aria-label="Link to this section">#</a>Contracts</h3>
+<h2 id="for-players"><a class="anchor" href="#for-players" aria-label="Link to this section">#</a>For players</h2>
+<p>Contracts are the server's job board and market in one: the server and other players ask for items and pay for them, players sell items to each other, and anyone can put a bounty on a player.</p>
+<h3 id="how-to-start"><a class="anchor" href="#how-to-start" aria-label="Link to this section">#</a>How to start</h3>
+<ul><li>Type <strong><code>/contracts</code></strong>. Look for contracts that ask for what you already have, and press <strong>DELIVER</strong>: the items leave your inventory and you are paid at once.</li><li><strong>Server orders</strong> start again every day or week, so there is always something to deliver.</li></ul>
+<h3 id="ways-to-earn"><a class="anchor" href="#ways-to-earn" aria-label="Link to this section">#</a>Ways to earn</h3>
+<ul><li><strong>Deliver</strong> to server orders and to players' contracts.</li><li><strong>Sell on the market</strong> (Market tab): your items wait there and buyers pay you at once. The 7-day prices show what things are worth.</li><li><strong>Contractor ranks</strong>: every item you deliver to a server order counts towards your rank (Courier, Trader, Merchant, Tycoon), and higher ranks earn more from server orders.</li><li><strong>Bounties</strong> (<code>/contracts bounties</code>): kill a player with a bounty on them and the money is yours.</li></ul>
+<h3 id="when-you-need-something"><a class="anchor" href="#when-you-need-something" aria-label="Link to this section">#</a>When you need something</h3>
+<ul><li><strong>Post a contract</strong> (<code>/contracts post</code>, or the Post tab): pick an item, how many and the total reward. The reward is taken when you post (plus a small fee) and paid to whoever delivers. Collect the items in <strong>My contracts</strong> (<code>/contracts mine</code>); money not used comes back when the contract ends.</li><li><strong>Buy on the market</strong> with one click, cheapest first.</li><li><strong>Put a bounty</strong> on a player in the Bounties tab. If nobody claims it, the money comes back when it ends, without the fee.</li></ul>
+<h3 id="tips"><a class="anchor" href="#tips" aria-label="Link to this section">#</a>Tips</h3>
+<ul><li>Jobs pay extra for work that brings in what server orders want, on servers with <a href="guide-jobs.html">Jobs</a>.</li></ul>
+<h3 id="commands-you-use"><a class="anchor" href="#commands-you-use" aria-label="Link to this section">#</a>Commands you use</h3>
+<div class="table"><table><thead><tr><th>Command</th><th>What it does</th></tr></thead><tbody><tr><td><code>/contracts</code> (/contract)</td><td>Open the contracts board: deliver items for money, or ask for the items you need</td></tr><tr><td><code>/contracts bounties</code> (/bounty)</td><td>Bounties: put money on a player, or hunt one down</td></tr><tr><td><code>/contracts mine</code></td><td>Your contracts: collect what was delivered</td></tr><tr><td><code>/contracts post</code></td><td>Post a contract: ask for items and pay for them</td></tr></tbody></table></div>
+<h3 id="in-the-game-guide"><a class="anchor" href="#in-the-game-guide" aria-label="Link to this section">#</a>In the game: /guide</h3>
+<p>The same help is in game, in your language: type <code>/guide</code> and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).</p>
+<h4 id="contracts"><a class="anchor" href="#contracts" aria-label="Link to this section">#</a>Contracts</h4>
 <ul><li>The contracts board: the server and other players want items and pay for them. Deliver what you have, or post an order for what you need.</li></ul>
 <p><strong>Delivering</strong></p>
 <ul><li>Open /contracts and press DELIVER on a contract: the items leave your inventory and you are paid at once. Server orders start again every day or week.</li></ul>
@@ -53,6 +65,8 @@
 <ul><li>In the Bounties tab, put money on another player. It is taken when you post (plus a 10% fee) and paid to whoever kills them. If nobody does, it comes back when the bounty ends, without the fee.</li></ul>
 <p><strong>Contractor ranks</strong></p>
 <ul><li>Every item you deliver to a server order counts towards your rank: Courier, Trader, Merchant and Tycoon earn more from server orders.</li></ul>
+<h2 id="for-admins"><a class="anchor" href="#for-admins" aria-label="Link to this section">#</a>For admins</h2>
+<p>Everything below is for the server's owner and staff: every command with who may use it, and every setting in <code>/tempest</code>.</p>
 <h2 id="commands"><a class="anchor" href="#commands" aria-label="Link to this section">#</a>Commands</h2>
 <div class="table"><table><thead><tr><th>Command</th><th>Who can use it</th><th>What it does</th></tr></thead><tbody><tr><td><code>/contracts</code> (/contract)</td><td>Everyone</td><td>Open the contracts board: deliver items for money, or ask for the items you need</td></tr><tr><td><code>/contracts bounties</code> (/bounty)</td><td>Everyone</td><td>Bounties: put money on a player, or hunt one down</td></tr><tr><td><code>/contracts list</code></td><td><code>contracts.admin</code></td><td>Admins: the board in chat</td></tr><tr><td><code>/contracts mine</code></td><td>Everyone</td><td>Your contracts: collect what was delivered</td></tr><tr><td><code>/contracts post</code></td><td>Everyone</td><td>Post a contract: ask for items and pay for them</td></tr></tbody></table></div>
 <h2 id="settings"><a class="anchor" href="#settings" aria-label="Link to this section">#</a>Settings</h2>
@@ -95,7 +109,7 @@
     <nav class="pager"><a class="prev" href="guide-events.html"><small>Previous</small>Events</a><a class="next" href="guide-projects.html"><small>Next</small>Town projects</a></nav>
     <footer class="foot">Tempest plugins for Hytale by AtomicTempest. Not made or endorsed by Hypixel Studios. · <a href="guide-contracts.md">This page as Markdown</a> · <a href="llms.txt">llms.txt</a></footer>
   </main>
-  <aside class="toc"><h5>On this page</h5><a href="#what-players-read-in-guide">What players read in /guide</a><a href="#contracts" class="sub">Contracts</a><a href="#commands">Commands</a><a href="#settings">Settings</a><a href="#contracts-2" class="sub">Contracts</a><a href="#market-ranks" class="sub">Market &amp; ranks</a><a href="#bounties" class="sub">Bounties</a></aside>
+  <aside class="toc"><h5>On this page</h5><a href="#for-players">For players</a><a href="#how-to-start" class="sub">How to start</a><a href="#ways-to-earn" class="sub">Ways to earn</a><a href="#when-you-need-something" class="sub">When you need something</a><a href="#tips" class="sub">Tips</a><a href="#commands-you-use" class="sub">Commands you use</a><a href="#in-the-game-guide" class="sub">In the game: /guide</a><a href="#for-admins">For admins</a><a href="#commands">Commands</a><a href="#settings">Settings</a><a href="#contracts-2" class="sub">Contracts</a><a href="#market-ranks" class="sub">Market &amp; ranks</a><a href="#bounties" class="sub">Bounties</a></aside>
 </div>
 </body>
 </html>

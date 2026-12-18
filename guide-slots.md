@@ -1,10 +1,46 @@
 # Slot machines
 
-## What players read in /guide
+## For players
 
-The `/guide` pages of this plugin, as a player sees them on a test server (numbers are examples).
+Slot machines stand in the world (they are on your map). Pay a bet, pull, and line up three of the same symbol to win.
 
-### Slot machines
+### How to play
+
+1. Walk up to a slot machine and press **F**. The spin takes your bet from your wallet.
+2. Three of the same symbol wins your bet times that symbol's payout. `/guide` (Slot machines) lists what each symbol
+   pays on your server.
+3. Winnings come out of the machine as coins. For a short while only you can pick them up; after that, anyone can.
+
+### Your bet
+
+Crouch and press F on a machine, or type **`/slotbet`**, to choose how much each spin costs. Every prize is your bet
+times the payout, so a bigger bet wins bigger, and loses bigger.
+
+### The jackpot
+
+Three sevens win the jackpot: a payout plus the pot. Part of every lost spin goes into the pot, so it grows until
+someone wins it. **`/jackpot`** shows it now. On most servers only the highest bet wins the whole pot; a smaller bet wins
+a share.
+
+### Good to know
+
+- A machine takes one spin at a time: if someone else is spinning, wait for the reels to stop.
+- Slot machines are a game of luck. Some spins win big, but **over many spins they pay back less than you put in**.
+  Server events never change their odds.
+- Some servers set a daily limit on what you can bet in the games of chance.
+
+### Commands you use
+
+| Command | What it does |
+|---|---|
+| `/jackpot` | Show the slot machine jackpot |
+| `/slotbet` | Choose how much each slot machine spin costs |
+
+### In the game: /guide
+
+The same help is in game, in your language: type `/guide` and pick the page. This is what a player reads there on a test server (numbers are examples; your server's may differ).
+
+#### Slot machines
 
 
 **How to play**
@@ -37,6 +73,10 @@ The `/guide` pages of this plugin, as a player sees them on a test server (numbe
 - The machines are a game of luck. Some spins win big, but over many spins they pay back less than you put in.
 - Only admins can build slot machines on this server.
 
+
+## For admins
+
+Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
 ## Commands
 
