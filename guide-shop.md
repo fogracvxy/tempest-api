@@ -2,6 +2,62 @@
 
 The server shop, stalls and their shelves.
 
+## Start in 3 steps
+
+1. **Get the files.** Download Tempest Shop, Tempest Core and Tempest Economy (or your own money plugin). All of it is free. Put the files in the `mods` folder of your server.
+2. **Start your server** and join it.
+3. **Type `/shop stall classic`.** You get a market stall. Place it, and players press F to trade.
+
+Never done this before? [Your first server, step by step](first-server.html) shows every click.
+
+## See how it works
+
+These are the real menus. **Click a number** in a picture, or a line below it, to see what belongs together. Click a picture to make it bigger.
+
+### A market, not just a menu.
+
+Put animated market stalls in your world, with real items on their shelves. Players walk up, press F and trade. You fill the shop in game, by clicking on items.
+
+<div class="shot"><img src="assets/guide/shop_buy-87bb67ec.webp" width="1500" height="986" alt="A market, not just a menu." loading="lazy"></div>
+
+1. Type /shop stall classic to get a stall
+2. Place it where you want your market
+3. Players press F on it to buy and sell
+
+### Seven stalls. Each with its own look.
+
+Each stall is its own animated 3D model with its own sound, and it sells goods that fit its look.
+
+<div class="pcards big"><div class="pcard"><div class="shot"><img src="assets/guide/game201-773f50ed.webp" width="900" height="798" alt="Real items on the shelves" loading="lazy"></div><b>Real items on the shelves</b><span>Players see what a stall sells before they open it, and the deals of the day glow. For this add Tempest Holograms, which is free.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/game31-0946629b.webp" width="900" height="866" alt="They move and sound" loading="lazy"></div><b>They move and sound</b><span>The blacksmith's hammer hits the anvil, potions bubble. Your market feels alive.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/game35-021eda2a.webp" width="900" height="904" alt="Fishmonger, Tavern and more" loading="lazy"></div><b>Fishmonger, Tavern and more</b><span>Market Stall, Blacksmith and Farmer's Cart are free. Four more kinds come with Pro.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/shop_this_stall-9973a455.webp" width="900" height="855" alt="Pick the look in game" loading="lazy"></div><b>Pick the look in game</b><span>Change a stall with one click. Any block, also from other mods, can be a shop.</span></div></div>
+
+### Buy, sell, done
+
+Even someone who joined a minute ago understands this page: pick an item, choose how many, press Buy.
+
+<div class="tour"><div class="shot"><img src="assets/guide/shop_buy-87bb67ec.webp" width="1500" height="986" alt="Buy, sell, done" loading="lazy"><button class="spot" type="button" style="left:21.5%;top:14.5%" data-n="1" aria-label="Deals of the day">1</button><button class="spot" type="button" style="left:3.0%;top:30.0%" data-n="2" aria-label="Your own categories">2</button><button class="spot" type="button" style="left:97.0%;top:47.0%" data-n="3" aria-label="Any amount">3</button></div><ol><li data-n="1"><b>Deals of the day</b> A few items are cheaper every day, with a countdown to the next ones. A good reason to look in again.</li><li data-n="2"><b>Your own categories</b> Food, tools, weapons, or your own with your own icons. The search finds everything else.</li><li data-n="3"><b>Any amount</b> Take 1, 10 or 64, or type a number. The price for all of it is on the button.</li><li data-n="4"><b>Sell all in one click</b> "I can sell" shows what you carry that the shop buys. One click sells all of it.</li></ol></div>
+
+### A market run by your players
+
+With Shop Pro your players become the merchants. They sell their own items at their own prices.
+
+<div class="tour"><div class="shot"><img src="assets/guide/stall_market_suggest-d8e88a3d.webp" width="1500" height="805" alt="A market run by your players" loading="lazy"><button class="spot" type="button" style="left:3.0%;top:16.5%" data-n="1" aria-label="Search every stall">1</button><button class="spot" type="button" style="left:40.5%;top:43.5%" data-n="2" aria-label="Show me the way">2</button><button class="spot" type="button" style="left:51.0%;top:47.0%" data-n="3" aria-label="Buy orders">3</button></div><ol><li data-n="1"><b>Search every stall</b> Type what you need, and all player stalls are searched at once. Small typing mistakes are fine.</li><li data-n="2"><b>Show me the way</b> Press Way, and the stall that sells your item is marked on your map and compass.</li><li data-n="3"><b>Buy orders</b> Nobody sells it? Say what you want and what you pay, and other players bring it to you.</li><li data-n="4"><b>Part of Shop Pro</b> Stalls sell while the owner is offline. They have levels, helpers, stars and reviews.</li></ol></div>
+
+## Everything it can do
+
+From a single stall to a whole market street. You do all of it in game, without a config file.
+
+<div class="tiles"><div class="tile"><b>Animated stalls</b><span>Three kinds are free, four more come with Pro. Each has its own sound.</span></div><div class="tile"><b>Any block is a shop</b><span>Link a counter or a block from another mod, and players press F on it.</span></div><div class="tile"><b>Real items on shelves</b><span>What you sell stands on the stall. Needs Tempest Holograms, which is free.</span></div><div class="tile"><b>Deals every day</b><span>A few items are cheaper today, with a countdown to the next ones.</span></div><div class="tile"><b>Sell all</b><span>One click, or /sell all. A tag shows what the item in your hand is worth.</span></div><div class="tile"><b>As many items as you like</b><span>Add them from your bag, or search through every item in the game.</span></div><div class="tile"><b>Your own categories</b><span>Add, rename and sort them, each with an icon.</span></div><div class="tile"><b>Prices for ranks</b><span>VIPs pay less or get more. You set how much.</span></div><div class="tile"><b>Limits</b><span>How many a player may buy in a day, or who may buy an item at all.</span></div><div class="tile"><b>A player market (Pro)</b><span>Players run stalls, post buy orders, hire helpers and get reviews.</span></div><div class="tile"><b>Safe prices</b><span>The shop never pays more for an item than it charges for it.</span></div><div class="tile"><b>Items of other mods</b><span>Sell them as well, also enchanted ones.</span></div></div>
+
+## Free and Pro
+
+The shop is complete for free. Pro adds the player market and more stalls. You never have to buy it.
+
+| | Free | Pro |
+|---|---|---|
+| **Stalls** | Market Stall, Blacksmith, Farmer's Cart | **+ Apothecary, Fishmonger, Tavern, Mage's Arch** |
+| **Market** | The server shop | **A player market**: stalls, buy orders, reviews |
+
+
 ## For players
 
 The shop is where you buy what you need and sell what you do not, for coins. Depending on the server, you open it
@@ -68,7 +124,7 @@ The same help is in game, in your language: type `/guide` and pick the page. Thi
 **Prices**
 
 - Hold an item: if the shop buys it, what it pays shows next to your coin counter.
-- Worn tools and weapons sell for less.Broken ones cannot be sold until they are repaired.
+- Worn tools and weapons sell for less. Broken ones cannot be sold until they are repaired.
 
 **Good to know**
 
@@ -112,13 +168,13 @@ Every setting is changed in game with `/tempest` and saved at once; nothing need
 
 #### Trading
 
-Items and their prices are set in the shop itself, with Edit shop.
+To add items and set prices, type /shop and press Edit shop. To give players a shop, type /shop stall classic and place the block.
 
 | Setting | What it does | Values |
 |---|---|---|
 | Players can buy | Off: nobody can buy from the shop, and there are no daily deals. Selling still works if it is on. | On or off |
 | Players can sell | Off: nobody can sell to the shop or use /sell. Buying still works if it is on. | On or off |
-| /shop works anywhere | Off: players must go to a shop stall. | On or off |
+| /shop works anywhere | Off: players must go to a shop stall, so place at least one (/shop stall classic). On: easiest for a small server. | On or off |
 
 #### Prices
 

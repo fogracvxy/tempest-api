@@ -16,7 +16,7 @@ if (CoreAPI.runningVersion() >= 18) {
     Rewards.describe(items);                                  // "16 Ingredient Bar Iron, 5 Food Bread", for players
     Rewards.giveItems(uuid, "Dragons", "server.dragons.mail.reward", Map.of("dragon", "Ember"), items);
     Rewards.commandProblem(command);                          // one line, at most MAX_COMMAND (200) characters
-    Rewards.runCommand(uuid, name, "cratekey give {player} vote 1");   // as the console; name null: looked up online
+    Rewards.runCommand(uuid, name, "cratekey {player} gold 1");   // as the console; name null: looked up online
 }
 ```
 

@@ -1,1 +1,1 @@
-typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"com.atomictempest.jobs.api","l":"JobsAPI.Holder"},{"p":"com.atomictempest.jobs.api","l":"JobsAPI","k":"10"}];updateSearchResults();
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"com.atomictempest.jobs.api","l":"JobsAPI.Holder"},{"p":"com.atomictempest.jobs.api","l":"JobsAPI","k":"10"},{"p":"com.atomictempest.jobs.api","l":"JobsAPI.Listener","k":"10"}];updateSearchResults();

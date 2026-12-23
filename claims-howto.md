@@ -1,44 +1,143 @@
-# Claims: spawn, land limits and protection
+# Claims, explained
 
-How parties claim land in every world, protect spawn and towns with server land, give parties more land or none at all, and keep explosions and monsters out.
+Protect your home so nobody can break it or steal from it, and protect your spawn with one command. With pictures, from the first click to the last setting.
 
-Tempest Claims lets parties claim land. This page explains the parts people ask about most: how to start, protecting spawn, how
-much land a party may hold, and the zones that keep monsters out. Every command and setting is also listed on the
-[Claims](guide-claims.html) page.
+## What is a claim?
+
+The world is cut into squares of **32 x 32 blocks**, from the ground up to the sky. Such a square is called a **chunk**. When
+you **claim** a chunk, it is yours: other players cannot build, break blocks or open chests there, unless you let them.
+
+Land belongs to a **party**. A party is you and your friends. You play alone? Then you are a party of one, and the
+game makes it for you when you claim for the first time.
+
+![The claim map in the game: squares in a colour belong to somebody, the others are free](assets/guide/page-claims-game.webp)
 
 ## Which one do I need?
 
-| You want to claim | Use | Needs a party? |
+| I want to protect | Use this | Who can do it |
 |---|---|---|
-| Your own base, alone or with friends | a **party** (`/claims create <name>`) | Yes, also when you play alone |
-| Spawn, a town, shops, an arena (admins) | **server land** (`/claims town`) | No |
+| My house, alone or with friends | **`/claims`** | Every player |
+| Spawn, a town, shops, an arena | **`/claims protect`** | Admins only |
+| A whole lobby world | `/tempest`, **Claims**, "Add a world protected as a whole" | Admins only |
 
-## Players: your first land
+> **Warning:** Are you an admin who wants to protect spawn? Do not use the normal claim for it. That land would belong to
+> you and your party. Use `/claims protect`.
 
-Land works like factions: it always belongs to a party.
+## Players: claim your first land
 
-1. **Found your party:** `/claims create Reds`. You do this once; the same party works in every world.
-2. **Claim:** stand where you want land and type `/claims claim`, or open the map with `/claims`, click chunks and press
-   Claim.
-3. **Invite friends** (if you like): `/claims invite <player>`.
+1. Go to the place where you want to live.
+2. Type **`/claims`** and press Enter. The map opens. The arrow in the middle is you.
+3. **Click the squares** you want. They turn yellow. Click one again to take it off.
+4. Look on the right: it shows how many squares you chose, and the price if your server has one.
+5. Press **CLAIM**. The button asks once more. Press it again, and the land is yours.
 
-**In another world:** go there and claim. Your first chunk in each world can be anywhere. After that, new land must
-touch the land your party already has *in that world*. The chunks of all worlds count together towards the party's limit.
+![Three yellow squares are chosen, so the button says CLAIM (3)](assets/guide/page-claims-selected.webp)
+
+**In a hurry?** Stand on the land and type `/claims claim`. To see the borders around you, type `/claims show`.
+
+### What the map shows
+
+| On the map | Meaning |
+|---|---|
+| The arrow | You |
+| A dark square | Free land |
+| Yellow | The squares you have chosen now |
+| Your own colour | Your land. You can change it at **Land colour** |
+| Any other colour | Land of somebody else. Point at it to read whose |
+| A letter on a square | An area with its own rules, such as F for Farm |
+
+The arrows at the sides move the map. **-** and **+** zoom, and **BACK TO ME** brings you back.
+
+### Play with friends
+
+1. Type `/claims invite Anna`, with your friend's name.
+2. Your friend answers with `/claims join`.
+
+Now your friend can build on your land too. You only want to trust somebody without a party? Type
+`/claims trust <player>`.
+
+## Who may do what
+
+Type **`/claims rules`**, or press **RULES** on the map. Read the table like a sentence: "Visitors may not open chests."
+**Green** is allowed and **red** is refused. Click a field to change it.
+
+![The rules of a party's land: click a field to switch it](assets/guide/page-claims-rules.webp)
+
+- **Members** are the players in your party.
+- **Allies** are players and parties you trust.
+- **Visitors** are everybody else.
+
+A `*` means the server decided it, and you cannot change it.
+
+### Different rules for one part
+
+You want friends to harvest your farm, but not to touch your house? Make an **area**: stand on the farm and type
+`/claims area Farm`. Then open the rules, click **FARM** on the left and change the fields. The rest of your land keeps its
+own rules.
+
+## Good to know for players
+
+- **How much land can I have?** The page says it, for example "Land: 5 of 17 chunks". You get more with more
+  members, with `/claims buy`, and by playing. [All the ways](#how-much-land-a-party-may-hold).
+- **Can I claim in two places?** Yes. On most servers land does not have to touch. All your chunks count together, in
+  every world.
+- **Your own items come back to you.** Did you drop something on land that is not yours, or die there? You can pick it up
+  again. Nobody else can take it. (Claims 1.9.3 or newer. Admins can switch it off in `/tempest`, **Claims**, "Players can
+  take back their own items".)
+- **Give land back:** stand on it and type `/claims unclaim`.
+- **Explosions** break nothing on claimed land, whoever lit them, unless the server changed that.
+
+### Your party grows: renown
+
+Quests, jobs, contracts and events give your party **renown**. More renown means a higher level, and a level never goes
+down. It can bring more land and other perks. Type `/claims renown`.
+
+![Party renown: your level, what comes next, and what your party did](assets/guide/page-claims-renown.webp)
 
 ### It says no: why, and what to do
 
 | Message | What to do |
 |---|---|
-| Land belongs to a party | `/claims create <name>` first. Claiming spawn as an admin? Use [server land](#protect-spawn-server-land) instead. |
-| Your party already has land in this world, so new land here must touch it | Claim a chunk next to your land in this world. Admins can switch the rule off: `/tempest`, **Claims**, "New land must touch the party's land". |
+| Land belongs to a party | `/claims create <name>` first. Protecting spawn as an admin? Type `/claims protect` instead. |
+| Your party already has land in this world, so new land here must touch it | Your server switched this rule on. Claim a chunk next to your land. Admins switch it off in `/tempest`, **Claims**, "New land must touch the party's land". |
 | Too close to another party's land | Go one chunk further away. Admins: "Free chunks between two parties" (0 = side by side). |
 | Your party holds 9 of 9 chunks | More members, `/claims buy` and rewards raise the limit: see [below](#how-much-land-a-party-may-hold). |
-| Nobody may claim land in this world | An admin put the world on the list "Worlds where nobody may claim". |
+| This item is not yours | On this land you only pick up what you dropped yourself. Is it your own land? Open `/claims rules` and allow picking up items. Admins on server land: `/claims`, pick the land at **Server land**, then **Rules**, "Pick up items". |
+| Nobody may claim land in this world | The world is on one of two lists in `/tempest`, **Claims**: "Worlds where nobody may claim" or "Worlds protected as a whole". An admin takes it off. |
 
 ## Protect spawn (server land)
 
-Server land is land the server itself holds: spawn, a town square, a market. It has no limit and no price, pays no
-upkeep, nobody can join it, and **you need no party for it**.
+**Admins:** stand in the middle of your spawn and type:
+
+```
+/claims protect
+```
+
+That is all. It protects **160 x 160 blocks** around you: 2 chunks on each side of the one you stand in. Nobody can build or
+break there. You can also open `/claims` and press **PROTECT WHERE I STAND**. The first click marks the
+squares on the map and warns you when the place belongs to someone else, the second click protects them. Is a place protected
+already? Then pick it at **Server land** first, and the button makes that land bigger. For your party's own land the button is
+not there.
+
+Every server needs a safe spawn. Here it takes one click, without a wand and without corners to mark.
+
+<div class="tour"><div class="shot"><img src="assets/guide/claims_page_admin_start-305c30ba.webp" width="1500" height="941" alt="Protect your spawn with one button" loading="lazy"><button class="spot" type="button" style="left:97.0%;top:58.5%" data-n="1" aria-label="Stand there and click">1</button></div><ol><li data-n="1"><b>Stand there and click</b> Go to your spawn and press "Protect where I stand". Nobody can build or break there from that moment.</li><li data-n="2"><b>Or type /claims protect</b> The same with a command. Give a second place its own name and rules, for example an arena.</li><li data-n="3"><b>Shops keep working</b> Visitors can still use your shops, crates, cash machines and slot machines, but never break them.</li><li data-n="4"><b>No monsters, no explosions</b> Monsters do not spawn there, and a blast stops at the border, whoever lit it.</li></ol></div>
+
+| You want | Type |
+|---|---|
+| A bigger place | `/claims protect 5` |
+| A second place with its own rules | `/claims protect Arena` |
+| To build there yourself | `/claims admin bypass`, and again when you are done |
+| To choose if visitors may use doors, open chests or fight | `/claims town rules Protected` |
+| To see all protected places | `/claims town list` |
+| To remove one | `/claims town delete Arena` |
+
+Protected places are **server land**: they belong to the server. They have no limit and no price, pay no upkeep, and you
+need no party for them.
+
+### More ways to make server land
+
+You can also give each place a name and choose its chunks one by one.
 
 **By clicking:**
 

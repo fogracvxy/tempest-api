@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Items, ores and protection of other mods · Tempest plugins docs</title>
+<meta name="description" content="Which mod added an item and what it is worth, ores and trees of other mods, and keeping your own blocks safe.">
+<meta name="theme-color" content="#4FE0FF">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tempest plugins for Hytale">
+<meta property="og:title" content="Items, ores and protection of other mods · Tempest API">
+<meta property="og:description" content="Which mod added an item and what it is worth, ores and trees of other mods, and keeping your own blocks safe.">
+<meta property="og:url" content="https://fogracvxy.github.io/tempest-api/other-mods.html">
+<meta property="og:image" content="https://fogracvxy.github.io/tempest-api/assets/link/api.jpg?v=c48f11b5">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tempest api: Connect your own mod">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Items, ores and protection of other mods · Tempest API">
+<meta name="twitter:description" content="Which mod added an item and what it is worth, ores and trees of other mods, and keeping your own blocks safe.">
+<meta name="twitter:image" content="https://fogracvxy.github.io/tempest-api/assets/link/api.jpg?v=c48f11b5">
+<link rel="stylesheet" href="site.css?v=540e0a5256">
+<script src="site.js?v=ee2ac293bf"></script>
+</head>
+<body>
+<header class="top">
+  <button class="icon-btn menu-btn" id="menu" type="button" aria-label="Menu">&#9776;</button>
+  <a class="brand" href="index.html"><img class="logo" src="assets/icon-192.png" alt="">Tempest Docs</a>
+  <span class="version">Core API 58</span>
+  <div class="search"><input id="q" type="search" placeholder="Search the docs" autocomplete="off" aria-label="Search"><kbd>Ctrl K</kbd><div class="results" id="results"></div></div>
+  <nav class="top-links"><a href="javadoc.html">Javadoc</a><a href="https://discord.gg/Q9PNVCMZXK" target="_blank" rel="noopener">Discord</a><a href="https://www.curseforge.com/hytale/mods/search?search=tempest" target="_blank" rel="noopener">CurseForge</a></nav>
+  <button class="icon-btn" id="theme" type="button" aria-label="Light or dark">&#9680;</button>
+</header>
+<div class="layout">
+  <aside class="side"><h4>Welcome</h4><a href="index.html">Tempest for Hytale</a><a href="plugins.html">Plugins and downloads</a><a href="update-8.html">Hytale Update 8</a><h4>Start here</h4><a href="first-server.html"><span class="badge">NEW</span>Your first server, step by step</a><a href="players.html">For players</a><a href="claims-howto.html"><span class="badge">NEW</span>Claims, explained</a><a href="tempest-connect.html"><span class="badge">NEW</span>Add the items of any mod</a><a href="discord-news.html"><span class="badge">NEW</span>News in your Discord</a><h4>Server guide</h4><a href="server-guide.html">Server guide</a><a href="help.html">Help and problems</a><a href="guide-commands.html">All commands and permissions</a><a href="guide-core.html">Core</a><a href="guide-economy.html">Economy (Coins)</a><a href="guide-holograms.html">Holograms</a><a href="guide-shop.html">Shop</a><a href="guide-crates.html">Crates</a><a href="guide-quests.html">Quests</a><a href="guide-pass.html">Battle pass</a><a href="guide-events.html">Events</a><a href="guide-contracts.html">Contracts and bounties</a><a href="guide-projects.html">Town projects</a><a href="guide-town.html">Town</a><a href="guide-jobs.html">Jobs</a><a href="crew.html">The Jobs crew</a><a href="guide-trade.html">Trade</a><a href="guide-claims.html">Claims</a><a href="guide-colorednames.html">Coloured names</a><a href="guide-slots.html">Slot machines</a><a href="guide-lottery.html">Lottery</a><a href="guide-coinflip.html">Coinflip</a><a href="leveling-mods.html">Leveling mods</a><a href="skill-icons.html">Your own skill icons</a><a href="economies.html">Economies</a><a href="switching.html">Switching to Tempest</a><h4>Saving and networks</h4><a href="saving-and-backups.html">Saving and backups</a><a href="networks.html">Database and server networks</a><a href="big-servers.html">Big servers</a><h4>Developers: start here</h4><a href="api.html">API introduction</a><a href="quick-start.html">Quick start</a><a href="link-your-mod.html">Link your mod to Tempest</a><a href="setup.html">Setting up a plugin</a><a href="versions.html">API versions</a><h4>Core API</h4><a href="money.html">Money</a><a href="actions.html">Player actions</a><a href="settings.html">Settings and menus</a><a href="hud.html">Boards, HUD and placeholders</a><a href="rewards.html">Rewards, mail and boosts</a><a href="claims.html">Land claims and renown</a><a href="world.html">Map, hub, town and demand</a><a href="other-mods.html" class="here">Items, ores and protection of other mods</a><a href="safety.html">Safety and helpers</a><a href="storage.html">Databases and networks</a><h4>Leveling and skills API</h4><a href="levels.html">Player levels</a><a href="skills.html">Skills (MMO Skill Tree)</a><a href="fishing.html">Fishing mods</a><h4>Plugin APIs</h4><a href="quests.html">Quests</a><a href="crates.html">Crates</a><a href="holograms.html">Holograms</a><a href="coinflip.html">Coinflip</a><a href="jobs.html">Jobs</a><a href="projects.html">Town projects</a><a href="pass.html">Battle pass</a><a href="colorednames.html">Name colours</a><a href="games.html">Lottery, slots and shop</a><h4>More</h4><a href="integrations.html">Integrations</a><a href="content.html">Content mods (JSON)</a><a href="rules.html">Rules of thumb</a><h4>Reference</h4><a href="javadoc.html">Javadoc</a><a href="changelog.html">Changelog</a></aside>
+  <main>
+    <div class="crumbs">Core API</div>
+    <h1>Items, ores and protection of other mods</h1>
+    <p class="lead">Which mod added an item and what it is worth, ores and trees of other mods, and keeping your own blocks safe.</p>
+    <article>
+<h2 id="which-mod-added-an-item-and-a-price-for-it-moditems"><a class="anchor" href="#which-mod-added-an-item-and-a-price-for-it-moditems" aria-label="Link to this section">#</a>Which mod added an item, and a price for it: <code>ModItems</code> <span class="since" title="Core API version 58">API 58+</span></h2>
+<div class="code"><div class="code-bar"><span>java</span><button class="copy" type="button">Copy</button></div><pre><code class="lang-java">ModItems.modOf("Greens_Potion_Red");      // "Green's Potions"; "" for the game's own and Tempest's
+ModItems.groups();                         // every mod that adds items players can get: name, asset pack, item ids
+ModItems.ordered(ids);                     // the same ids, mods' items first (the admin can switch that off)
+ModItems.label("Greens_Potion_Red");      // "Green's Potions · Potion Red"
+ModItems.allowed("Greens_Potion_Red");    // false when an admin does not allow it in /tempest connect: do not offer it by yourself
+ModItems.suggest("Greens_Potion_Red");    // buy, sell and the reason, from what its parts cost here; null when unknown</code></pre></div>
+<p><code>suggest</code> looks through every price and recipe: never on a world's thread, and never apply it without the admin asking. Keep a group's <code>pack</code>, not its name.</p>
+<h2 id="other-mods-ores-trees-and-crops-modblocks"><a class="anchor" href="#other-mods-ores-trees-and-crops-modblocks" aria-label="Link to this section">#</a>Other mods' ores, trees and crops: <code>ModBlocks</code> <span class="since" title="Core API version 58">API 58+</span></h2>
+<p>A mod may call its iron ore anything. <code>ModBlocks.known(blockId)</code> gives the id the way the game would write it, by what the game knows about the block: its tags (<code>"Type": ["Ore"]</code>, <code>["Trunk"]</code>), its gather type (<code>OreIron</code>), or the last stage of a farming block. The game's own blocks and everything else come back unchanged, and the mod's own id stays part of the name.</p>
+<div class="code"><div class="code-bar"><span>java</span><button class="copy" type="button">Copy</button></div><pre><code class="lang-java">if (CoreAPI.runningVersion() &gt;= 58) {
+    ModBlocks.known("Deepvein_Rusty");    // "Ore_Iron_Deepvein_Rusty"
+    ModBlocks.known("Palmwood_Log");      // "Palmwood_Log_Trunk"
+    ModBlocks.kindOf("Deepvein_Rusty");   // Kind.ORE; null for the game's own and for anything else
+    ModBlocks.mods();                     // every mod that adds items, with its ores, logs and crops (not on every hit)
+}</code></pre></div>
+<p><strong>Making a mod?</strong> Nothing to connect: give your ore <code>"Tags": {"Type": ["Ore"], "Family": ["Iron"]}</code> (or the gather type <code>OreIron</code>), your log <code>"Type": ["Trunk"]</code>, and let your crop end in a stage with a <code>Harvest</code>, and it counts in Tempest's jobs, quests, events and ore coins. A crop that is ripe again within a minute does not.</p>
+<h2 id="protecting-your-blocks-blockguards-and-brokenblocks"><a class="anchor" href="#protecting-your-blocks-blockguards-and-brokenblocks" aria-label="Link to this section">#</a>Protecting your blocks: <code>BlockGuards</code> and <code>BrokenBlocks</code> <span class="since" title="Core API version 58">API 58+</span></h2>
+<p>The game's break event is not enough: a vein mining mod breaks the rest of a vein without asking, and an explosion is told as another kind of event. Give your rule once and Core asks it for both (keep your own event guard as well).</p>
+<div class="code"><div class="code-bar"><span>java</span><button class="copy" type="button">Copy</button></div><pre><code class="lang-java">registrations.blockGuard((who, world, x, y, z) -&gt;      // on the world's thread, often: answer from memory
+        who.creative() || !myArena.contains(world, x, y, z) ? null : Message.raw("The arena is protected."));
+BlockGuards.may(BlockGuards.breaker(store, ref), world, x, y, z);     // every plugin's rule and the land claims
+
+// Pay for a block only when it is really gone: another plugin may still refuse the break, or a vein mining mod may
+// cancel the event and take the block itself. Runs on the world's thread right after the break, once per block
+BrokenBlocks.whenGone("MyMod", store, ref, event, () -&gt; pay(player));</code></pre></div>
+<p>An explosion asks as someone without permissions and not in creative mode.</p>
+    </article>
+    <nav class="pager"><a class="prev" href="world.html"><small>Previous</small>Map, hub, town and demand</a><a class="next" href="safety.html"><small>Next</small>Safety and helpers</a></nav>
+    <footer class="foot">Tempest plugins for Hytale by AtomicTempest. Not made or endorsed by Hypixel Studios. · <a href="other-mods.md">This page as Markdown</a> · <a href="llms.txt">llms.txt</a></footer>
+  </main>
+  <aside class="toc"><h5>On this page</h5><a href="#which-mod-added-an-item-and-a-price-for-it-moditems">Which mod added an item, and a price for it: ModItems</a><a href="#other-mods-ores-trees-and-crops-modblocks">Other mods&#x27; ores, trees and crops: ModBlocks</a><a href="#protecting-your-blocks-blockguards-and-brokenblocks">Protecting your blocks: BlockGuards and BrokenBlocks</a></aside>
+</div>
+</body>
+</html>

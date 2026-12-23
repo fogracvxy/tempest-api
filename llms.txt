@@ -8,9 +8,15 @@
 - [Plugins and downloads](plugins.md): Every Tempest plugin, what it does, whether it has a Pro edition, and where to download it.
 - [Hytale Update 8](update-8.md): What the Tempest plugins do with Hytale Update 8 (0.8): keys in Controls, names in colour over heads, words in the world, and more.
 
+## Start here
+- [Your first server, step by step](first-server.md): Never installed a plugin before? Follow this page from top to bottom. You need no config files and no coding.
+- [For players](players.md): New on a server with the Tempest plugins? Start here: your first steps, then a page for everything you can do.
+- [Claims, explained](claims-howto.md): Protect your home so nobody can break it or steal from it, and protect your spawn with one command. With pictures, from the first click to the last setting.
+- [Add the items of any mod](tempest-connect.md): Tempest Connect finds the mods on your server and puts their items in your shop, crates and quests. You only click switches.
+- [News in your Discord](discord-news.md): Your server can post its big moments in your Discord channel by itself. It takes about two minutes, and you need no bot.
+
 ## Server guide
 - [Server guide](server-guide.md): How the Tempest plugins work in game, for server owners and admins: commands, permissions, every setting and what players see.
-- [For players](players.md): New on a server with the Tempest plugins? Start here: your first steps, then a page for everything you can do.
 - [Help and problems](help.md): Answers to what server owners ask most, and how to get help fast.
 - [All commands and permissions](guide-commands.md): Every command of every Tempest plugin, and who can use it.
 - [Core](guide-core.md): The base: /tempest, /guide, the board, the mailbox, rank perks, the map, boosters.
@@ -28,7 +34,6 @@
 - [The Jobs crew](crew.md): Workers who gather for your players, even while they are offline. New in Jobs 1.6.0.
 - [Trade](guide-trade.md): Safe trades between players.
 - [Claims](guide-claims.md): Land claims for parties: protection, the claim page and map, taxes and upkeep.
-- [Claims: spawn, land limits and protection](claims-howto.md): How parties claim land in every world, protect spawn and towns with server land, give parties more land or none at all, and keep explosions and monsters out.
 - [Coloured names](guide-colorednames.md): Names in colour, prefixes, titles, nicknames and chat styles, in chat and over heads.
 - [Slot machines](guide-slots.md)
 - [Lottery](guide-lottery.md)
@@ -58,6 +63,7 @@
 - [Rewards, mail and boosts](rewards.md): Item and command rewards, the mailbox, boosts for a while and rank perks.
 - [Land claims and renown](claims.md): Who owns a place and what a player may do there, from Tempest Claims or Simple Claims; party renown and levels.
 - [Map, hub, town and demand](world.md): Places on the world map, the Tempest hub, features the town unlocks and items the server wants.
+- [Items, ores and protection of other mods](other-mods.md): Which mod added an item and what it is worth, ores and trees of other mods, and keeping your own blocks safe.
 - [Safety and helpers](safety.md): Admin logs, rate limits, play limits, AFK checks, the doctor, crash-safe files, player health, the setup wizard and helpers for Hytale 0.7 and 0.8.
 - [Databases and networks](storage.md): Files or a database, players' data that follows them between servers, outages, backups and snapshots.
 

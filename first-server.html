@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your first server, step by step · Tempest plugins docs</title>
+<meta name="description" content="Never installed a plugin before? Follow this page from top to bottom. You need no config files and no coding.">
+<meta name="theme-color" content="#7BE84F">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tempest plugins for Hytale">
+<meta property="og:title" content="Your first Hytale server, step by step">
+<meta property="og:description" content="Never installed a plugin before? Six easy steps with pictures, from the download to your first player. No coding.">
+<meta property="og:url" content="https://fogracvxy.github.io/tempest-api/first-server.html">
+<meta property="og:image" content="https://fogracvxy.github.io/tempest-api/assets/link/first-server.jpg?v=7b65118c">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="First server: Every click explained">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Your first Hytale server, step by step">
+<meta name="twitter:description" content="Never installed a plugin before? Six easy steps with pictures, from the download to your first player. No coding.">
+<meta name="twitter:image" content="https://fogracvxy.github.io/tempest-api/assets/link/first-server.jpg?v=7b65118c">
+<link rel="stylesheet" href="site.css?v=540e0a5256">
+<script src="site.js?v=ee2ac293bf"></script>
+</head>
+<body>
+<header class="top">
+  <button class="icon-btn menu-btn" id="menu" type="button" aria-label="Menu">&#9776;</button>
+  <a class="brand" href="index.html"><img class="logo" src="assets/icon-192.png" alt="">Tempest Docs</a>
+  <span class="version">Core API 58</span>
+  <div class="search"><input id="q" type="search" placeholder="Search the docs" autocomplete="off" aria-label="Search"><kbd>Ctrl K</kbd><div class="results" id="results"></div></div>
+  <nav class="top-links"><a href="javadoc.html">Javadoc</a><a href="https://discord.gg/Q9PNVCMZXK" target="_blank" rel="noopener">Discord</a><a href="https://www.curseforge.com/hytale/mods/search?search=tempest" target="_blank" rel="noopener">CurseForge</a></nav>
+  <button class="icon-btn" id="theme" type="button" aria-label="Light or dark">&#9680;</button>
+</header>
+<div class="layout">
+  <aside class="side"><h4>Welcome</h4><a href="index.html">Tempest for Hytale</a><a href="plugins.html">Plugins and downloads</a><a href="update-8.html">Hytale Update 8</a><h4>Start here</h4><a href="first-server.html" class="here"><span class="badge">NEW</span>Your first server, step by step</a><a href="players.html">For players</a><a href="claims-howto.html"><span class="badge">NEW</span>Claims, explained</a><a href="tempest-connect.html"><span class="badge">NEW</span>Add the items of any mod</a><a href="discord-news.html"><span class="badge">NEW</span>News in your Discord</a><h4>Server guide</h4><a href="server-guide.html">Server guide</a><a href="help.html">Help and problems</a><a href="guide-commands.html">All commands and permissions</a><a href="guide-core.html">Core</a><a href="guide-economy.html">Economy (Coins)</a><a href="guide-holograms.html">Holograms</a><a href="guide-shop.html">Shop</a><a href="guide-crates.html">Crates</a><a href="guide-quests.html">Quests</a><a href="guide-pass.html">Battle pass</a><a href="guide-events.html">Events</a><a href="guide-contracts.html">Contracts and bounties</a><a href="guide-projects.html">Town projects</a><a href="guide-town.html">Town</a><a href="guide-jobs.html">Jobs</a><a href="crew.html">The Jobs crew</a><a href="guide-trade.html">Trade</a><a href="guide-claims.html">Claims</a><a href="guide-colorednames.html">Coloured names</a><a href="guide-slots.html">Slot machines</a><a href="guide-lottery.html">Lottery</a><a href="guide-coinflip.html">Coinflip</a><a href="leveling-mods.html">Leveling mods</a><a href="skill-icons.html">Your own skill icons</a><a href="economies.html">Economies</a><a href="switching.html">Switching to Tempest</a><h4>Saving and networks</h4><a href="saving-and-backups.html">Saving and backups</a><a href="networks.html">Database and server networks</a><a href="big-servers.html">Big servers</a><h4>Developers: start here</h4><a href="api.html">API introduction</a><a href="quick-start.html">Quick start</a><a href="link-your-mod.html">Link your mod to Tempest</a><a href="setup.html">Setting up a plugin</a><a href="versions.html">API versions</a><h4>Core API</h4><a href="money.html">Money</a><a href="actions.html">Player actions</a><a href="settings.html">Settings and menus</a><a href="hud.html">Boards, HUD and placeholders</a><a href="rewards.html">Rewards, mail and boosts</a><a href="claims.html">Land claims and renown</a><a href="world.html">Map, hub, town and demand</a><a href="other-mods.html">Items, ores and protection of other mods</a><a href="safety.html">Safety and helpers</a><a href="storage.html">Databases and networks</a><h4>Leveling and skills API</h4><a href="levels.html">Player levels</a><a href="skills.html">Skills (MMO Skill Tree)</a><a href="fishing.html">Fishing mods</a><h4>Plugin APIs</h4><a href="quests.html">Quests</a><a href="crates.html">Crates</a><a href="holograms.html">Holograms</a><a href="coinflip.html">Coinflip</a><a href="jobs.html">Jobs</a><a href="projects.html">Town projects</a><a href="pass.html">Battle pass</a><a href="colorednames.html">Name colours</a><a href="games.html">Lottery, slots and shop</a><h4>More</h4><a href="integrations.html">Integrations</a><a href="content.html">Content mods (JSON)</a><a href="rules.html">Rules of thumb</a><h4>Reference</h4><a href="javadoc.html">Javadoc</a><a href="changelog.html">Changelog</a></aside>
+  <main>
+    <div class="crumbs">Start here</div>
+    <h1>Your first server, step by step</h1>
+    <p class="lead">Never installed a plugin before? Follow this page from top to bottom. You need no config files and no coding.</p>
+    <article>
+<h2 id="what-you-need"><a class="anchor" href="#what-you-need" aria-label="Link to this section">#</a>What you need</h2>
+<ul><li>A Hytale world of your own, or a rented Hytale server.</li><li><strong>Tempest Core.</strong> It is free, and every other Tempest plugin needs it.</li><li>The plugins you like. Not sure? Start with these four, all free: <strong>Economy</strong> (money), <strong>Shop</strong>, <strong>Jobs</strong> and <strong>Claims</strong> (protects land). You can add more on any day.</li></ul>
+<p>All downloads are on <a href="plugins.html">Plugins and downloads</a>.</p>
+<div class="callout tip"><div class="callout-title">Tip</div><p>A plugin is one file that ends in <code>.jar</code>. You never open it and never unzip it. You only put it in a folder.</p></div>
+<h2 id="step-1-put-the-files-in-the-mods-folder"><a class="anchor" href="#step-1-put-the-files-in-the-mods-folder" aria-label="Link to this section">#</a>Step 1: put the files in the mods folder</h2>
+<p><strong>You play in your own world on Windows:</strong></p>
+<ol><li>Leave your world.</li><li>Press the <strong>Windows key + R</strong>. Type <code>%APPDATA%\Hytale\UserData\Mods</code> and press <strong>Enter</strong>. A folder opens.</li><li>Drag the <code>.jar</code> files into it.</li><li>Start Hytale. Open your world's settings, go to <strong>Mods</strong>, and check that each one is enabled.</li></ol>
+<p><strong>You rent a server:</strong></p>
+<ol><li>Stop the server in your host's control panel.</li><li>Open the <strong>file manager</strong> there. Find the folder <code>mods</code>. It is next to the folder <code>universe</code>.</li><li>Upload the <code>.jar</code> files into <code>mods</code>.</li><li>Start the server.</li></ol>
+<div class="callout warning"><div class="callout-title">Warning</div><p>There is also a folder <code>universe/mods</code>. That one is only for saved data. Your jars do not go there.</p></div>
+<h2 id="step-2-become-an-admin"><a class="anchor" href="#step-2-become-an-admin" aria-label="Link to this section">#</a>Step 2: become an admin</h2>
+<p>You do this only once.</p>
+<div class="table"><table><thead><tr><th>Where</th><th>What to do</th></tr></thead><tbody><tr><td>Your own world</td><td>Type <code>/op self</code> in the chat. Typing it again takes it away.</td></tr><tr><td>Rented server</td><td>Join the server. Then type <code>op add YourName</code> in the <strong>server console</strong> of your host.</td></tr></tbody></table></div>
+<h2 id="step-3-let-tempest-set-itself-up"><a class="anchor" href="#step-3-let-tempest-set-itself-up" aria-label="Link to this section">#</a>Step 3: let Tempest set itself up</h2>
+<ol><li>Type <strong><code>/tempest</code></strong> and press Enter. The setup page opens.</li><li>Choose your kind of server: <strong>Survival</strong>, <strong>RPG / adventure</strong> or <strong>Friends</strong>.</li><li>Click <strong>SET UP MY SERVER</strong>. Your shop, crates, quests and rewards now fit your server.</li></ol>
+<figure><img src="assets/guide/page-setup.webp" alt="When the setup is done, the page tells you what to do now, one line at a time" loading="lazy"><figcaption>When the setup is done, the page tells you what to do now, one line at a time</figcaption></figure>
+<p>Do you not like it? Click <strong>UNDO THE LAST SETUP</strong>. The setup only adds things. It never deletes what you made. You can open the page again with <code>/tempest setup</code>.</p>
+<h2 id="step-4-protect-your-spawn"><a class="anchor" href="#step-4-protect-your-spawn" aria-label="Link to this section">#</a>Step 4: protect your spawn</h2>
+<p>Do this before you invite anybody. Stand in the middle of your spawn and type:</p>
+<div class="code"><div class="code-bar"><span>text</span><button class="copy" type="button">Copy</button></div><pre><code class="lang-text">/claims protect</code></pre></div>
+<p>Now nobody can build or break there, not even you. When <strong>you</strong> want to build there, type <code>/claims admin bypass</code>. Type it again when you are done. More about land: <a href="claims-howto.html">Claims, explained</a>.</p>
+<h2 id="step-5-give-players-something-to-do"><a class="anchor" href="#step-5-give-players-something-to-do" aria-label="Link to this section">#</a>Step 5: give players something to do</h2>
+<p>Pick what you like. Each line takes about a minute.</p>
+<div class="table"><table><thead><tr><th>You want</th><th>Type this</th><th>Then</th></tr></thead><tbody><tr><td>A market stall</td><td><code>/shop stall classic</code></td><td>Place it. Players press F on it to buy and sell.</td></tr><tr><td>Paid jobs</td><td><code>/jobs</code></td><td>The jobs are ready. Players choose one themselves.</td></tr><tr><td>Quests</td><td><code>/quests</code></td><td>Examples are ready. Keep them, change them or add your own.</td></tr><tr><td>Crates with prizes</td><td><code>/crates</code></td><td>Example crates are ready to open.</td></tr><tr><td>Floating text</td><td><code>/holo</code></td><td>Write a text and click where it should float.</td></tr></tbody></table></div>
+<figure><img src="assets/guide/page-stalls.webp" alt="Market stalls in a hall: players walk up and press F" loading="lazy"><figcaption>Market stalls in a hall: players walk up and press F</figcaption></figure>
+<h2 id="step-6-look-at-it-as-a-player"><a class="anchor" href="#step-6-look-at-it-as-a-player" aria-label="Link to this section">#</a>Step 6: look at it as a player</h2>
+<ol><li>Type <strong><code>/playerview</code></strong>. You now see what a normal player sees. Type it again to stop.</li><li>Type <strong><code>/guide</code></strong>. This is the help your players read, in their own language.</li><li>Type <strong><code>/tempest doctor</code></strong>. It looks for mistakes, such as an item that sells for more than it costs.</li></ol>
+<figure><img src="assets/guide/page-admin-guide.webp" alt="The guide in the game: admins get a page of their own at the top" loading="lazy"><figcaption>The guide in the game: admins get a page of their own at the top</figcaption></figure>
+<p>You are done. Invite your friends!</p>
+<h2 id="how-do-i-change-something-later"><a class="anchor" href="#how-do-i-change-something-later" aria-label="Link to this section">#</a>How do I change something later?</h2>
+<p>Type <strong><code>/tempest</code></strong>. Every setting of every Tempest plugin is there, with a search box at the top. Click the <strong>(?)</strong> next to a setting to read what it does. It is saved at once, and you do not have to restart.</p>
+<h2 id="how-do-i-update"><a class="anchor" href="#how-do-i-update" aria-label="Link to this section">#</a>How do I update?</h2>
+<ol><li>Type <code>/tempest backup</code>. Then stop the server.</li><li>Delete the <strong>old Core jar</strong> and put in the new one. <strong>Always do Core first.</strong></li><li>Do the same with your other Tempest plugins: old jar out, new jar in.</li><li>Start the server. <code>/tempest info</code> shows your versions.</li></ol>
+<p>Your world, coins and settings stay.</p>
+<h2 id="it-does-not-work"><a class="anchor" href="#it-does-not-work" aria-label="Link to this section">#</a>It does not work</h2>
+<div class="table"><table><thead><tr><th>What you see</th><th>What it means</th><th>What to do</th></tr></thead><tbody><tr><td>"UPDATE TEMPEST CORE"</td><td>Your Core is too old</td><td>Put in the newest Core and delete the old one. Your world is safe.</td></tr><tr><td>It says that mods are missing</td><td>Tempest Core is not in the folder</td><td>Put Tempest Core in <code>mods</code></td></tr><tr><td><code>/tempest</code> opens only the help</td><td>You are not an admin yet</td><td>Do step 2</td></tr><tr><td>Nothing happens at all</td><td>The jar is in the wrong folder</td><td>It must be in <code>mods</code>, not in <code>universe/mods</code></td></tr><tr><td>Strange errors after an update</td><td>Two jars of the same plugin</td><td>Keep only the newest. Never keep a free and a Pro jar of one plugin together.</td></tr><tr><td>No money, no prices</td><td>There is no economy</td><td>Install Tempest Economy</td></tr></tbody></table></div>
+<p>Still stuck? Type <code>/tempest report</code> and post the file <code>universe/mods/atomictempest/support-report.txt</code> in our <a href="https://discord.gg/Q9PNVCMZXK" target="_blank" rel="noopener">Discord</a>. It holds no passwords and no player data.</p>
+<h2 id="what-next"><a class="anchor" href="#what-next" aria-label="Link to this section">#</a>What next?</h2>
+<ul><li><a href="claims-howto.html">Claims, explained</a>: land for players, and protected places for you.</li><li><a href="tempest-connect.html">Add the items of any mod</a>: your other mods in the shop, crates and quests.</li><li><a href="discord-news.html">News in your Discord</a>: jackpots, winners and events, posted by themselves.</li><li><a href="players.html">For players</a>: send this page to your friends.</li></ul>
+    </article>
+    <nav class="pager"><a class="prev" href="update-8.html"><small>Previous</small>Hytale Update 8</a><a class="next" href="players.html"><small>Next</small>For players</a></nav>
+    <footer class="foot">Tempest plugins for Hytale by AtomicTempest. Not made or endorsed by Hypixel Studios. · <a href="first-server.md">This page as Markdown</a> · <a href="llms.txt">llms.txt</a></footer>
+  </main>
+  <aside class="toc"><h5>On this page</h5><a href="#what-you-need">What you need</a><a href="#step-1-put-the-files-in-the-mods-folder">Step 1: put the files in the mods folder</a><a href="#step-2-become-an-admin">Step 2: become an admin</a><a href="#step-3-let-tempest-set-itself-up">Step 3: let Tempest set itself up</a><a href="#step-4-protect-your-spawn">Step 4: protect your spawn</a><a href="#step-5-give-players-something-to-do">Step 5: give players something to do</a><a href="#step-6-look-at-it-as-a-player">Step 6: look at it as a player</a><a href="#how-do-i-change-something-later">How do I change something later?</a><a href="#how-do-i-update">How do I update?</a><a href="#it-does-not-work">It does not work</a><a href="#what-next">What next?</a></aside>
+</div>
+</body>
+</html>

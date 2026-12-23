@@ -2,6 +2,53 @@
 
 Land claims for parties: protection, the claim page and map, taxes and upkeep.
 
+## Start in 3 steps
+
+1. **Get the files.** Download Tempest Claims and Tempest Core. All of it is free. Put the files in the `mods` folder of your server.
+2. **Start your server** and join it.
+3. **Type `/claims`.** Click the squares you want and press Claim.
+
+Never done this before? [Your first server, step by step](first-server.html) shows every click.
+
+## See how it works
+
+These are the real menus. **Click a number** in a picture, or a line below it, to see what belongs together. Click a picture to make it bigger.
+
+### Your land. Your rules. Click to claim.
+
+Protect your house so nobody can break it or steal from it. You see the land around you as a map, click the squares you want, look at the price and press Claim.
+
+<div class="shot"><img src="assets/guide/game211-9709dfe0.webp" width="1352" height="845" alt="Your land. Your rules. Click to claim." loading="lazy"></div>
+
+1. Type /claims to open the map
+2. Click the squares you want to own
+3. Press Claim, and the land is yours
+
+### Protect your spawn with one button
+
+Every server needs a safe spawn. Here it takes one click, without a wand and without corners to mark.
+
+<div class="tour"><div class="shot"><img src="assets/guide/claims_page_admin_start-305c30ba.webp" width="1500" height="941" alt="Protect your spawn with one button" loading="lazy"><button class="spot" type="button" style="left:97.0%;top:58.5%" data-n="1" aria-label="Stand there and click">1</button></div><ol><li data-n="1"><b>Stand there and click</b> Go to your spawn and press "Protect where I stand". Nobody can build or break there from that moment.</li><li data-n="2"><b>Or type /claims protect</b> The same with a command. Give a second place its own name and rules, for example an arena.</li><li data-n="3"><b>Shops keep working</b> Visitors can still use your shops, crates, cash machines and slot machines, but never break them.</li><li data-n="4"><b>No monsters, no explosions</b> Monsters do not spawn there, and a blast stops at the border, whoever lit it.</li></ol></div>
+
+### You choose who may do what
+
+One clear table for your land. Read it like a sentence: "Visitors may not open chests."
+
+<div class="tour"><div class="shot"><img src="assets/guide/claims_rules_area-2e1fd7c1.webp" width="1500" height="1017" alt="You choose who may do what" loading="lazy"><button class="spot" type="button" style="left:62.0%;top:11.5%" data-n="1" aria-label="Members, allies, visitors">1</button><button class="spot" type="button" style="left:24.0%;top:19.0%" data-n="2" aria-label="Different rules per area">2</button><button class="spot" type="button" style="left:97.0%;top:76.5%" data-n="3" aria-label="Trust one friend">3</button></div><ol><li data-n="1"><b>Members, allies, visitors</b> Green means allowed, red means refused. Click a field to change it, and it works at once.</li><li data-n="2"><b>Different rules per area</b> Let friends help on the farm only, open a market to everyone, or allow fights in one arena.</li><li data-n="3"><b>Trust one friend</b> Type a name and press Trust. That friend may build in this area and stays a visitor elsewhere.</li><li data-n="4"><b>Works with other mods</b> Doors, chests and benches from other mods are found too, because Claims asks the game what a block is.</li></ol></div>
+
+### Claims that give players something to do
+
+Once the land is yours, the fun starts: your party can grow, compete with others and win.
+
+<div class="pcards big"><div class="pcard"><div class="shot"><img src="assets/guide/claims_renown_page-d69f6f4b.webp" width="900" height="812" alt="Party renown" loading="lazy"></div><b>Party renown</b><span>Your party earns renown for quests, jobs, contracts and events. Each level brings more land and cheaper upkeep, and levels never drop.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/game192-bb56a2dc.webp" width="900" height="973" alt="See it before you buy" loading="lazy"></div><b>See it before you buy</b><span>The land lights up in the world, in green when you can have it, and the price is shown.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/claims_page-6a267c91.webp" width="900" height="988" alt="Neighbours and rivals" loading="lazy"></div><b>Neighbours and rivals</b><span>Every party has its own colour on the map, so you always know whose land it is.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/coins_bank_deposit-1bcb2bee.webp" width="900" height="883" alt="A party bank" loading="lazy"></div><b>A party bank</b><span>Members pay in together. Your server can add taxes and upkeep if you want them.</span></div></div>
+
+## Everything it can do
+
+Land protection, parties, towns, plots and a competition between parties. All of it is free.
+
+<div class="tiles"><div class="tile"><b>Claim on a map</b><span>Select up to 25 squares, see the price, press Claim. Also from the world map.</span></div><div class="tile"><b>Server land</b><span>Protect spawn, a town or a market for the whole server, without a party.</span></div><div class="tile"><b>Plots to buy or rent</b><span>Cut a town into plots. If the rent is not paid, the plot is free again.</span></div><div class="tile"><b>Rules for everybody</b><span>Members, allies and visitors: build, break, chests, doors, animals and more.</span></div><div class="tile"><b>Areas with own rules</b><span>A farm, a shop or an arena inside your land, each with its own table.</span></div><div class="tile"><b>Safe from explosions</b><span>A blast breaks nothing on claimed land, whoever lit it.</span></div><div class="tile"><b>Safe zones</b><span>No monsters spawn there, or they cannot hurt anybody. You decide where.</span></div><div class="tile"><b>Renown and levels</b><span>The party levels up with quests, jobs and events, and gets more land.</span></div><div class="tile"><b>Seasons and rivals</b><span>Every four weeks the best three parties win. Weekly rivals if you like.</span></div><div class="tile"><b>Bank, taxes, upkeep</b><span>Members save together. Taxes are paid by themselves, if you switch them on.</span></div><div class="tile"><b>Your party on the screen</b><span>Health, stamina and distance of each member, always in sight.</span></div><div class="tile"><b>Other mods respected</b><span>Vein mining and modded doors, chests and benches keep to the rules.</span></div></div>
+
+
 ## For players
 
 Claims keep your builds safe. Your party claims chunks of the world (32 x 32 blocks, from the ground to the sky), and on
@@ -12,7 +59,9 @@ claimed land only your party decides who may build, break, open chests and fight
 1. Stand where you want land and type **`/claims claim`**. Your first claim makes a party with your name, or found one
    first with `/claims create <name>`.
 2. **`/claims`** shows how much land you hold and may hold; **`/claims map`** shows the claims around you, and you can
-   pick chunks to claim right on it. `/claims auto` claims while you walk.
+   pick chunks to claim right on it: the arrows move the map, **-** and **+** zoom, **Back to me** returns to where you
+   stand (your own head marks you), and a key and numbered steps say what each colour means and what to do next. On
+   most servers your land does not have to touch: claim anywhere. `/claims auto` claims while you walk.
 3. Invite friends with **`/claims invite <player>`**; they answer with `/claims join`.
 
 One party is enough for every world: its land in all worlds counts together.
@@ -50,6 +99,10 @@ to see its price and rent, then `/claims plotbuy <price>`. `/claims plots` lists
 - Claim your base before you build big: on claimed land, other players only build, break or open chests where your
   rules allow it.
 - Shops, ATMs, crates and slot machines stay usable for everyone, also on claimed land.
+- **Your own items come back to you:** what you drop on protected land, or lose by dying there, you can pick up again.
+  Others cannot take it.
+- Your chests are safe from other players' crafting benches and repair benches: a bench only uses chests in land
+  where its user may open chests. Vein mining stops at your border too.
 
 ### Commands you use
 
@@ -79,7 +132,7 @@ to see its price and rent, then `/claims plotbuy <price>`. `/claims plots` lists
 | `/claims forgive` | Forgive a member's tax debt (owner or assistant) |
 | `/claims info` | Your party and its land in chat |
 | `/claims invite` | Invite a player to your party |
-| `/claims join` | Join a party that invited you or is open |
+| `/claims join` | Join the party that invited you last, or type its name after it |
 | `/claims kick` | Remove a member from your party |
 | `/claims leave` | Leave your party |
 | `/claims list` | The parties with the most land |
@@ -120,7 +173,7 @@ The same help is in game, in your language: type `/guide` and pick the page. Thi
 
 **Getting started**
 
-- /claims create <name> founds your party. Stand where you want land and type /claims claim. /claims shows how much land you hold and may hold; /claims map shows what is around you. Invite friends with /claims invite <player>.
+- Type /claims. Click the free squares you want on the map, press Claim, then press it again. Invite a friend: /claims invite Anna. See the borders around you: /claims show.
 
 **Parties and other worlds**
 
@@ -160,12 +213,9 @@ In `/guide`, admins also read:
 
 **For admins: spawn and towns**
 
+- Protect spawn: stand there and type /claims protect. A second place with its own rules, such as an arena: /claims protect Arena. A whole lobby world: /tempest, Claims, Worlds protected as a whole.
+- What visitors may do there (doors, chests, fighting): /claims town rules Protected, or /claims town rules Arena.
 - Spawn, towns and shops need no party. They are server land: no limit, no price, in any world.
-- Quickest: stand in the place and type /claims protect. For a whole lobby world: /tempest, Claims, Worlds protected as a whole.
-- 1. /claims town create Spawn makes it.
-- 2. Stand in the middle and type /claims town claim Spawn 5: that takes 5 chunks in every direction, 0 only the one you stand in.
-- 3. Go to another world and do step 2 again; the same land may be in many places.
-- 4. /claims town rules Spawn sets what visitors may do.
 - Or do it by clicking: type /claims town, give the new land a name, click chunks on the map, then Claim. /claims town list shows all server land, and /claims town delete Spawn removes one at once and frees its land.
 
 ## Commands
@@ -197,7 +247,7 @@ In `/guide`, admins also read:
 | `/claims forgive` | Everyone | Forgive a member's tax debt (owner or assistant) |
 | `/claims info` | Everyone | Your party and its land in chat |
 | `/claims invite` | Everyone | Invite a player to your party |
-| `/claims join` | Everyone | Join a party that invited you or is open |
+| `/claims join` | Everyone | Join the party that invited you last, or type its name after it |
 | `/claims kick` | Everyone | Remove a member from your party |
 | `/claims leave` | Everyone | Leave your party |
 | `/claims list` | Everyone | The parties with the most land |
@@ -239,7 +289,7 @@ Every setting is changed in game with `/tempest` and saved at once; nothing need
 
 `/tempest` → Claims. Who can change it: `tempest.admin` or `tempest.admin.claims`.
 
-Parties claim chunks (32 x 32 blocks, full height) and decide who may do what there.
+To protect your spawn: stand there and type /claims protect. Players protect their own land with /claims. Land is claimed in chunks: squares of 32 x 32 blocks, from the ground to the sky.
 
 | Setting | What it does | Values |
 |---|---|---|
@@ -277,7 +327,7 @@ Rules that keep the map tidy.
 | New land must touch the party's land | Off: players claim anywhere (a home here, a farm there). On: the first chunk in a world can be anywhere, the rest must touch it, and land given back may not split in two. | On or off |
 | Free chunks between two parties | 0 = parties may claim side by side. A party that allied another lets it come close. | 0 to 8 |
 | Add a world where nobody may claim |  | Add a world..., default |
-| Worlds where nobody may claim | World names, with commas. | Text |
+| Worlds where nobody may claim | World names, with commas; * stands for any text (arena*). Dungeons and other worlds that are deleted afterwards are never claimed by players. | Text |
 | Add a world protected as a whole |  | Add a world..., default |
 | Worlds protected as a whole | A lobby or spawn world: nobody builds or breaks anywhere there, no claiming needed. Everywhere nobody claimed follows the server land "Protected": change what visitors may do with /claims town rules Protected. Admins build there with /claims admin bypass. Needs server land (Claims areas tab). One spot instead: stand there and type /claims protect. | Text |
 | Players can claim while walking | /claims auto: every new chunk the player walks into is claimed, while the limit and money last. | On or off |
@@ -292,6 +342,7 @@ Messages, the map and creatures.
 | Borders key | "Show land borders" in the game's Settings, Controls: players bind it to a key of their own. A tap shows the borders around them for 20 seconds and whose land they stand on; held, only while it is down. Needs Hytale Update 8. | On or off |
 | Party names on the borders | When borders show (/claims show or the borders key), each party's name floats over its land nearest the player, in its colour. Needs Hytale Update 8. | On or off |
 | Parties on the world map | One marker per party, in the middle of its land. | On or off |
+| Party name in ChatHeads | Only when the ChatHeads mod runs: [Red Dragons] in front of a member's chat lines, in the party's colour. ChatHeads shows the first 16 letters. A change shows with the player's next line. | On or off |
 | Land coloured on the world map | Claimed chunks tinted in their party's colour, with a border where the land ends. Painted over the game's own map when a player opens it (M). Worlds that use another mod's map are left alone. | On or off |
 | Mark land where PvP is on | A red cross on every chunk where players can hurt each other: party land, areas and plots with PvP on. | On or off |
 | Real land on the claim page | The claim page (/claims) shows the land as on the world map, with a dot where the player stands. Each player is sent a small picture of the land around them when they open or move the page. Off: plain squares. | On or off |
@@ -300,6 +351,7 @@ Messages, the map and creatures.
 | Flags on the compass too | Off: the flags show on the map (M) only, not on the compass at the top of the screen. | On or off |
 | Map menu command starts with / | Off (the default): the game adds the / itself. Switch on only if claiming from the map says the command is unknown. | On or off |
 | Claiming asks to confirm | /claims claim outlines the chunk and its cost first; /claims confirm claims it. | On or off |
+| Players can take back their own items | What they dropped or lost by dying, also where the land lets them pick up nothing. Others still cannot take it. | On or off |
 | Creatures may change claimed land | Off: blocks broken or placed by anything that is not a player are stopped on claimed land. | On or off |
 | Explosions break claimed land | Off: blasts break nothing on claimed land, whoever lit them. They still break the wilderness and stop at the border. Players and creatures standing in the blast are still hurt as the game decides; PvP rules decide whether players hurt each other. | On or off |
 | Release land after days without a member online | 0 = never. The land of a party is released when none of its members was online for this many days. The party itself stays. | 0 to 3650 |
@@ -336,7 +388,7 @@ A daily cost for holding land, paid from the party bank (/claims deposit).
 
 | Setting | What it does | Values |
 |---|---|---|
-| Upkeep per chunk each day | 0 = off. Taken once a day from the party bank. A party that cannot pay falls to ruins: its land stays protected but it cannot claim more. It is restored the day its bank can pay again. | 0 to 1000000 |
+| Upkeep per chunk each day | 0 = free, best to start with. Tell players first: a party with an empty bank loses its land in the end. Taken once a day from the party bank. A party that cannot pay falls to ruins: its land stays protected but it cannot claim more. It is restored the day its bank can pay again. | 0 to 1000000 |
 | Days in ruins before the land is released |  | 1 to 365 |
 
 
@@ -628,7 +680,7 @@ Land admins claim for the server (a town, spawn, a market): protected like a par
 
 | Setting | What it does | Values |
 |---|---|---|
-| Server land | In /claims pick "New server land", or type /claims town create <name>, then /claims town claim <name> <radius> where you stand. Server land pays no upkeep or taxes, earns no renown, never falls to ruins and nobody joins it. Off: its land stays protected by its whole-land rules, its plots follow those rules too and rent waits. | On or off |
+| Server land | Quickest: stand there and type /claims protect. With its own name and rules: /claims protect Arena. Server land pays no upkeep or taxes, earns no renown, never falls to ruins and nobody joins it. Off: its land stays protected by its whole-land rules, its plots follow those rules too and rent waits. | On or off |
 | Plots players buy or rent | /claims town plot <plot> <radius> makes a plot where you stand; /claims town price, rent and sell set its terms. A player standing in a plot sees its terms with /claims plot and buys it with /claims plotbuy <price>. Its holder builds there like a member and nowhere else. Off: holders keep their plots but lose the rights to build in them, and rent waits. | On or off |
 | Plots one player may hold |  | 1 to 50 |
 | Price given back on leaving (%) | Of the price the holder paid. Rent paid ahead is never given back. | 0 to 100 |

@@ -2,6 +2,65 @@
 
 Names in colour, prefixes, titles, nicknames and chat styles, in chat and over heads.
 
+## Start in 3 steps
+
+1. **Get the files.** Download Tempest ColoredNames and Tempest Core. All of it is free. Put the files in the `mods` folder of your server.
+2. **Start your server** and join it.
+3. **Type `/names`.** Try a colour on your own name for free.
+
+Never done this before? [Your first server, step by step](first-server.html) shows every click.
+
+## See how it works
+
+These are the real menus. **Click a number** in a picture, or a line below it, to see what belongs together. Click a picture to make it bigger.
+
+### Be somebody. In colour.
+
+Your name in any colour, a title such as "The Brave", a nickname, or an aura around you. Everybody sees it in chat and over your head.
+
+<div class="shot"><img src="assets/guide/names_rainbow-0cd329f1.webp" width="1500" height="829" alt="Be somebody. In colour." loading="lazy"></div>
+
+1. Type /names to open the page
+2. Try a colour for free on your own name
+3. Buy it with coins, or win it
+
+### See it on your own name
+
+People buy what they have already seen on themselves. That is why trying it costs nothing.
+
+<div class="tour"><div class="shot"><img src="assets/guide/names_page-6bc3aad4.webp" width="1500" height="829" alt="See it on your own name" loading="lazy"><button class="spot" type="button" style="left:32.0%;top:22.0%" data-n="1" aria-label="Just as others see it">1</button><button class="spot" type="button" style="left:97.0%;top:22.0%" data-n="2" aria-label="Common to Legendary">2</button><button class="spot" type="button" style="left:3.0%;top:79.0%" data-n="3" aria-label="Buy with in-game coins">3</button><button class="spot" type="button" style="left:30.0%;top:95.5%" data-n="4" aria-label="Give one away">4</button></div><ol><li data-n="1"><b>Just as others see it</b> Your own head, your name and two lines of chat. Nothing to imagine.</li><li data-n="2"><b>Common to Legendary</b> Each card shows how rare it is and what it costs. Owners set all prices in game.</li><li data-n="3"><b>Buy with in-game coins</b> One click and it is yours. You can also win it in crates, quests, events or the battle pass.</li><li data-n="4"><b>Give one away</b> Type the name of a friend and pay. Their name changes at once, and they read who it was.</li></ol></div>
+
+### More than a colour
+
+Something to be proud of, and something to spend coins on when you already have everything.
+
+<div class="pcards big"><div class="pcard"><div class="shot"><img src="assets/guide/names_rainbow-206c5e2a.webp" width="900" height="900" alt="Over your head" loading="lazy"></div><b>Over your head</b><span>Everyone who meets you sees your name in colour, with your title on a line of its own.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/names_titles-4c4b6d6b.webp" width="900" height="848" alt="Titles" loading="lazy"></div><b>Titles</b><span>The Brave, Explorer, Dragonslayer, or your own words if the server allows it.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/names_auras-dea4eb16.webp" width="900" height="848" alt="Auras (Pro)" loading="lazy"></div><b>Auras (Pro)</b><span>Sparkles, stars, hearts or a glow float around you, in the colour of your name.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/names_custom-9d538468.webp" width="900" height="1018" alt="Any colour you like" loading="lazy"></div><b>Any colour you like</b><span>Pick your own colour. If it is too dark to read, the page tells you.</span></div></div>
+
+### A title that says who you are
+
+A title tells others what you did or who you are, before you say a word.
+
+<div class="tour"><div class="shot"><img src="assets/guide/names_titles-7652ed23.webp" width="1500" height="829" alt="A title that says who you are" loading="lazy"><button class="spot" type="button" style="left:30.0%;top:15.0%" data-n="1" aria-label="On its own line">1</button><button class="spot" type="button" style="left:97.0%;top:20.0%" data-n="2" aria-label="Ready to use">2</button></div><ol><li data-n="1"><b>On its own line</b> The title has its own place over your head, so your name stays easy to read.</li><li data-n="2"><b>Ready to use</b> Several titles are there from the start. Owners add more, with a price or a rank.</li><li data-n="3"><b>Or write your own</b> If you allow it, players type their own title. Blocked words are refused.</li><li data-n="4"><b>Prefixes and nicknames too</b> [VIP] in front of your name, or a nickname. Nobody can take the name of another player.</li></ol></div>
+
+## Everything it can do
+
+Something that every player wants, and a good use for all the coins they earn.
+
+<div class="tiles"><div class="tile"><b>Colours</b><span>11 from the game to begin with, and as many as you like to add.</span></div><div class="tile"><b>In chat and over the head</b><span>Everybody sees it. Over the head it needs Hytale Update 8.</span></div><div class="tile"><b>Prefixes</b><span>For example [VIP], in eight kinds of frame.</span></div><div class="tile"><b>Titles</b><span>"Steve, The Brave", on a line of its own.</span></div><div class="tile"><b>Nicknames</b><span>With a ~ in front, and never the name of another player.</span></div><div class="tile"><b>Try it for free</b><span>Wear a colour for 60 seconds before you buy it.</span></div><div class="tile"><b>Gifts</b><span>Buy one for a friend, and their name changes at once.</span></div><div class="tile"><b>Four ways to get one</b><span>Free, with a rank, with coins, or as a reward.</span></div><div class="tile"><b>Prizes in other plugins</b><span>Win them in crates, quests, events and the battle pass.</span></div><div class="tile"><b>Always easy to read</b><span>Colours that are too dark are refused, and so are blocked words.</span></div><div class="tile"><b>You have the last word</b><span>Block a player, reset a name or take a colour back.</span></div><div class="tile"><b>Pro: names that move</b><span>Colour fades, a rainbow, auras, and things you can only earn.</span></div></div>
+
+## Free and Pro
+
+The free edition has no limits. Pro makes names move. You never have to buy it.
+
+| | Free | Pro |
+|---|---|---|
+| **Colours** | Any number of colours, and a colour picker | **Fades and the rainbow**, moving over the head |
+| **Prefixes** | Prefixes, titles, and players' own | **Moving prefixes and titles**: fade or rainbow |
+| **Auras** | – | **Sparkles, stars, hearts, glow** |
+| **Earned** | Free, by rank, bought or given | **Earned by playing**, with progress on the card |
+| **Events** | – | **LIMITED items**, sold only between two dates |
+
+
 ## For players
 
 Make your name stand out: a colour for your name in chat and over your head, and on many servers also prefixes like
@@ -213,6 +272,7 @@ The lines when a player joins or leaves a world.
 | Setting | What it does | Values |
 |---|---|---|
 | Join and leave lines in the player's look | [VIP] ~Stormy · The Brave has joined Default: their prefix, colour, nickname and title. Off: the game's own line. | On or off |
+| Fit in with ChatHeads | Only when the ChatHeads mod runs: it writes the join and leave lines, and its rank stays in front of coloured names in chat. ChatHeads shows its own join and leave lines, so ours would be a second one. A player who wears a prefix from /names shows that one instead of the ChatHeads rank. The rank's own text colour does not show on lines with a name colour. | On or off |
 
 #### Pro edition
 

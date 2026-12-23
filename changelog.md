@@ -2,6 +2,326 @@
 
 Every release of the Tempest plugins, newest first.
 
+## 2026-12-23
+
+### Core 1.18.1
+
+- **Update Tempest Core first.** From now on every Tempest plugin needs the newest Core. With an older one the server does not start and says "UPDATE TEMPEST CORE" and what to do. Your world, coins and settings are safe.
+- **Tempest Connect (`/tempest connect`): every mod on your server, what Tempest does with it, and each of its items with a switch for the shop, a crate, a server order and a quest.** One click puts it in at a safe price, one takes it out. Admins read one line when a new mod is found. Both can be switched off.
+- Tempest Connect remembers: an item you switch off and on again has the same price, chance and order as before, not the suggested ones.
+- The start page adds everything that is safe of all mods at once: look at the list first, leave out what you do not want, and one Undo takes it all back. Undo goes back step by step through all you did.
+- Click an item for its price, its chance in the crate, its order and its quest, and change them right there. Find items by name, by type or by what an update brought.
+- Don't allow an item or a whole mod, and Tempest never offers it: it goes out of the shop, crates, server orders and quests, and comes last in every list to pick from.
+- When any mod takes a world down, `/tempest connect` and the doctor say which one it was, until it is updated.
+- The hub, projects, stalls and claimed land are now also kept from buckets, hammers, hoes, sickles, flamethrowers and capture crates, and a protected barrel can no longer be carried off.
+- Slot machine winnings lying on the ground are never lost after a restart.
+- Reloading Tempest Core while slot machine winnings lie on the ground no longer freezes the world.
+- Reloading a plugin can no longer freeze a server that also runs a vein mining mod.
+- With leveling mods (Endless Leveling, RPG Leveling, elite mobs), an ordinary mob no longer pays like a boss: job pay and mob coins go by the health its kind has, and its level keeps its own bonus. Summoned creatures pay and count for nothing.
+- With Lucky Mining and any mod like it, ore it grows still drops but pays no coins, XP or quest progress, and it no longer changes blocks in land the player may not break. Three switches in /tempest, General.
+- What Tempest refuses stays refused, also when another protection mod answers "allowed" after it.
+- Items from your other mods come first wherever you pick an item, in every Tempest plugin. Type the mod's name to find them all (switch in /tempest, Custom items).
+- Fixed: an explosion could break a protected hub, a project under construction or a player's stall.
+- Fixed: with a vein mining mod, players could take blocks of the hub, a project or a stall. A vein that would reach one, or someone's land, is refused before it starts (switch in /tempest, General).
+- Land claimed in Simple Claims or QuestLines Claims counts for every Tempest plugin, also next to Tempest Claims: supply drops stay off it, and stalls and job pay follow its rules. A switch for each mod in /tempest, General.
+- `/tempest doctor` names other mods known to break a server or clash with Tempest, and mods made for another Hytale version.
+- Slot winnings kept for the winner can no longer be taken with Pickable Loot.
+- `/guide`, which opens for new players, starts with a welcome page on servers without Tempest Economy: what the server has, a sentence each, and buttons that open it.
+- Fixed an item dupe: a coin or item left lying at an ATM, shop counter, slot machine or daily reward could merge with the ones thrown only for show and become more. The same way someone could take another player's slot winnings.
+- Fixed: a mod built for another version that listens to Tempest could stop all job pay (and other timers) until the next restart.
+- Fixed: when another mod cleared a player's HUD (a minimap switched off), the board, money counter and party frames kept sending to it, which could disconnect the player. They now stop, and come back by themselves.
+- Simple Claims: its allies, permissions and public settings count in Tempest, and one failed answer no longer opens all its land to Tempest's plugins.
+- Fishing mods are heard again after a `/plugin reload` of them.
+- Admins are told when plugins that need money (Jobs, Shop, Quests...) run without any money plugin: one line when they join, once after each server start. Off in `/tempest`, General.
+- The money counter's help page only shows when the server has money.
+- Other mods' ores, trees and crops are known by what they are, whatever the mod calls them: a mod's iron ore counts as iron ore in jobs, quests, events and ore coins. Nothing to set up; off in `/tempest`, Custom items.
+- `/tempest mods` lists every mod that adds items, and which ores, trees and crops Tempest found in it.
+- New admins are told where to begin: a line after joining, a first page of their own in `/guide`, and "Start here" at the top of `/tempest`. The setup wizard ends with a list of what to do now, step by step.
+- `/tempest hub place` first says where it builds and what gets lost, and builds only when you type it again. All its messages are in 8 languages.
+- The doctor says what to do about a mod that can harm your server. `/tempest` says why a switch cannot be turned on, and the message about new versions says how to update.
+
+### Shop 1.9.7
+
+- Tempest Connect adds another mod's items at safe prices, with undo. An item without a price waits in the shop, unseen by players, until you set one.
+- **Needs the newest Tempest Core (free): update Core first.** With an older Core the server does not start and says how to update it. Your world and data are safe.
+- An item switched off and on again in Tempest Connect comes back at the same place, in the same category and with everything you set on it.
+- The shop editor shows the prices you set, and says so when you yourself would pay less because of your rank, a deal or an event. Players see in the shop what their rank takes off.
+- Much-repaired items count as worn in the shop and at stalls.
+- Daily deals and limits count for each shop line on its own. The shop asks again when a price rose while you were looking.
+- Faster joining for stall owners with a full mailbox. Stalls no longer close when rent is due during a Coins reload.
+- Add items has a "From your mods" list that shows everything one mod adds.
+- The editor suggests prices from what an item's parts cost on your server. They never let players earn more by buying, crafting and selling than they already could, and are only used when you click.
+- Fixed: a player's stall could be copied with a vein mining mod, with an explosion, or by placing it where another plugin refuses it.
+- A reforged item that gained experience still sells back to its shop line, as `/tempest`, Custom items promises.
+- The shop tells the owner what is missing: a stall to shop at, the first items, or a money plugin. Players with coins only in their bag read how to put them in the wallet.
+- `/stall buy farmer`, `/stall district add Market 20` and `/stall find iron bar` work as written. Nobody pays for a stall while there is no place to put one.
+
+### Claims 1.9.3
+
+- Trust ends when a player joins or leaves the party, and it can be taken back while they are offline.
+- **Your own items always come back to you:** what you drop on protected land, or lose by dying there, you can pick up again. Others still cannot take it. Switch: `/tempest`, Claims.
+- An item lying on protected land no longer fills your chat with the same line: you read once that it is not yours, and where an admin changes that.
+- **Protect where I stand** in `/claims` is only there for server land such as Spawn, no longer beside your own party's land. With a server land picked, it makes that one bigger.
+- **Protect where I stand** marks on the map exactly which squares it will protect before you click again, and says at once when you stand on someone else's land or nothing there is free.
+- **Needs the newest Tempest Core (free): update Core first.** With an older Core the server does not start and says how to update it. Your world and data are safe.
+- An assistant suspended for unpaid tax no longer leads, and nobody lets themselves off.
+- A party's linked bank is unlinked when its owner gives the bank to someone else.
+- Players can no longer pay for land in dungeons and other worlds that are deleted afterwards. `*` in the world lists stands for any text (`arena*`).
+- With "Claims has the final say", loot chests of other mods stay closed while someone has them open.
+- Renown seasons keep following the Pass after it is reloaded.
+- The party work tax keeps working after Jobs is reloaded.
+- Players can no longer claim over someone's land in Simple Claims or QuestLines Claims.
+- The party work tax only counts what Tempest Jobs really paid.
+- Fixed: with "final say" on, a block mined with a vein mining mod could drop twice.
+- Chests of other parties stay locked for benches however far a mod lets benches look.
+- **Protect your spawn with one button:** "Protect where I stand" in `/claims`, or `/claims protect`. `/claims protect Arena` makes a second place with its own rules.
+- Who may not build somewhere reads why and what to do: an admin on protected land, a visitor, or a member whose party's rules say no.
+- `/claims join` takes your newest invitation, and party names with a space work. A party that cannot pay for its land is told when a member joins.
+
+## 2026-12-23
+
+### Core 1.18.0
+
+- **Update Tempest Core first.** From now on every Tempest plugin needs the newest Core. With an older one the server does not start and says "UPDATE TEMPEST CORE" and what to do. Your world, coins and settings are safe.
+- **Tempest Connect (`/tempest connect`): every mod on your server, what Tempest does with it, and each of its items with a switch for the shop, a crate, a server order and a quest.** One click puts it in at a safe price, one takes it out. Admins read one line when a new mod is found. Both can be switched off.
+- The start page adds everything that is safe of all mods at once: look at the list first, leave out what you do not want, and one Undo takes it all back. Undo goes back step by step through all you did.
+- Click an item for its price, its chance in the crate, its order and its quest, and change them right there. Find items by name, by type or by what an update brought.
+- Don't allow an item or a whole mod, and Tempest never offers it: it goes out of the shop, crates, server orders and quests, and comes last in every list to pick from.
+- When any mod takes a world down, `/tempest connect` and the doctor say which one it was, until it is updated.
+- The hub, projects, stalls and claimed land are now also kept from buckets, hammers, hoes, sickles, flamethrowers and capture crates, and a protected barrel can no longer be carried off.
+- Slot machine winnings lying on the ground are never lost after a restart.
+- Reloading Tempest Core while slot machine winnings lie on the ground no longer freezes the world.
+- Reloading a plugin can no longer freeze a server that also runs a vein mining mod.
+- With leveling mods (Endless Leveling, RPG Leveling, elite mobs), an ordinary mob no longer pays like a boss: job pay and mob coins go by the health its kind has, and its level keeps its own bonus. Summoned creatures pay and count for nothing.
+- With Lucky Mining and any mod like it, ore it grows still drops but pays no coins, XP or quest progress, and it no longer changes blocks in land the player may not break. Three switches in /tempest, General.
+- What Tempest refuses stays refused, also when another protection mod answers "allowed" after it.
+- Items from your other mods come first wherever you pick an item, in every Tempest plugin. Type the mod's name to find them all (switch in /tempest, Custom items).
+- Fixed: an explosion could break a protected hub, a project under construction or a player's stall.
+- Fixed: with a vein mining mod, players could take blocks of the hub, a project or a stall. A vein that would reach one, or someone's land, is refused before it starts (switch in /tempest, General).
+- Land claimed in Simple Claims or QuestLines Claims counts for every Tempest plugin, also next to Tempest Claims: supply drops stay off it, and stalls and job pay follow its rules. A switch for each mod in /tempest, General.
+- `/tempest doctor` names other mods known to break a server or clash with Tempest, and mods made for another Hytale version.
+- Slot winnings kept for the winner can no longer be taken with Pickable Loot.
+- `/guide`, which opens for new players, starts with a welcome page on servers without Tempest Economy: what the server has, a sentence each, and buttons that open it.
+- Fixed an item dupe: a coin or item left lying at an ATM, shop counter, slot machine or daily reward could merge with the ones thrown only for show and become more. The same way someone could take another player's slot winnings.
+- Fixed: a mod built for another version that listens to Tempest could stop all job pay (and other timers) until the next restart.
+- Fixed: when another mod cleared a player's HUD (a minimap switched off), the board, money counter and party frames kept sending to it, which could disconnect the player. They now stop, and come back by themselves.
+- Simple Claims: its allies, permissions and public settings count in Tempest, and one failed answer no longer opens all its land to Tempest's plugins.
+- Fishing mods are heard again after a `/plugin reload` of them.
+- Admins are told when plugins that need money (Jobs, Shop, Quests...) run without any money plugin: one line when they join, once after each server start. Off in `/tempest`, General.
+- The money counter's help page only shows when the server has money.
+- Other mods' ores, trees and crops are known by what they are, whatever the mod calls them: a mod's iron ore counts as iron ore in jobs, quests, events and ore coins. Nothing to set up; off in `/tempest`, Custom items.
+- `/tempest mods` lists every mod that adds items, and which ores, trees and crops Tempest found in it.
+- New admins are told where to begin: a line after joining, a first page of their own in `/guide`, and "Start here" at the top of `/tempest`. The setup wizard ends with a list of what to do now, step by step.
+- `/tempest hub place` first says where it builds and what gets lost, and builds only when you type it again. All its messages are in 8 languages.
+- The doctor says what to do about a mod that can harm your server. `/tempest` says why a switch cannot be turned on, and the message about new versions says how to update.
+
+### Holograms 1.6.4
+
+- Waiting times of hologram clicks survive a restart.
+- Coloured text and pictures no longer turn black for a moment when many mods are installed.
+- **Needs the newest Tempest Core (free): update Core first.** With an older Core the server does not start and says how to update it. Your world and data are safe.
+- Clickable and rank-only holograms work correctly with several worlds.
+- `/holo` opens the menu.
+
+### Coins 2.10.2
+
+- A server crash right after spending or banking coins no longer mixes up money and items.
+- **Needs the newest Tempest Core (free): update Core first.** With an older Core the server does not start and says how to update it. Your world and data are safe.
+- Ore coins: the first block of a vein (vein mining mods) pays too, once, and a refused break pays nothing.
+- Other mods' ores drop the coins of their kind: a mod's iron ore as iron ore.
+- Fixed: a block from another mod with its own ore coin entry could be placed and mined again for coins without end.
+- The setup wizard says how to place a cash machine.
+
+### Lottery 1.1.7
+
+- If the winner cannot be paid, tickets and pot stay for the next drawing.
+- **Needs the newest Tempest Core (free): update Core first.** With an older Core the server does not start and says how to update it. Your world and data are safe.
+- Who wins while away is told at the next join. `/lottery` explains how to win and how to buy tickets.
+
+### SlotMachine 1.5.1
+
+- A win is paid into your wallet if you leave while the reels turn. A token spin always uses its token.
+- **Needs the newest Tempest Core (free): update Core first.** With an older Core the server does not start and says how to update it. Your world and data are safe.
+- Players see the real chances: how often a spin wins, the jackpot's chance, and how much comes back over many spins, where they choose their bet and in `/guide`.
+- The machine is easy to find in the creative inventory, and says so when the server has no money plugin.
+
+### Shop 1.9.6
+
+- Tempest Connect adds another mod's items at safe prices, with undo. An item without a price waits in the shop, unseen by players, until you set one.
+- **Needs the newest Tempest Core (free): update Core first.** With an older Core the server does not start and says how to update it. Your world and data are safe.
+- The shop editor shows the prices you set, and says so when you yourself would pay less because of your rank, a deal or an event. Players see in the shop what their rank takes off.
+- Much-repaired items count as worn in the shop and at stalls.
+- Daily deals and limits count for each shop line on its own. The shop asks again when a price rose while you were looking.
+- Faster joining for stall owners with a full mailbox. Stalls no longer close when rent is due during a Coins reload.
+- Add items has a "From your mods" list that shows everything one mod adds.
+- The editor suggests prices from what an item's parts cost on your server. They never let players earn more by buying, crafting and selling than they already could, and are only used when you click.
+- Fixed: a player's stall could be copied with a vein mining mod, with an explosion, or by placing it where another plugin refuses it.
+- A reforged item that gained experience still sells back to its shop line, as `/tempest`, Custom items promises.
+- The shop tells the owner what is missing: a stall to shop at, the first items, or a money plugin. Players with coins only in their bag read how to put them in the wallet.
+- `/stall buy farmer`, `/stall district add Market 20` and `/stall find iron bar` work as written. Nobody pays for a stall while there is no place to put one.
+
+### Quests 1.10.1
+
+- Tempest Connect makes gather and craft quests for another mod's items, hidden from players until you show them.
+- **Needs the newest Tempest Core (free): update Core first.** With an older Core the server does not start and says how to update it. Your world and data are safe.
+- Crafting at a bench counts what was really made. Trades between players no longer fill coin quests, and broken blocks no longer count for server quests.
+- Daily and weekly quests pay once across a network.
+- With a vein mining mod, the first block of a vein counts too, once. A block another plugin refuses does not count.
+- Goals such as "mine 30 ores" count other mods' ores, trees and crops too.
+- Quests that need a plugin you do not have are hidden from players until you install it, and the admin list says which one.
+
+### Crates 1.9.5
+
+- Tempest Connect makes a crate for each mod out of its items, rarer by quality, hidden from players until you show it. Its price follows its prizes, so opening it never earns money.
+- **Needs the newest Tempest Core (free): update Core first.** With an older Core the server does not start and says how to update it. Your world and data are safe.
+- Leaving or changing worlds while a crate is open no longer loses the prize or blocks your next crate.
+- With AFK Experience: its film no longer starts over a spinning crate.
+- The game says how to put a crate at your spawn and how to give keys. New example: the Silver Key Crate, so silver keys open something. `/cratekey` warns when no crate takes that key.
+
+### Coinflip 1.1.2
+
+- **Needs the newest Tempest Core (free): update Core first.** With an older Core the server does not start and says how to update it. Your world and data are safe.
+- Plain words instead of codes: a fair coin, 50% each. How to check it is in `/guide`.
+
+### Pass 1.6.3
+
+- A tier that cannot be given is paid back.
+- **Needs the newest Tempest Core (free): update Core first.** With an older Core the server does not start and says how to update it. Your world and data are safe.
+- A new server starts with an example season, and adding tiers starts the season that day. Before, the days ran out while the pass was still empty.
+- Admins are told when a season is over and nobody earns XP. Players read how premium is given when it is not for sale.
+
+### Events 1.7.2
+
+- Only money earned from the server counts for earn-money goals.
+- **Needs the newest Tempest Core (free): update Core first.** With an older Core the server does not start and says how to update it. Your world and data are safe.
+- With a vein mining mod, the first block of a vein counts too, once.
+- Ore events count other mods' ores too.
+- `/events drop` no longer sends an empty crate: it says which prize to set first.
+
+### Contracts 1.6.3
+
+- Tempest Connect makes weekly server orders for another mod's items, never above the safe price.
+- **Needs the newest Tempest Core (free): update Core first.** With an older Core the server does not start and says how to update it. Your world and data are safe.
+- Contract and market money is never lost when the economy is away: it is paid later, or waits in /mail.
+- Contracts ask for plain items only, and much-repaired items count as worn.
+- Fixed: selling some of a stack of enchanted items on the market listed the whole stack (an item dupe).
+- Fixed: two items that differ only in experience no longer come out as copies of the first; each buyer gets the item from the listing they paid for.
+- An empty board tells the admin how to add the first order, the setup wizard adds two safe daily orders, and `/guide` has a button that opens the board.
+
+### Projects 1.6.4
+
+- Projects only take items that are like new. Refunds are safe if the server crashes, and plots waiting to be cleared are always protected.
+- **Needs the newest Tempest Core (free): update Core first.** With an older Core the server does not start and says how to update it. Your world and data are safe.
+- With AFK Experience: its film no longer starts while you place a building from above.
+- Enchanted and reforged items are never used up as plain building material.
+- The place page explains how to pick a building, and says at once, not at the end, when a building is too big or another project has to be finished first.
+
+### Town 1.5.2
+
+- **Needs the newest Tempest Core (free): update Core first.** With an older Core the server does not start and says how to update it. Your world and data are safe.
+- The manage page explains what an unlock is, and that you can leave everything as it is.
+
+### Jobs 1.6.2
+
+- **Job pay could get stuck for everyone, often until a restart, and the server could hang while stopping, with several players working. Fixed.**
+- **Needs the newest Tempest Core (free): update Core first.** With an older Core the server does not start and says how to update it. Your world and data are safe.
+- Crafting at a bench counts what was really made, farmers are paid when the crop is really picked, and the Builder is paid once for each spot.
+- Work orders, weekly prizes and level rewards come once, also after a clock change or on a network.
+- Switching from AdvancedJobs? `/jobs import AdvancedJobs` shows what would come over; add `confirm` to copy the levels. A backup is made first, and no coins are paid.
+- With EineNT's VeinMining, good miners and woodcutters can get larger veins (off at first).
+- Other mods can add pay for their own blocks and hear payments and level-ups. The XP they may give a player an hour has a limit (20,000 at first).
+- A break that another plugin refuses no longer pays.
+- Fixed (Pro): Vein miner and Tree feller paid for the extra blocks but dropped no ore and no logs. Now they drop what mining them by hand does.
+- Fixed (Pro): next to a vein mining mod, the same blocks could be paid more than once.
+- New players get their first job by working: the first tree they cut, ore they mine or crop they harvest makes them a Woodcutter, Miner or Farmer, and it already pays. Before, work paid nothing until they found `/jobs`. Only for players who never had a job; which jobs, and on/off, in `/tempest`, Jobs.
+- Players are told once which job pays for the work they are doing, when they do not hold it. On/off in `/tempest`, Jobs.
+- `/guide` has a button that opens the jobs page.
+- Other mods' ores, trees and ripe crops pay without setting anything up.
+- Without a money plugin the jobs page says that jobs give levels only, and no longer counts money nobody got.
+- The crew page says what it needs: why the working time starts again, what the daily gift gives, and when a bigger crate or more stamina would not help yet, before you pay.
+- A player who reached the most job money for this hour is told so, and when pay goes on. The Crew button is called "Hire workers". `/jobs rush miner` works as written.
+
+### Trade 1.3.3
+
+- Enchanted items have a purple mark in the trade window, and the tooltip of every item says what it has.
+- **Needs the newest Tempest Core (free): update Core first.** With an older Core the server does not start and says how to update it. Your world and data are safe.
+- Much-repaired items show how worn they are.
+- Both players read how close they must stand before the trade starts.
+
+### Claims 1.9.2
+
+- Trust ends when a player joins or leaves the party, and it can be taken back while they are offline.
+- **Needs the newest Tempest Core (free): update Core first.** With an older Core the server does not start and says how to update it. Your world and data are safe.
+- An assistant suspended for unpaid tax no longer leads, and nobody lets themselves off.
+- A party's linked bank is unlinked when its owner gives the bank to someone else.
+- Players can no longer pay for land in dungeons and other worlds that are deleted afterwards. `*` in the world lists stands for any text (`arena*`).
+- With "Claims has the final say", loot chests of other mods stay closed while someone has them open.
+- Renown seasons keep following the Pass after it is reloaded.
+- The party work tax keeps working after Jobs is reloaded.
+- Players can no longer claim over someone's land in Simple Claims or QuestLines Claims.
+- The party work tax only counts what Tempest Jobs really paid.
+- Fixed: with "final say" on, a block mined with a vein mining mod could drop twice.
+- Chests of other parties stay locked for benches however far a mod lets benches look.
+- **Protect your spawn with one button:** "Protect where I stand" in `/claims`, or `/claims protect`. `/claims protect Arena` makes a second place with its own rules.
+- Who may not build somewhere reads why and what to do: an admin on protected land, a visitor, or a member whose party's rules say no.
+- `/claims join` takes your newest invitation, and party names with a space work. A party that cannot pay for its land is told when a member joins.
+
+### ColoredNames 1.1.1
+
+- With ChatHeads: no double join lines, and ranks stay visible next to job titles and name colours.
+- **Needs the newest Tempest Core (free): update Core first.** With an older Core the server does not start and says how to update it. Your world and data are safe.
+- Play-time unlocks no longer count AFK minutes (switch in /tempest).
+
+## 2026-12-22
+
+### Core 1.17.3
+
+- Fixed: enchanted items sent by mail (a stall's returns with a full inventory, rewards) arrived without their enchantments.
+- Fixed: `/plugin reload` of two plugins right after each other could, rarely, freeze the whole server.
+- Fixed: an error in the log when Core was reloaded while players were online (#279).
+- /tempest tabs with several item lists open quicker: a hidden list is sent only when it shows.
+- Usage numbers: a single-player world now reports with one random id for the computer, so every new world no longer counts as a new server, and says that it is single-player (/tempest stats shows the report; the privacy page lists it).
+- Fixed: after /plugin reload with a fishing mod, the log could show "Could not listen to FishingCatchEvent".
+
+### Coins 2.10.1
+
+- The wallet (and every ATM) has a **My vault** button. New vault settings: players may buy rows (on/off), only at an ATM, and a permission to use the vault. Ranks can get more free rows with `coins.vault.rows.N` (for example `coins.vault.rows.5`).
+- **Item vault**: `/vault` opens a chest only you can open, anywhere. It starts with 3 rows (27 slots); `/vault upgrade` buys one more row for coins, each a bit dearer than the last (a money sink), up to 6 rows. Items keep their enchantments and wear, and the vault is saved the moment anything goes in or out. Admins set the free and most rows, the prices and items kept out in `/tempest` -> Item Vault, or turn it off. Items of other mods keep all their data, also when the mod is removed for a while.
+- `/guide` has an Item vault page: your vault's size, the next row's price, what it keeps and how Put All works, with a button that opens it.
+
+### Lottery 1.1.6
+
+- Fixed: `/plugin reload` of Lottery, and stopping the server, waited five seconds each time.
+
+### Contracts 1.6.2
+
+- Fixed: the daily limit on PvP rewards, and the wait before the same two players count again, started again after a server restart.
+
+### Jobs 1.6.1
+
+- New crew settings: a permission to use the crew, and how many seconds the second click of a purchase may wait. Pro: ranks can get more workers with `jobs.crew.workers.N` (for example `jobs.crew.workers.3`, up to 20).
+- New on the crew page: a daily gift (a boost for the whole crew, coins, and a rare find on day 7) and rare finds for every job. All of it can be changed or switched off in /tempest, Jobs crew and Jobs crew items.
+- A running boost (gift, pep talk, golden moment) shows big on the page: how many times faster, the time left and what it adds an hour.
+- `/guide` has a page for the crew: how long a worker works, collecting and selling, upgrades, the daily gift, pep talks, golden moments and rare finds, with a button that opens the crew. It only lists what the server has on.
+- The crew page's tooltips stay open: the page no longer sends them again every second.
+- Paid upgrades (Level up, Stamina, Bigger crate) ask for a second click: the button turns green with "Click again" and the line above says what it buys and for how much, so nobody pays by mistake (on/off in `/tempest`, Jobs crew).
+- The crew page says how long a worker really keeps working and why it stops ("until the crate is full" or "then it rests"), shows how full the crate is, and every button explains itself when you point at it (what the next level, hour of Stamina or bigger crate brings).
+- Daily gift: one a day, seven days shown ahead. A missed day takes nothing away (admins can change that).
+- Rare finds: players see every chance, and a find is sure after 20 hours of work without one.
+- Fixed: Collect lost everything above 1,000 of one item in a worker's crate.
+- Fixed: a crate sold partway because of the daily coin limit kept the items it was paid for.
+- Fixed: a crash right after collecting or selling a crate could bring the crate back (#402).
+- Fixed: the daily limit of coins from the crew started again after a server restart.
+- Fixed: a crash right after hiring or upgrading a worker could take the coins and lose the upgrade.
+- The crew page shows what the next worker level brings.
+- Players no longer read about the free edition on the crew page; only admins do.
+- Dismissing a worker keeps it when its crate cannot be handed over because the mailbox is full.
+- The /tempest Jobs crew items tab opens quickly: it shows one job at a time, picked at the top.
+
+### Claims 1.9.1
+
+- When nobody may claim in a world, admins now read which /tempest lists to check.
+
 ## 2026-12-18
 
 ### Core 1.17.2

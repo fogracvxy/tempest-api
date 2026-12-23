@@ -1,5 +1,52 @@
 # Coinflip
 
+## Start in 3 steps
+
+1. **Get the files.** Download Tempest Coinflip, Tempest Core and Tempest Economy (or your own money plugin). All of it is free. Put the files in the `mods` folder of your server.
+2. **Start your server** and join it.
+3. **Type `/coinflip`.** Make the first room and wait for somebody to join.
+
+Never done this before? [Your first server, step by step](first-server.html) shows every click.
+
+## See how it works
+
+These are the real menus. **Click a number** in a picture, or a line below it, to see what belongs together. Click a picture to make it bigger.
+
+### Heads or tails?
+
+Two players, one coin. One of you makes a room and picks a side, the other joins, and the coin spins on both screens. The winner gets all the coins.
+
+<div class="shot"><img src="assets/guide/coinflip_result-3ae3597b.webp" width="1500" height="1034" alt="Heads or tails?" loading="lazy"></div>
+
+1. Type /coinflip
+2. Make a room, or join an open one
+3. Watch the coin and see who wins
+
+### Three steps, three seconds
+
+Everybody knows this game, so there is nothing to explain to your players.
+
+<div class="pcards"><div class="pcard"><div class="shot"><img src="assets/guide/coinflip_create-0af6eb7e.webp" width="900" height="851" alt="Make a room" loading="lazy"></div><b>1. Make a room</b><span>Choose how many coins you play for, and pick Heads or Tails.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/coinflip_flip-973a5507.webp" width="900" height="1070" alt="Someone joins" loading="lazy"></div><b>2. Someone joins</b><span>The coin spins for about three seconds, on both screens at the same time.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/coinflip_result-3b0fd154.webp" width="900" height="859" alt="The winner lights up" loading="lazy"></div><b>3. The winner lights up</b><span>The coins are paid right away. One click plays again for the same amount.</span></div></div>
+
+### Every open room in one list
+
+This page opens with /coinflip. You see at once who is waiting for somebody to play with.
+
+<div class="tour"><div class="shot"><img src="assets/guide/coinflip_rooms-dc67e2f7.webp" width="1500" height="1034" alt="Every open room in one list" loading="lazy"><button class="spot" type="button" style="left:97.0%;top:32.0%" data-n="1" aria-label="Join with one click">1</button><button class="spot" type="button" style="left:3.0%;top:72.0%" data-n="2" aria-label="The last flips">2</button></div><ol><li data-n="1"><b>Join with one click</b> You see who made the room, how many coins it is about, and which side is yours.</li><li data-n="2"><b>The last flips</b> See who won against whom, and for how much.</li><li data-n="3"><b>Your coins are safe</b> The server keeps them until somebody joins. After a crash or restart you get them back.</li><li data-n="4"><b>You can check it</b> Each flip is fixed before anyone joins and can be checked afterwards. /guide shows how.</li></ol></div>
+
+### Make a room in seconds
+
+Everything is on one page, and you read what can happen before you press the button.
+
+<div class="tour"><div class="shot"><img src="assets/guide/coinflip_create-2d099c8d.webp" width="1500" height="1034" alt="Make a room in seconds" loading="lazy"><button class="spot" type="button" style="left:97.0%;top:30.0%" data-n="1" aria-label="Any amount">1</button><button class="spot" type="button" style="left:97.0%;top:46.0%" data-n="2" aria-label="Heads or tails">2</button><button class="spot" type="button" style="left:3.0%;top:68.0%" data-n="3" aria-label="No surprises">3</button></div><ol><li data-n="1"><b>Any amount</b> Type a number, or press Min, Half, Double or Max.</li><li data-n="2"><b>Heads or tails</b> Click the side you believe in. Both sides win exactly as often.</li><li data-n="3"><b>No surprises</b> One sentence tells you what you put in and what you get if you win.</li><li data-n="4"><b>A daily limit</b> Owners can set how much a player may bet in a day, so nobody loses too much.</li></ol></div>
+
+## Everything it can do
+
+The simplest game there is, made so that nobody has to trust anybody.
+
+<div class="tiles"><div class="tile"><b>Rooms</b><span>See who is waiting, for how much, and which side is left.</span></div><div class="tile"><b>Join with one click</b><span>Then the coin spins on both screens, for about three seconds.</span></div><div class="tile"><b>Watch others</b><span>You can also just look at a flip of two other players.</span></div><div class="tile"><b>Each flip can be checked</b><span>It is fixed before somebody joins, and anybody can check it.</span></div><div class="tile"><b>Your coins are safe</b><span>The server keeps them. You get them back if nobody joins.</span></div><div class="tile"><b>Nothing is lost</b><span>After a restart or a crash the coins come back or are paid out.</span></div><div class="tile"><b>Play again</b><span>One click makes the next room with the same amount.</span></div><div class="tile"><b>Your numbers</b><span>Wins, losses and profit, and your last flips.</span></div><div class="tile"><b>A top list</b><span>Who has won the most on your server?</span></div><div class="tile"><b>Limits</b><span>The smallest and the largest amount, and one daily limit for all games.</span></div><div class="tile"><b>No fee</b><span>It costs nothing, but you can set a fee if you want one.</span></div><div class="tile"><b>Play money only</b><span>You cannot buy or cash out anything.</span></div></div>
+
+
 ## For players
 
 Coinflip is heads or tails against another player: both put in the same stake, the coin flips, and the winner takes
@@ -89,7 +136,7 @@ Every setting is changed in game with `/tempest` and saved at once; nothing need
 
 `/tempest` → Coinflip. Who can change it: `tempest.admin` or `tempest.admin.coinflip`.
 
-Players stake coins on heads or tails; another player matches the stake and the coin decides.
+Players stake coins on heads or tails; another player matches the stake and the coin decides. To stop players losing too much in a day, set Daily limit for games in the General tab.
 
 | Setting | What it does | Values |
 |---|---|---|

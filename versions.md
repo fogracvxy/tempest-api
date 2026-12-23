@@ -10,6 +10,7 @@ code in a class of its own.
 
 | Version | Added |
 |---|---|
+| 58 | `ModBlocks`: other mods' ores, trees and crops, known by what they are (`known`, `kindOf`, `mods`); `ModItems` (`allowed`: what an admin does not want); `BlockGuards` and `Registrations.blockGuard`; `BrokenBlocks`; `Claims` asks every claims plugin, `Claims.ownedElsewhere`; `PlayerActions` with what it was about; `ChatHeads`; `AfkFilm`; `PlayerSaves.alsoSave`; `Creatures.health` and `worthless`; `GrownOre`; `Worlds.isTemporary`; `Setting.refused`; `ServerSetup.Part.next`; `Connect` (`Target` with `now`, `change`, `remove`, `show` and `hidden`, `suggest`, `suggestAgain`, `unsafe`, `safeInstead`, `market`, `look`, `missing`, `added`, `allow`, `Kind`), `ConnectUndo`, `ConnectHistory` and `Registrations.connectTarget` |
 | 1 | Core 1.0.0: `Registrations`, `JsonFiles`, `Economies`, `CasinoSettings`, `HelpTopics`, `HudLines`, `Leaderboards`, `Placeholders`, `PlayerActions`, `WalletEvents` and the rest of the first release |
 | 2 | `AdminLog`, `RateLimit`, and settings tab groups (`tempest.admin.<group>`) |
 | 3 | `PlayLimits`, `HudLines.compact`, `Themes`, dropdowns and item pickers in settings (`Setting.choice`, `Setting.item`), tab icons, `ItemIcons.ids` and `pretty` |

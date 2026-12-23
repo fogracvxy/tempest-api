@@ -2,6 +2,63 @@
 
 Quests, achievements, ranks, the daily sweep and server quests.
 
+## Start in 3 steps
+
+1. **Get the files.** Download Tempest Quests and Tempest Core. All of it is free. Put the files in the `mods` folder of your server.
+2. **Start your server** and join it.
+3. **Type `/quests`.** 21 examples are ready. Keep them or make your own.
+
+Never done this before? [Your first server, step by step](first-server.html) shows every click.
+
+## See how it works
+
+These are the real menus. **Click a number** in a picture, or a line below it, to see what belongs together. Click a picture to make it bigger.
+
+### A reason to come back tomorrow.
+
+Your players always know what to do next. They get small daily tasks, bigger weekly ones, and one huge goal for the whole server. 21 examples are ready when you start.
+
+<div class="shot"><img src="assets/guide/quests_board-a38b74b2.webp" width="1500" height="1003" alt="A reason to come back tomorrow." loading="lazy"></div>
+
+1. Type /quests to open the board
+2. Start a quest that sounds like fun
+3. Just play, the reward comes by itself
+
+### One board, always something to do
+
+One page with everything: what you can do today, how far you are and what you get for it.
+
+<div class="tour"><div class="shot"><img src="assets/guide/quests_started-a35c4e5f.webp" width="1500" height="1003" alt="One board, always something to do" loading="lazy"><button class="spot" type="button" style="left:3.0%;top:19.0%" data-n="1" aria-label="Climb the ranks">1</button><button class="spot" type="button" style="left:97.0%;top:20.0%" data-n="2" aria-label="Quest of the day">2</button><button class="spot" type="button" style="left:97.0%;top:46.0%" data-n="3" aria-label="The whole server together">3</button></div><ol><li data-n="1"><b>Climb the ranks</b> Each quest gives points. Rise from Wanderer to Legend, and every rank pays you a bit more.</li><li data-n="2"><b>Quest of the day</b> One quest pays double today. It is the same for everyone, and tomorrow there is a new one.</li><li data-n="3"><b>The whole server together</b> For example "Mine 5,000 ores this week". Everyone who did a real share gets the reward.</li><li data-n="4"><b>A daily bonus</b> Finish three daily quests for an extra reward. It grows with every day you come back.</li></ol></div>
+
+### Over 45 things that count
+
+Whatever your players like to do, there is a quest for it. Everything counts by itself.
+
+<div class="pcards big"><div class="pcard"><div class="shot"><img src="assets/guide/game94-c8ebeb77.webp" width="900" height="714" alt="Mine, fight, build, explore" loading="lazy"></div><b>Mine, fight, build, explore</b><span>Also crafting, trading, opening crates, job levels and time played. The progress shows on your screen while you play.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/game10-fab2c94e.webp" width="900" height="914" alt="Go fishing" loading="lazy"></div><b>Go fishing</b><span>With a fishing mod you can ask for "3 rare fish at night" in a single quest.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/quests_achievements-31175882.webp" width="900" height="768" alt="Achievements" loading="lazy"></div><b>Achievements</b><span>Goals for a whole player life. The hidden ones show as ??? until somebody finds them.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/game24-403e801e.webp" width="900" height="802" alt="Paid at once" loading="lazy"></div><b>Paid at once</b><span>Coins, items, crate keys, ranks or leveling XP. If your bag is full, it waits in the mailbox.</span></div></div>
+
+### Write your own quest in a minute
+
+You can write a quest without any knowledge. Fill in the form, and the text for players writes itself.
+
+<div class="tour"><div class="shot"><img src="assets/guide/quests_new_quest-7af33b9c.webp" width="1500" height="967" alt="Write your own quest in a minute" loading="lazy"><button class="spot" type="button" style="left:97.0%;top:27.0%" data-n="1" aria-label="Title and icon">1</button><button class="spot" type="button" style="left:97.0%;top:49.5%" data-n="2" aria-label="What to do">2</button><button class="spot" type="button" style="left:3.0%;top:75.0%" data-n="3" aria-label="The reward">3</button><button class="spot" type="button" style="left:97.0%;top:95.5%" data-n="4" aria-label="Save, and it is live">4</button></div><ol><li data-n="1"><b>Title and icon</b> Give it a name. Hold an item and press the button to use it as the picture.</li><li data-n="2"><b>What to do</b> Choose the goal from a list, for example "Mine blocks", and then which block and how many.</li><li data-n="3"><b>The reward</b> Type how many coins it pays. Add items or a command if you like.</li><li data-n="4"><b>Save, and it is live</b> Players can start your quest right away. You need no restart.</li></ol></div>
+
+## Everything it can do
+
+Quests, achievements, ranks and goals for the whole server, in one page for your players.
+
+<div class="tiles"><div class="tile"><b>Daily and weekly quests</b><span>They come back by themselves, so there is always something new.</span></div><div class="tile"><b>Achievements</b><span>Goals for a whole player life, also hidden ones.</span></div><div class="tile"><b>Server quests</b><span>One big goal for everybody, with a bar that all can see.</span></div><div class="tile"><b>Over 45 things count</b><span>Mining, fighting, building, trading, fishing, levels, time and more.</span></div><div class="tile"><b>Six ranks</b><span>From Wanderer to Legend, with up to 10% more reward.</span></div><div class="tile"><b>A daily bonus</b><span>Three quests a day, and the bonus grows for five days in a row.</span></div><div class="tile"><b>Quest of the day</b><span>It pays double, and at midnight there is a new one.</span></div><div class="tile"><b>Rewards of every kind</b><span>Coins, items, keys, ranks or leveling XP.</span></div><div class="tile"><b>Your quest on the screen</b><span>The progress stands beside your money while you play.</span></div><div class="tile"><b>Fishing and leveling</b><span>Works with three fishing mods and four leveling mods.</span></div><div class="tile"><b>Your own story</b><span>"Talk to the blacksmith": count an NPC, a chest or a button as a goal.</span></div><div class="tile"><b>Pro: new ones each day</b><span>A few are picked from all of yours, and players can swap one.</span></div></div>
+
+## Free and Pro
+
+Free has up to 40 quests and achievements. Pro has no limit. You never have to buy it.
+
+| | Free | Pro |
+|---|---|---|
+| **Quests** | Up to 40 quests and achievements | **No limit** |
+| **Daily** | Daily, weekly and one-off quests | **Daily rotation**: a fresh few each day |
+| **Choice** | – | **Rerolls** for the ones a player skips |
+
+
 ## For players
 
 Quests give you goals and pay you for them: mine this, defeat that, sell, craft, explore. Achievements are the long

@@ -2,6 +2,65 @@
 
 Seasons, tiers, free and premium rewards.
 
+## Start in 3 steps
+
+1. **Get the files.** Download Tempest Pass and Tempest Core. All of it is free. Put the files in the `mods` folder of your server.
+2. **Start your server** and join it.
+3. **Type `/pass`.** Open the Edit tab and click "Add the example season".
+
+Never done this before? [Your first server, step by step](first-server.html) shows every click.
+
+## See how it works
+
+These are the real menus. **Click a number** in a picture, or a line below it, to see what belongs together. Click a picture to make it bigger.
+
+### A real battle pass for your server.
+
+A battle pass like in the big games. Players earn XP with everything they do, climb tier by tier, and collect a reward at each one. You choose all the rewards.
+
+<div class="shot"><img src="assets/guide/pass_player-2dfb45da.webp" width="1500" height="1046" alt="A real battle pass for your server." loading="lazy"></div>
+
+1. Type /pass and open the Edit tab
+2. Click "Add the example season"
+3. Players play, climb and claim rewards
+
+### Rewards worth claiming
+
+Players see today what they can have next week. That is why they come back tomorrow.
+
+<div class="tour"><div class="shot"><img src="assets/guide/pass_player-2dfb45da.webp" width="1500" height="1046" alt="Rewards worth claiming" loading="lazy"><button class="spot" type="button" style="left:97.0%;top:17.0%" data-n="1" aria-label="A season with an end">1</button><button class="spot" type="button" style="left:3.0%;top:42.0%" data-n="2" aria-label="Two tracks">2</button><button class="spot" type="button" style="left:97.0%;top:82.0%" data-n="3" aria-label="Money, items, commands">3</button><button class="spot" type="button" style="left:36.0%;top:94.5%" data-n="4" aria-label="Claim all">4</button></div><ol><li data-n="1"><b>A season with an end</b> You see how many days are left and which tier you are on. When it ends, a new one can start.</li><li data-n="2"><b>Two tracks</b> The upper row is free for everyone. The lower one is premium, for in-game money, a rank or a gift.</li><li data-n="3"><b>Money, items, commands</b> Click any tier to see what is inside, long before you reach it.</li><li data-n="4"><b>Claim all</b> One click takes all rewards that are ready, and the cards turn over one by one.</li></ol></div>
+
+### XP from everything you do
+
+No player has to ask "How do I get XP?". This page lists every way, and what is left for today.
+
+<div class="tour"><div class="shot"><img src="assets/guide/pass_earn-a209db6b.webp" width="1500" height="982" alt="XP from everything you do" loading="lazy"><button class="spot" type="button" style="left:97.0%;top:40.0%" data-n="1" aria-label="Just play">1</button><button class="spot" type="button" style="left:97.0%;top:72.0%" data-n="2" aria-label="Quests give more">2</button><button class="spot" type="button" style="left:3.0%;top:17.0%" data-n="3" aria-label="Always know what is next">3</button></div><ol><li data-n="1"><b>Just play</b> Each minute you play gives XP. Standing still gives nothing, so AFK farms do not work.</li><li data-n="2"><b>Quests give more</b> With Tempest Quests, every daily and weekly quest pushes you ahead.</li><li data-n="3"><b>Always know what is next</b> The bar at the top shows how much XP is missing until the next tier.</li><li data-n="4"><b>Works alone</b> You need only Tempest Core. Every other Tempest plugin adds one more way to earn XP.</li></ol></div>
+
+### Make a season in game
+
+Every tier is one simple form. On the left what everyone gets, on the right what premium gets.
+
+<div class="tour"><div class="shot"><img src="assets/guide/pass_edit-3f69184e.webp" width="1500" height="1141" alt="Make a season in game" loading="lazy"><button class="spot" type="button" style="left:3.0%;top:28.0%" data-n="1" aria-label="The free side">1</button><button class="spot" type="button" style="left:97.0%;top:28.0%" data-n="2" aria-label="The premium side">2</button></div><ol><li data-n="1"><b>The free side</b> Choose money, an item, a command, XP or renown. Then say how many.</li><li data-n="2"><b>The premium side</b> The better reward stands right beside it, so you can compare the two.</li><li data-n="3"><b>Item in hand</b> Hold the item and press the button. You never have to look up an item name.</li><li data-n="4"><b>An example season</b> A complete season with 30 tiers is ready in one click. Change only what you do not like.</li></ol></div>
+
+## Everything it can do
+
+Everything a battle pass needs, made in game, and without any real money inside.
+
+<div class="tiles"><div class="tile"><b>Up to 30 tiers</b><span>A complete example season comes with it. Pro has up to 100 tiers.</span></div><div class="tile"><b>A free and a premium row</b><span>Everybody gets something, and premium gets more.</span></div><div class="tile"><b>Five kinds of reward</b><span>Money, items, commands, leveling XP or renown for your party.</span></div><div class="tile"><b>XP from playing</b><span>Minutes, quests, the first login of the day and games.</span></div><div class="tile"><b>Made against cheating</b><span>Limits per day, and no XP for standing still.</span></div><div class="tile"><b>Seasons</b><span>With a start and an end. Then everybody begins again with new rewards.</span></div><div class="tile"><b>Look before you get it</b><span>Click any tier and see the name, the rarity and how many.</span></div><div class="tile"><b>Animations</b><span>The bar fills up from last time, and the cards turn over.</span></div><div class="tile"><b>Premium your way</b><span>For in-game money, with a rank, or as a gift at an event.</span></div><div class="tile"><b>A season top list</b><span>Everybody sees who is ahead, and who finished the pass.</span></div><div class="tile"><b>Safe</b><span>Each claim is saved first, so nothing is ever given twice.</span></div><div class="tile"><b>Pro: more to chase</b><span>Double XP weekends, bonus rewards, and seasons that start by themselves.</span></div></div>
+
+## Free and Pro
+
+A full pass for free. Pro adds more to chase. You never have to buy it.
+
+| | Free | Pro |
+|---|---|---|
+| **Tiers** | Up to 30 | **Up to 100** |
+| **XP** | Daily limits, no AFK XP | **Double-XP weekends** |
+| **Buying** | – | **Tiers bought** with in-game money |
+| **Endgame** | – | **Bonus rewards** after the last tier |
+| **Seasons** | Started by you | **The next season starts by itself** |
+
+
 ## For players
 
 The battle pass is a season of rewards. You earn pass XP by playing, climb the tiers, and every tier has a **free**
@@ -118,6 +177,7 @@ The /pass page (each player can switch the layout in /pass), pop-ups, chat and s
 | Animations | The XP bar filling up, glowing rewards, bursts, pop-ups and Claim all turning the cards over. | On or off |
 | Free track's name | Empty: FREE in each player's language. At most 16 letters. | Text |
 | Premium track's name | Empty: PREMIUM in each player's language; for example VIP or Gold. | Text |
+| Tell admins when the season is over | A chat line when an admin joins: nobody earns XP until the next season starts. | On or off |
 | Tell everyone when someone finishes | A chat line when a player reaches the last tier. | On or off |
 | Tier under the coin counter | On: players see their pass tier and how far they are to the next one in a line under their coin counter. | On or off |
 | Sounds | On: a sound when a player reaches a tier, claims a reward or buys the premium pass. | On or off |

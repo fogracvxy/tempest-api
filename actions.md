@@ -18,6 +18,7 @@ PlayerActions.listen((player, action, amount) -> {
 
 // Report your own (other listeners, such as Quests, may count them)
 PlayerActions.fire(uuid, "mymod:bounty", 250);
+PlayerActions.fire(uuid, "mymod:bounty", 250, "dragon");   // Core API 58: with what it was about
 ```
 
 Actions: `slot_spin` (bet), `slot_win` (winnings, also when dropped as coins), `slot_jackpot`, `lottery_tickets`

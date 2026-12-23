@@ -59,6 +59,18 @@ The rate is 1 copper to 1 coin. To choose another, start with `/eco import Coins
 make one coin); copper that does not make a whole coin stays with the player. Coins are taken before anything is paid,
 and given back if paying fails. Every exchange is in the `/eco` transaction log.
 
+## Moving job levels from AdvancedJobs
+
+Needs Tempest Jobs 1.6.2 or newer. Players keep their levels, and no coins are paid for them.
+
+1. Type `/jobs import AdvancedJobs`. It shows how many players and which jobs would come over, and changes nothing.
+2. Type `/jobs import AdvancedJobs confirm` to copy. Everyone's Tempest jobs are backed up first, and nobody loses a level
+   they already have here.
+3. Remove AdvancedJobs. With both installed, both would pay for the same work.
+
+Is a job missing here? The message names it. Make a job with the same name on the `/jobs` page and import again: only what is
+new comes over.
+
 ## Plugins that run next to Tempest
 
 Tested on real servers with the whole Tempest suite, test players buying, selling, paying each other, opening crates
@@ -73,6 +85,7 @@ and doing quests, and every coin added up at the end.
 | **Ecotale Marketplace** | Yes, next to Ecotale | Nothing. It pays in Ecotale's money |
 | **Coins & Markets** | Yes, side by side | Nothing. Its coins and vendors stay its own (or switch, above) |
 | **GlymeraMerchant** | Yes, as your economy | Nothing |
+| **Simple Claims**, **QuestLines Claims** | Yes | Nothing. Land claimed there counts for every Tempest plugin. A switch for each is in `/tempest`, **General** |
 | **LuckPerms** | Yes | Nothing. Giving Tempest permissions through LuckPerms groups is still to be tested |
 | **BetterMap** | Yes | Nothing. Tempest's map places (ATMs, stalls, crates) register as usual |
 | **Endless Leveling**, **RPG Leveling**, **MMO Skill Tree** | Yes | Nothing: see [Leveling mods](leveling-mods.html) |

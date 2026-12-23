@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add the items of any mod · Tempest plugins docs</title>
+<meta name="description" content="Tempest Connect finds the mods on your server and puts their items in your shop, crates and quests. You only click switches.">
+<meta name="theme-color" content="#FFC61A">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tempest plugins for Hytale">
+<meta property="og:title" content="Add the items of any mod to your shop">
+<meta property="og:description" content="Tempest finds the mods on your server. You click a switch, and their items are in your shop, crates and quests.">
+<meta property="og:url" content="https://fogracvxy.github.io/tempest-api/tempest-connect.html">
+<meta property="og:image" content="https://fogracvxy.github.io/tempest-api/assets/link/tempest-connect.jpg?v=959fcac2">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Any mod: Its items in your shop">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Add the items of any mod to your shop">
+<meta name="twitter:description" content="Tempest finds the mods on your server. You click a switch, and their items are in your shop, crates and quests.">
+<meta name="twitter:image" content="https://fogracvxy.github.io/tempest-api/assets/link/tempest-connect.jpg?v=959fcac2">
+<link rel="stylesheet" href="site.css?v=540e0a5256">
+<script src="site.js?v=ee2ac293bf"></script>
+</head>
+<body>
+<header class="top">
+  <button class="icon-btn menu-btn" id="menu" type="button" aria-label="Menu">&#9776;</button>
+  <a class="brand" href="index.html"><img class="logo" src="assets/icon-192.png" alt="">Tempest Docs</a>
+  <span class="version">Core API 58</span>
+  <div class="search"><input id="q" type="search" placeholder="Search the docs" autocomplete="off" aria-label="Search"><kbd>Ctrl K</kbd><div class="results" id="results"></div></div>
+  <nav class="top-links"><a href="javadoc.html">Javadoc</a><a href="https://discord.gg/Q9PNVCMZXK" target="_blank" rel="noopener">Discord</a><a href="https://www.curseforge.com/hytale/mods/search?search=tempest" target="_blank" rel="noopener">CurseForge</a></nav>
+  <button class="icon-btn" id="theme" type="button" aria-label="Light or dark">&#9680;</button>
+</header>
+<div class="layout">
+  <aside class="side"><h4>Welcome</h4><a href="index.html">Tempest for Hytale</a><a href="plugins.html">Plugins and downloads</a><a href="update-8.html">Hytale Update 8</a><h4>Start here</h4><a href="first-server.html"><span class="badge">NEW</span>Your first server, step by step</a><a href="players.html">For players</a><a href="claims-howto.html"><span class="badge">NEW</span>Claims, explained</a><a href="tempest-connect.html" class="here"><span class="badge">NEW</span>Add the items of any mod</a><a href="discord-news.html"><span class="badge">NEW</span>News in your Discord</a><h4>Server guide</h4><a href="server-guide.html">Server guide</a><a href="help.html">Help and problems</a><a href="guide-commands.html">All commands and permissions</a><a href="guide-core.html">Core</a><a href="guide-economy.html">Economy (Coins)</a><a href="guide-holograms.html">Holograms</a><a href="guide-shop.html">Shop</a><a href="guide-crates.html">Crates</a><a href="guide-quests.html">Quests</a><a href="guide-pass.html">Battle pass</a><a href="guide-events.html">Events</a><a href="guide-contracts.html">Contracts and bounties</a><a href="guide-projects.html">Town projects</a><a href="guide-town.html">Town</a><a href="guide-jobs.html">Jobs</a><a href="crew.html">The Jobs crew</a><a href="guide-trade.html">Trade</a><a href="guide-claims.html">Claims</a><a href="guide-colorednames.html">Coloured names</a><a href="guide-slots.html">Slot machines</a><a href="guide-lottery.html">Lottery</a><a href="guide-coinflip.html">Coinflip</a><a href="leveling-mods.html">Leveling mods</a><a href="skill-icons.html">Your own skill icons</a><a href="economies.html">Economies</a><a href="switching.html">Switching to Tempest</a><h4>Saving and networks</h4><a href="saving-and-backups.html">Saving and backups</a><a href="networks.html">Database and server networks</a><a href="big-servers.html">Big servers</a><h4>Developers: start here</h4><a href="api.html">API introduction</a><a href="quick-start.html">Quick start</a><a href="link-your-mod.html">Link your mod to Tempest</a><a href="setup.html">Setting up a plugin</a><a href="versions.html">API versions</a><h4>Core API</h4><a href="money.html">Money</a><a href="actions.html">Player actions</a><a href="settings.html">Settings and menus</a><a href="hud.html">Boards, HUD and placeholders</a><a href="rewards.html">Rewards, mail and boosts</a><a href="claims.html">Land claims and renown</a><a href="world.html">Map, hub, town and demand</a><a href="other-mods.html">Items, ores and protection of other mods</a><a href="safety.html">Safety and helpers</a><a href="storage.html">Databases and networks</a><h4>Leveling and skills API</h4><a href="levels.html">Player levels</a><a href="skills.html">Skills (MMO Skill Tree)</a><a href="fishing.html">Fishing mods</a><h4>Plugin APIs</h4><a href="quests.html">Quests</a><a href="crates.html">Crates</a><a href="holograms.html">Holograms</a><a href="coinflip.html">Coinflip</a><a href="jobs.html">Jobs</a><a href="projects.html">Town projects</a><a href="pass.html">Battle pass</a><a href="colorednames.html">Name colours</a><a href="games.html">Lottery, slots and shop</a><h4>More</h4><a href="integrations.html">Integrations</a><a href="content.html">Content mods (JSON)</a><a href="rules.html">Rules of thumb</a><h4>Reference</h4><a href="javadoc.html">Javadoc</a><a href="changelog.html">Changelog</a></aside>
+  <main>
+    <div class="crumbs">Start here</div>
+    <h1>Add the items of any mod</h1>
+    <p class="lead">Tempest Connect finds the mods on your server and puts their items in your shop, crates and quests. You only click switches.</p>
+    <article>
+<p>You installed a mod with new weapons, food or furniture. How do players get these items? With <strong>Tempest Connect</strong> you choose: sell them in the shop, put them in a crate, let the server buy them, or ask for them in a quest.</p>
+<p>It is part of the free <strong>Tempest Core</strong>, from version 1.18.0.</p>
+<h2 id="the-quick-way-add-everything-that-is-safe"><a class="anchor" href="#the-quick-way-add-everything-that-is-safe" aria-label="Link to this section">#</a>The quick way: add everything that is safe</h2>
+<ol><li>Type <strong><code>/tempest connect</code></strong> and press Enter.</li><li>Look at the four switches: shop, crates, server orders and quests. Switch off what you do not want.</li><li>Click <strong>LOOK AT THE LIST FIRST</strong> to see each item. Take out what you do not like.</li><li>Click <strong>ADD IT ALL</strong>.</li></ol>
+<figure><img src="assets/guide/page-connect.webp" alt="The start page: four switches, and one button that adds it all" loading="lazy"><figcaption>The start page: four switches, and one button that adds it all</figcaption></figure>
+<p><strong>What does "safe" mean?</strong> Tempest works out a price for each item. It only adds items at prices where players cannot make money from nothing. New crates and quests stay <strong>hidden from players</strong> until you show them.</p>
+<p><strong>Did you change your mind?</strong> Click <strong>Undo</strong>. It takes the last step back. Click it again for the step before.</p>
+<h2 id="the-exact-way-item-by-item"><a class="anchor" href="#the-exact-way-item-by-item" aria-label="Link to this section">#</a>The exact way: item by item</h2>
+<p>Click a mod on the left. You see all of its items, and four switches for each one.</p>
+<figure><img src="assets/guide/page-connect-mod.webp" alt="One mod&#x27;s items, each with a switch for the shop, a crate, a server order and a quest" loading="lazy"><figcaption>One mod's items, each with a switch for the shop, a crate, a server order and a quest</figcaption></figure>
+<div class="table"><table><thead><tr><th>Switch</th><th>What it does when it is on</th></tr></thead><tbody><tr><td><strong>Shop</strong></td><td>Players can buy the item in your shop</td></tr><tr><td><strong>Crate</strong></td><td>The item can be won from a crate</td></tr><tr><td><strong>Order</strong></td><td>The server buys the item from players</td></tr><tr><td><strong>Quest</strong></td><td>A quest asks for the item</td></tr></tbody></table></div>
+<p>Click the <strong>item itself</strong> to see its price, its chance in the crate, its order and its quest, and to change them.</p>
+<p><strong>Tempest remembers.</strong> Switch an item off and on again, and it has the same price, chance and order as before. In the shop it also comes back at the same place, in the same category. (Core 1.18.1 and Shop 1.9.7 or newer.)</p>
+<p>There are buttons to show only weapons, armour or food, and a search box for names.</p>
+<h2 id="keep-an-item-out"><a class="anchor" href="#keep-an-item-out" aria-label="Link to this section">#</a>Keep an item out</h2>
+<ul><li><strong>One item:</strong> click it and choose not to allow it.</li><li><strong>A whole mod:</strong> open the mod and click <strong>DON'T ALLOW</strong>.</li></ul>
+<p>It goes out of the shop, crates, server orders and quests, and Tempest does not offer it again until you allow it. The item stays in the game: only Tempest leaves it alone.</p>
+<h2 id="questions"><a class="anchor" href="#questions" aria-label="Link to this section">#</a>Questions</h2>
+<p><strong>Do I have to do this for every mod?</strong> No. Many mods have no items, and there is nothing to do. When a new mod is found, admins read one line in the chat.</p>
+<p><strong>Why does an item say "No price known"?</strong> Tempest could not work out what it is worth. Click the item and type a price yourself.</p>
+<p><strong>Why are some items not offered?</strong> Money, keys and things that nobody can get by playing are left out on purpose.</p>
+<p><strong>Can I switch this off?</strong> Yes, in <code>/tempest</code>, <strong>Custom items</strong>.</p>
+<p><strong>What if I remove a mod later?</strong> Take its items out first: open the mod in <code>/tempest connect</code> and switch them off.</p>
+    </article>
+    <nav class="pager"><a class="prev" href="claims-howto.html"><small>Previous</small>Claims, explained</a><a class="next" href="discord-news.html"><small>Next</small>News in your Discord</a></nav>
+    <footer class="foot">Tempest plugins for Hytale by AtomicTempest. Not made or endorsed by Hypixel Studios. · <a href="tempest-connect.md">This page as Markdown</a> · <a href="llms.txt">llms.txt</a></footer>
+  </main>
+  <aside class="toc"><h5>On this page</h5><a href="#the-quick-way-add-everything-that-is-safe">The quick way: add everything that is safe</a><a href="#the-exact-way-item-by-item">The exact way: item by item</a><a href="#keep-an-item-out">Keep an item out</a><a href="#questions">Questions</a></aside>
+</div>
+</body>
+</html>

@@ -2,6 +2,53 @@
 
 Player contracts, server orders, the market, ranks and bounties.
 
+## Start in 3 steps
+
+1. **Get the files.** Download Tempest Contracts, Tempest Core and Tempest Economy (or your own money plugin). All of it is free. Put the files in the `mods` folder of your server.
+2. **Start your server** and join it.
+3. **Type `/contracts`.** Three example orders are there to begin with.
+
+Never done this before? [Your first server, step by step](first-server.html) shows every click.
+
+## See how it works
+
+These are the real menus. **Click a number** in a picture, or a line below it, to see what belongs together. Click a picture to make it bigger.
+
+### Need iron? Post a contract.
+
+You need 200 iron and have no time to dig? Say what you pay, and another player brings it to you. The server keeps the reward, so everybody is really paid.
+
+<div class="shot"><img src="assets/guide/contracts_board-71a7c7da.webp" width="1500" height="991" alt="Need iron? Post a contract." loading="lazy"></div>
+
+1. Type /contracts to open the board
+2. Take a job, or post your own
+3. Press Deliver and get paid at once
+
+### The contracts board
+
+New players find work here in seconds: see what is wanted, bring it, earn coins.
+
+<div class="tour"><div class="shot"><img src="assets/guide/contracts_board-71a7c7da.webp" width="1500" height="991" alt="The contracts board" loading="lazy"><button class="spot" type="button" style="left:3.0%;top:36.0%" data-n="1" aria-label="Server orders">1</button><button class="spot" type="button" style="left:97.0%;top:36.0%" data-n="2" aria-label="Deliver in one click">2</button><button class="spot" type="button" style="left:3.0%;top:16.0%" data-n="3" aria-label="Your rank">3</button><button class="spot" type="button" style="left:3.0%;top:82.0%" data-n="4" aria-label="Players&#x27; contracts">4</button></div><ol><li data-n="1"><b>Server orders</b> The server itself buys items, every day or every week. This gives a use to things players have too many of.</li><li data-n="2"><b>Deliver in one click</b> The items leave your bag and the coins arrive in the same moment. You can bring just a part, too.</li><li data-n="3"><b>Your rank</b> The more you deliver, the higher you rise, from Newcomer to Tycoon, for up to 10% more pay.</li><li data-n="4"><b>Players' contracts</b> Several players can fill one contract together. Each is paid for what they brought.</li></ol></div>
+
+### A market with honest prices
+
+Players sell to players, and everybody can see what an item is really worth.
+
+<div class="tour"><div class="shot"><img src="assets/guide/contracts_market_item-26871e53.webp" width="1500" height="929" alt="A market with honest prices" loading="lazy"><button class="spot" type="button" style="left:97.0%;top:29.0%" data-n="1" aria-label="Seven days of prices">1</button><button class="spot" type="button" style="left:97.0%;top:45.0%" data-n="2" aria-label="Cheapest first">2</button><button class="spot" type="button" style="left:3.0%;top:96.0%" data-n="3" aria-label="Buy 1, 16 or 64">3</button></div><ol><li data-n="1"><b>Seven days of prices</b> You see the average of every day this week, so you know if a price is good.</li><li data-n="2"><b>Cheapest first</b> The best offer is always on top. If a price is far too high, you get a warning.</li><li data-n="3"><b>Buy 1, 16 or 64</b> One click buys from the cheapest offers, even when they are from different players.</li><li data-n="4"><b>Only good items</b> A half-broken tool cannot be sold as a new one.</li></ol></div>
+
+### Someone deserves a bounty?
+
+For servers with fights between players. You switch it on, and you make the rules.
+
+<div class="tour"><div class="shot"><img src="assets/guide/contracts_bounties-cbe22b58.webp" width="1500" height="991" alt="Someone deserves a bounty?" loading="lazy"><button class="spot" type="button" style="left:3.0%;top:35.5%" data-n="1" aria-label="Most wanted">1</button><button class="spot" type="button" style="left:97.0%;top:68.5%" data-n="2" aria-label="Add to it">2</button></div><ol><li data-n="1"><b>Most wanted</b> The player with the highest reward is on top. The hunted one sees it too.</li><li data-n="2"><b>Add to it</b> Are you angry at the same player? Put your coins on top of the reward.</li><li data-n="3"><b>Fair hunting</b> Friends in the same party cannot take the reward for each other.</li><li data-n="4"><b>Your rules</b> Set the smallest and the largest reward, or keep bounties switched off.</li></ol></div>
+
+## Everything it can do
+
+Three things in one: jobs between players, a market, and bounties.
+
+<div class="tiles"><div class="tile"><b>Players ask for items</b><span>The whole reward is taken first, so whoever delivers is always paid.</span></div><div class="tile"><b>Fill it together</b><span>Several players can deliver to one contract, each paid for their part.</span></div><div class="tile"><b>Server orders</b><span>The server buys items every day or week. A good use for too many of them.</span></div><div class="tile"><b>Five ranks</b><span>From Newcomer to Tycoon, for up to 10% more pay.</span></div><div class="tile"><b>A player market</b><span>Sell at your own price. Buyers always get the cheapest first.</span></div><div class="tile"><b>Prices of seven days</b><span>Bargains are marked, and a price that is far too high warns you.</span></div><div class="tile"><b>Bounties</b><span>Put coins on a player. Whoever defeats them gets all of it.</span></div><div class="tile"><b>Fair by design</b><span>Nobody can fill their own contract or buy their own offer.</span></div><div class="tile"><b>Only good items</b><span>Broken tools cannot be delivered or sold.</span></div><div class="tile"><b>Top lists</b><span>Most delivered, best traders, most wanted, best hunters.</span></div><div class="tile"><b>Made in game</b><span>Fees, limits, forbidden items and orders, all in menus.</span></div><div class="tile"><b>Works with events</b><span>An event can raise the pay, or ask everybody to deliver.</span></div></div>
+
+
 ## For players
 
 Contracts are the server's job board and market in one: the server and other players ask for items and pay for them,

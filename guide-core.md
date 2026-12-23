@@ -2,6 +2,53 @@
 
 The base: /tempest, /guide, the board, the mailbox, rank perks, the map, boosters.
 
+## Start in 3 steps
+
+1. **Get the files.** Download Tempest Core. All of it is free. Put the files in the `mods` folder of your server.
+2. **Start your server** and join it.
+3. **Type `/tempest`.** Choose what kind of server you want. The rest is a short list to follow.
+
+Never done this before? [Your first server, step by step](first-server.html) shows every click.
+
+## See how it works
+
+These are the real menus. **Click a number** in a picture, or a line below it, to see what belongs together. Click a picture to make it bigger.
+
+### Add any mod. Tempest connects it.
+
+You installed a mod with new items, and nobody uses them? Tempest Connect finds every item, works out a safe price and puts it into your shop, crates, orders and quests.
+
+<div class="shot"><img src="assets/guide/core_connect_list-ad87487d.webp" width="1500" height="843" alt="Add any mod. Tempest connects it." loading="lazy"></div>
+
+1. Put any mod with items on your server
+2. Type /tempest connect
+3. Look at the list and press Add it all
+
+### One new item. Four places to use it.
+
+Your mods stop being separate things. An item from any mod becomes part of your whole server.
+
+<div class="pcards big"><div class="pcard"><div class="shot"><img src="assets/guide/game160-e909c140.webp" width="900" height="759" alt="In your shop" loading="lazy"></div><b>In your shop</b><span>Players buy the new item at a stall. Tempest looks at the recipe first, so nobody can buy cheap parts, craft the item and sell it for free money.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/crates_prizes_pity-df2f136c.webp" width="900" height="654" alt="In a crate" loading="lazy"></div><b>In a crate</b><span>The item becomes a prize. Players see its real chance before they open the crate.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/contracts_board-462c0182.webp" width="900" height="733" alt="In a server order" loading="lazy"></div><b>In a server order</b><span>The server buys the item from players for coins. That gives them a reason to collect it.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/quests_started-779bdb37.webp" width="900" height="727" alt="In a quest" loading="lazy"></div><b>In a quest</b><span>Players collect, craft or find the item and get a reward for it.</span></div></div>
+
+### You decide what each item does
+
+You stay in charge. Look at every item on its own, and switch on only what you want.
+
+<div class="tour"><div class="shot"><img src="assets/guide/core_connect_item-bc5433bd.webp" width="1500" height="981" alt="You decide what each item does" loading="lazy"><button class="spot" type="button" style="left:35.1%;top:4.0%" data-n="1" aria-label="Everything safe at once">1</button><button class="spot" type="button" style="left:68.6%;top:15.1%" data-n="2" aria-label="One switch per place">2</button><button class="spot" type="button" style="left:97.0%;top:13.5%" data-n="3" aria-label="Your own price and chance">3</button><button class="spot" type="button" style="left:96.8%;top:89.7%" data-n="4" aria-label="Not allowed? Gone">4</button></div><ol><li data-n="1"><b>Everything safe at once</b> One click adds every item that has a safe price. You see the list first, and one click undoes it.</li><li data-n="2"><b>One switch per place</b> Green means on. Decide for each item if it goes into the shop, a crate, an order or a quest.</li><li data-n="3"><b>Your own price and chance</b> Do you want another price? Click the item, type your number, and it is changed right away.</li><li data-n="4"><b>Not allowed? Gone</b> Some items do not belong on your server. Tempest takes them out everywhere and never offers them again.</li></ol></div>
+
+### Built for owners who hate config files
+
+You never made a server before? Good, this was made for you. Everything is a menu with explanations.
+
+<div class="pcards big"><div class="pcard"><div class="shot"><img src="assets/guide/core_setup_done-7e581074.webp" width="900" height="623" alt="It tells you what to do next" loading="lazy"></div><b>It tells you what to do next</b><span>Choose what kind of server you want. Tempest sets everything up and gives you a short list with the exact words to type.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/game212-1fbcdccd.webp" width="900" height="608" alt="Every setting in one menu" loading="lazy"></div><b>Every setting in one menu</b><span>Type /tempest and search for a word. A (?) beside each setting explains it.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/core_fishlog-f9c2f6e8.webp" width="900" height="923" alt="A log of every catch" loading="lazy"></div><b>A log of every catch</b><span>Every fish a player caught, how big it was, and who holds the server record.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/theme_frost-f3232eca.webp" width="900" height="792" alt="Seven looks" loading="lazy"></div><b>Seven looks</b><span>Change the colours of all menus with one click, or choose your own.</span></div></div>
+
+## Everything it can do
+
+The free base of all 18 plugins. It gives every one of them the things below.
+
+<div class="tiles"><div class="tile"><b>Tempest Connect</b><span>Finds the items of your other mods and puts them into the shop, crates, orders and quests.</span></div><div class="tile"><b>One menu for everything</b><span>Type /tempest. Every setting has an example and an explanation, and you can undo it.</span></div><div class="tile"><b>Help for new owners</b><span>Choose your kind of server, and it is set up for you. Then follow a short list.</span></div><div class="tile"><b>The Tempest doctor</b><span>Checks your settings for ways to make money from nothing, and says how to fix them.</span></div><div class="tile"><b>8 languages</b><span>Every player picks their own. The menus for owners are translated too.</span></div><div class="tile"><b>One mailbox</b><span>Is your bag full, or were you away? Rewards wait in a parcel and never fall on the ground.</span></div><div class="tile"><b>Your places on the map</b><span>Shops, crates, cash machines and your own places show on everybody's map.</span></div><div class="tile"><b>Your own keys</b><span>Set a key that opens the shop or runs a command. Needs Hytale Update 8.</span></div><div class="tile"><b>A board on the screen</b><span>Money, level, event and more. Put it where you want it, in three sizes.</span></div><div class="tile"><b>Perks for ranks</b><span>VIPs get a discount, better prices or bigger rewards, in all plugins at once.</span></div><div class="tile"><b>Seven looks</b><span>Gold, crimson, emerald, frost, amethyst, neon, parchment, or your own colours.</span></div><div class="tile"><b>Any economy</b><span>Tempest Economy, or one that uses VaultUnlocked. It is found by itself.</span></div></div>
+
+
 ## For players
 
 Core is the base of every Tempest server. You never "use" Core itself, but it gives you the things every other plugin
@@ -30,6 +77,9 @@ shares: the help screen, your money counter, the board on the right, your mailbo
 - **Bring a friend**: `/invite` shows your invite code. A friend types `/invite <code>` on their first day, and once they
   have played long enough you both get a reward, on servers that switch invite codes on.
 - **Party frames**: with friends in a party, their health shows on your screen. `/partyhud` hides, moves or changes them.
+  Each friend shows with their own head, drawn from their skin.
+- **Fishing log** (`/fishlog`, on servers with a fishing mod): every kind of fish you caught, your biggest and your
+  first, and the server's records.
 - `/serverinfo` (`/rules`) shows the server's rules and info.
 
 ### Tips
@@ -138,14 +188,15 @@ Everything below is for the server's owner and staff: every command with who may
 | `/serverinfo` (/rules, /info) | Everyone | The server's rules and info |
 | `/tempest` (/casino) | Everyone | Tempest: the settings menu for admins, the help screen for players |
 | `/tempest backup` | `tempest.admin` | Makes a backup of every Tempest plugin's data now (admins) |
+| `/tempest connect` | `tempest.admin` | Every mod on this server, what Tempest does with it, and its items added with one click (admins) |
 | `/tempest doctor` | `tempest.admin` | Finds ways players could make money from nothing in the settings (admins) |
 | `/tempest hub` | `tempest.admin` | The Tempest hub: every plugin in one place, and protection for your spawn |
 | `/tempest hub corner` | `tempest.admin` | Mark a corner of an area to protect |
 | `/tempest hub mine` | `tempest.admin` | A mine with ore that grows back, for showing mining |
-| `/tempest hub mine place` | `tempest.admin` | Build the mine in front of you |
+| `/tempest hub mine place` | `tempest.admin` | Build the mine here: first says where it goes, then type it again |
 | `/tempest hub mine refill` | `tempest.admin` | Put every mined ore back now |
 | `/tempest hub mine remove` | `tempest.admin` | Remove the mine and put the ground back |
-| `/tempest hub place` | `tempest.admin` | Build the Tempest hub in front of you |
+| `/tempest hub place` | `tempest.admin` | Build the Tempest hub here: first says where it goes, then type it again |
 | `/tempest hub protect` | `tempest.admin` | Turn the hub's protection on or off |
 | `/tempest hub protect-area` | `tempest.admin` | Protect the area between your two corners |
 | `/tempest hub remove` | `tempest.admin` | Remove the hub and put the ground back |
@@ -153,6 +204,7 @@ Everything below is for the server's owner and staff: every command with who may
 | `/tempest info` | `tempest.admin` | Tempest plugins: versions, editions and the economy (admins) |
 | `/tempest item` | `tempest.admin` | Every field of the item in your hand and how shops and rewards treat it (admins) |
 | `/tempest log` | `tempest.admin` | Who changed what: the newest lines of the admin log (admins) |
+| `/tempest mods` | `tempest.admin` | Lists the mods that add items, and which ores, trees and crops Tempest knows (admins) |
 | `/tempest players` | `tempest.admin` | Player health: who is new, who comes back, busiest hours (admins) |
 | `/tempest report` | `tempest.admin` | Writes a support report to paste when asking for help (admins) |
 | `/tempest rollback` | `tempest.admin` | Puts a player back to a snapshot on every server (admins) |
@@ -183,6 +235,24 @@ Prices and rewards in every AtomicTempest plugin use the server's economy: Coins
 | Starting corner | Players can move theirs with /hud. | Top right, Left, Lower right |
 | Short amounts on the counter | Big balances in short, such as 12.5K and 3.2M, so they fit. | On or off |
 | Save players right after a trade | When a shop, stall, trade, ATM, crate or contract moves items for coins, the player is saved at once instead of within the game's next 10 seconds, so a server crash in between cannot copy items. Leave it on. | On or off |
+
+#### Vein mining mods
+
+For the mod VeinMining by EineNT, which takes a whole vein with one break. Without it nothing here does anything.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Keep veins out of protected places | A vein that would reach the hub, a project's plot, a stall or someone's land is refused before it starts. That mod breaks the rest of a vein even where another plugin refuses it, so Tempest looks at the whole vein first. The player is told to mine the block without vein mining. Stalls, ATMs, crate blocks and slot machines are never taken as a vein. Off: only the first block is protected (Tempest Claims still looks after its own land). | On or off |
+
+#### Creatures and ore from other mods
+
+Leveling mods make mobs stronger, some classes summon creatures, and Lucky Mining grows new ore. These count for job pay, coins, quests and events only when you say so.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Pay for health a leveling mod adds | Off: a mob pays by the health its kind has, so an ordinary mob never pays like a boss. Endless Leveling, RPG Leveling and elite mob mods raise a mob's health many times over. The bonus for a mob's level (Jobs, and Mob levels in the Leveling tab) counts either way. | On or off |
+| Pay for summoned creatures | Off: killing a creature a player summoned pays and counts for nothing. Known for Endless Leveling's summons. Summons can be called again and again, so paid ones are money without end. | On or off |
+| Pay for ore another mod grows | Off: ore that Lucky Mining grows still drops its ore, but pays no coins, XP or quest progress. Lucky Mining turns rock beside a mined ore into more ore, without end for a fast miner. In land the player may not break, the old block is always put back. | On or off |
 
 #### Tempest board
 
@@ -247,6 +317,8 @@ Admins test the server as a normal player sees it: player shops, pages, commands
 | What's on, when players join | A few chat lines from the Tempest board: a daily reward waiting, a running event, the lottery pot. Nothing when there is nothing to say. | On or off |
 | Tips for players | One line about something the server has, taken from /guide. Each tip comes once per player, then they stop. | On or off |
 | Minutes between tips | How long one player waits between two tips. Each tip comes only once per player, so after a while the tips stop by themselves. | 1 to 1440 |
+| Tell admins when there is no money plugin | Jobs, Shop and others pay and charge nothing without one. One line when an admin joins, once after each server start. | On or off |
+| Look for mods that cause trouble | /tempest doctor names other mods known to break a server or to clash with a Tempest plugin, and mods made for another Hytale version. Only the mods' names and versions on this server are looked at, against a list that comes with Tempest Core; nothing is sent. Admins get the doctor's line on join only for a problem. | On or off |
 
 #### Updates
 
@@ -281,6 +353,15 @@ Catches from Cozy Tales: Fishing, Anglers' Almanac and Gone Fishing, whichever t
 | Fishing log command | Without the slash; empty for none. Never fish, which fishing mods use. After a restart. | Text |
 | Announce new fishing records | Tells everyone when someone beats the biggest fish of a kind. | On or off |
 | Tell players about new fish | A chat line for a new kind of fish and for a personal best. | On or off |
+
+#### Other claims mods
+
+Land claimed in these mods counts for every Tempest plugin: player stalls, supply drops, job skills and new claims in Tempest Claims. With several, a player may do something only where all of them allow it.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Respect Simple Claims | Off: Tempest ignores land claimed there; the mod still protects it by itself. Read only: Tempest never changes anything in that mod. While it does not answer, its land counts as closed. | On or off |
+| Respect QuestLines Claims | Off: Tempest ignores land claimed there; the mod still protects it by itself. Read only: Tempest never changes anything in that mod. While it does not answer, its land counts as closed. | On or off |
 
 #### Games of chance
 
@@ -358,12 +439,12 @@ Players keep playing; spending and rewards wait until it is back, and nothing is
 | Setting | What it does | Values |
 |---|---|---|
 | Tell admins after (seconds) | A shorter hiccup is not an outage: the plugins retry by themselves. | 5 to 600 |
-| Tell admins in game | Players with tempest.admin get a message when an outage starts and ends. Discord: Coins' Discord tab, Database outages. | On or off |
+| Tell admins in game | Admins in game get a message when an outage starts and ends. For Discord too: the tab Integrations of Tempest Economy, Database outages and failed backups. | On or off |
 | Longest wait between tries (seconds) | The plugins try again after 2, 4, 8 ... seconds up to this. Shorter: back sooner after an outage; longer: less knocking on a database that is struggling. | 5 to 300 |
 
 #### Backups
 
-A zip of every Tempest plugin's data every few hours, with the shared tables when saving in a database. These settings count at once. Keep a copy away from this server too: point the folder at another disk or a synced folder. /tempest backup makes one now.
+A zip of every Tempest plugin's data every few hours, with the shared tables when saving in a database. These settings count at once. Keep a copy away from this server too: point the folder at another disk or a synced folder. /tempest backup makes one now. To go back to one: stop the server, open the zip and follow about.txt inside.
 
 | Setting | What it does | Values |
 |---|---|---|
@@ -464,7 +545,28 @@ Enchanted (Simple Enchantments), reforged (Socket Reforge) and any mod's items k
 | More fields to hide | Commas between, * for anything A mod's own bookkeeping, neither shown nor matched. Tooltips, hashes and versions are hidden already. | Text |
 | Fields that hold other items | Commas between, * for anything An item with something in one of these is never copied into a shop, a prize or a reward (its contents would be copied too). Backpacks and containers the usual way are found already. | Text |
 | Fields that make an item one of a kind | Commas between, * for anything An item with one of these is never copied (a bound item, a named pet); it can still be traded. Ids written as UUIDs are found already. | Text |
+| Know other mods' ores, trees and crops | /tempest mods lists what each mod adds and what Tempest makes of it On: a mod's iron ore counts as iron ore in jobs, quests, events and ore coins, whatever the mod calls it, and its trees and ripe crops count too. An entry of yours for that very block comes first. Off: only names count. | On or off |
+| Other mods' items first in lists | Open the menu again to see the change On: wherever you pick an item (shop, crates, quests, rewards), the items other mods added come first, with the mod's name in front, so typing the mod's name finds all of them, and Add items in the shop's editor has a list of your mods. Off: one list by item name. | On or off |
 | Use the name a mod gave the item | A reforged "Iron Sword +3" shows by that name in shops, lists and mail. Off: the game's name. | On or off |
+
+#### Tempest Connect
+
+A page with every mod on this server, what Tempest does with it, and its items added to the shop and the other plugins with one click: /tempest connect.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Tempest Connect page | Open the menu again to see the change Off: the page, its buttons and the line about new mods are gone. What was added stays, and everything Tempest does with your mods by itself keeps working. | On or off |
+| Tell admins about new mods | Only admins see it On: when a mod is new on the server, admins who join read one line about it, once for each mod. | On or off |
+
+#### Suggested prices
+
+The shop's editor works out what an item could cost from its recipe and your prices. It only suggests: nothing changes until you press the button.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Suggest prices | Works for every mod's items that have a recipe On: an item in the shop's editor shows a price worked out from what its parts cost on your server, always so that nobody can earn by buying, crafting and selling. Off: no suggestions. | On or off |
+| Players pay (times what the parts cost) | 1 = the same as its parts 1.25: something whose parts cost 100 is suggested at 125, so crafting it stays worth it. | 1 to 100 |
+| Players get (% of what the parts cost) | 0 = suggest no selling price 40: something whose parts cost 100 is suggested to sell for 40. Never more than the cheapest way to make it. | 0 to 100 |
 
 
 ### Server info
@@ -492,7 +594,7 @@ Up to two buttons under the text, each running a command as the player.
 
 `/tempest` → Hub mine. Who can change it: `tempest.admin` or `tempest.admin.core`.
 
-A cave with ore in its walls, richer toward the back: /tempest hub mine place builds it in front of you, /tempest hub mine remove puts the ground back. Players can mine only the ore; the rock and the timber are protected. Good for showing Jobs (miner), quests and events.
+A cave with ore in its walls, richer toward the back: /tempest hub mine place says where it goes and builds it when typed again, /tempest hub mine remove puts the ground back. Players can mine only the ore; the rock and the timber are protected. Good for showing Jobs (miner), quests and events.
 
 | Setting | What it does | Values |
 |---|---|---|

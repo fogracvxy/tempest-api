@@ -5,7 +5,7 @@ Pay job work from any mod.
 ## Jobs: `JobsAPI` (Jobs plugin)
 
 Which jobs there are, who holds them and their levels, and a way for any mod to pay job work Jobs cannot see itself
-(`JobsAPI.API_VERSION`, 2). Declare `"AtomicTempest:Jobs": "*"` under OptionalDependencies and check
+(version 3). Declare `"AtomicTempest:Jobs": "*"` under OptionalDependencies and check
 `JobsAPI.get() != null` (null while Jobs is not running).
 
 ```java
@@ -13,10 +13,21 @@ JobsAPI jobs = JobsAPI.get();
 if (jobs != null && jobs.holds(uuid, "miner") && jobs.level(uuid, "miner") >= 10) { ... }
 jobs.xp(uuid, "miner"); jobs.earned(uuid, "miner"); jobs.earnedToday(uuid);     // API 2
 // A fishing mod's catch, paid to a "fisher" job the admin made: the level bonus, boosts and caps apply
-if (jobs != null && JobsAPI.API_VERSION >= 2) {
-    jobs.reward(uuid, "fisher", 3, 5);        // false when the player does not hold it; at most 10,000 a call
+if (jobs != null) {
+    jobs.reward(uuid, "fisher", 3, 5);        // false when the player does not hold it or the town locked it; at most 10,000 a call
 }
+// Version 3. JobsAPI.API_VERSION is copied into your plugin when it is compiled: read it from the installed Jobs instead
+// (runningVersion() does the same, but only a Jobs with version 3 has it)
+if (jobs != null && JobsAPI.class.getField("API_VERSION").getInt(null) >= 3) {
+    jobs.addPayRow("miner", "Mymod_Crystal", 4, 6, "MyMod");   // while the server runs; an admin's own row wins
+    JobsAPI.listen(new JobsAPI.Listener() {
+        @Override public void paid(UUID player, String jobId, long money, long xp) { ... }
+        @Override public void levelUp(UUID player, String jobId, int from, int to) { ... }
+    });
+}   // when your plugin stops: jobs.removePayRows("MyMod") and JobsAPI.stopListening(listener)
 ```
+
+The XP other mods may give a player an hour has a limit the admin sets (20,000 at first).
 
 Core's `PlayerActions` tells of `jobs_paid` (amount paid), `jobs_level` (the new level), `jobs_tree` (a whole tree
 felled, 1) and `jobs_found` (a place found for the first time, 1). Placeholders: `{jobs_list}`, `{jobs_count}`,

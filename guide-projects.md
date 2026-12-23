@@ -2,6 +2,63 @@
 
 Buildings the players build together.
 
+## Start in 3 steps
+
+1. **Get the files.** Download Tempest Projects and Tempest Core. All of it is free. Put the files in the `mods` folder of your server.
+2. **Start your server** and join it.
+3. **Type `/projects new`.** Search for a building and place it.
+
+Never done this before? [Your first server, step by step](first-server.html) shows every click.
+
+## See how it works
+
+These are the real menus. **Click a number** in a picture, or a line below it, to see what belongs together. Click a picture to make it bigger.
+
+### Your players build the town.
+
+You choose a building, and your players bring the blocks for it. With each piece of wood or stone, the real building grows in front of their eyes.
+
+<div class="shot"><img src="assets/guide/projects_project-7f91a9d3.webp" width="1500" height="884" alt="Your players build the town." loading="lazy"></div>
+
+1. Type /projects new and pick a building
+2. Put it where you want it to stand
+3. Players press Give and it grows
+
+### From an idea to a building
+
+A town hall that everybody helped to build means more to players than one that was always there.
+
+<div class="pcards"><div class="pcard"><div class="shot"><img src="assets/guide/game111-dc7ba6ad.webp" width="900" height="1033" alt="Place it" loading="lazy"></div><b>1. Place it</b><span>You see the building as a ghost. Move and turn it until it fits. Green means it is good.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/game107-e17957cb.webp" width="900" height="983" alt="Players give" loading="lazy"></div><b>2. Players give</b><span>Every block they bring is set at once, from the ground up to the roof.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/game122-2e19adee.webp" width="845" height="1048" alt="Done together" loading="lazy"></div><b>3. Done together</b><span>The building stands, and all helpers are on its list. Pro can reward them, too.</span></div></div>
+
+### Always clear what is missing
+
+Every player sees what the building still needs, and can help with whatever they carry.
+
+<div class="tour"><div class="shot"><img src="assets/guide/projects_project-7f91a9d3.webp" width="1500" height="884" alt="Always clear what is missing" loading="lazy"><button class="spot" type="button" style="left:97.0%;top:43.0%" data-n="1" aria-label="How far it is">1</button><button class="spot" type="button" style="left:97.0%;top:57.0%" data-n="2" aria-label="Give in one click">2</button><button class="spot" type="button" style="left:3.0%;top:28.0%" data-n="3" aria-label="Several at once">3</button></div><ol><li data-n="1"><b>How far it is</b> The percent for the whole building, and a bar for each material that is needed.</li><li data-n="2"><b>Give in one click</b> It takes what you carry from your bag, and never more than is needed.</li><li data-n="3"><b>Several at once</b> One building at a time is free, with up to 3,000 blocks. Pro has no limits.</li><li data-n="4"><b>Coins count too</b> A building can also cost money, so players without blocks can help as well.</li></ol></div>
+
+### Place it exactly right
+
+You see the whole building in place before anything is built, so nothing can go wrong.
+
+<div class="tour"><div class="shot"><img src="assets/guide/projects_place-df6e5ac1.webp" width="924" height="1184" alt="Place it exactly right" loading="lazy"><button class="spot" type="button" style="left:97.0%;top:13.0%" data-n="1" aria-label="It tells you if it fits">1</button><button class="spot" type="button" style="left:97.0%;top:43.0%" data-n="2" aria-label="Move and turn">2</button></div><ol><li data-n="1"><b>It tells you if it fits</b> A sentence says if you can build here, and what would be cleared away.</li><li data-n="2"><b>Move and turn</b> Use the buttons to move it step by step, or place it where you are looking.</li><li data-n="3"><b>Undo</b> You made a mistake? Every step can be taken back.</li><li data-n="4"><b>Safe while it grows</b> Players, monsters and explosions cannot break the building site.</li></ol></div>
+
+## Everything it can do
+
+Let your players build the server with you, one block at a time.
+
+<div class="tiles"><div class="tile"><b>Any building</b><span>Every building of the game, or a file of your own. Just search for it.</span></div><div class="tile"><b>See it first</b><span>A ghost shows where it will stand. Red blocks show a problem.</span></div><div class="tile"><b>Easy to place</b><span>Move, turn, aim, fit it to the land. Undo each step.</span></div><div class="tile"><b>Real blocks</b><span>What a player gives is what goes up, from the ground to the roof.</span></div><div class="tile"><b>Only what you can get</b><span>Blocks that exist only in creative mode are added for free at the end.</span></div><div class="tile"><b>Coins as well</b><span>A building can cost money too, with any economy.</span></div><div class="tile"><b>Safe</b><span>Nobody can break the site, and no monster and no explosion.</span></div><div class="tile"><b>You stay in charge</b><span>Pause it, finish it now, or cancel, and the old ground comes back.</span></div><div class="tile"><b>No stutter</b><span>The plan is worked out in the background, so the server stays smooth.</span></div><div class="tile"><b>Opens new things</b><span>With Tempest Town a finished building can unlock a feature.</span></div><div class="tile"><b>Counts for ranks</b><span>What players give also counts in Tempest Contracts.</span></div><div class="tile"><b>Pro: no limits</b><span>Any number, any size, and rewards for everyone who helped.</span></div></div>
+
+## Free and Pro
+
+The free edition has everything, one project at a time. You never have to buy it.
+
+| | Free | Pro |
+|---|---|---|
+| **Projects** | One at a time | **Any number** |
+| **Size** | Up to 3,000 blocks | **Any size** |
+| **Rewards** | – | **Finish rewards**: commands and items for donors |
+
+
 ## For players
 
 Town projects are buildings the whole server builds together. An admin marks a plot with a building's plan, and
@@ -186,6 +243,7 @@ The views of the placing panel.
 
 | Setting | What it does | Values |
 |---|---|---|
+| No AFK film while placing from above | Only when the AFK Experience mod runs: its camera film never takes over the view from above. The film may start again as soon as the admin has their own camera back. | On or off |
 | View to start in | The camera the placing panel opens with: the admin's own eyes, straight down from the top, or from an angle. | Normal, From the top, From an angle |
 | Closest zoom (blocks) | How close the top and angled views can zoom in. | 4 to 64 |
 | Farthest zoom (blocks) | How far the top and angled views can zoom out. | 4 to 256 |

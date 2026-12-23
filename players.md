@@ -13,15 +13,19 @@ have every plugin, and its admins choose the numbers, so prices and rewards diff
 2. **Claim your daily reward** with `/daily`, and come back tomorrow for a bigger one.
 3. **Take a job** in `/jobs`: you get paid for mining, cutting trees, farming and hunting, which you do anyway.
 4. **Pick a quest** from the board in `/quests`: it finishes while you play.
-5. **Claim your land** before you build big: stand on it and type `/claims claim`.
+5. **Claim your land** before you build big: type `/claims`, click the squares you want and press Claim.
+   [Claims, explained](claims-howto.html) shows it with pictures.
 6. **Look at `/pass`**: everything above also earns battle pass XP and its rewards.
 
 Your money is the number in the corner of your screen. Coins in your wallet (`/wallet`) are safe; coins you carry can be
 dropped and lost, so put them in.
 
+![Your board: choose what the box on your screen shows, and see it at once](assets/guide/page-board.webp)
+
 ## Everything you can do
 
-Each page starts with a part for players: what it is, how to start, how to earn or win, the commands and tips.
+Each link opens the part for players: what it is, how to start, how to earn or win, the commands and tips. The top of
+each page shows the real menus with an explanation of every button.
 
 ### Money and trading
 

@@ -13,9 +13,10 @@ Everything is set in game, in `/tempest`, tabs **Jobs crew** and **Jobs crew ite
 ## For players
 
 1. **Take a job** with `/jobs` (or `/jobs join <job>`). A worker can only work in a job you hold.
-2. **Hire a worker**: `/jobs crew`, or **Crew** on the jobs page. Your first worker is free.
+2. **Hire a worker**: `/jobs crew`, or **Hire workers** on the jobs page. Your first worker is free.
 3. **Leave it working.** It works for 4 hours after you last looked in (Stamina adds more), and stops early when its
-   crate is full.
+   crate is full. The page says which comes first: "until the crate is full" or "then it rests". Opening the page,
+   Collect, Sell or a pep talk start its hours again. Point at any button to see what it brings.
 4. **Come back.** A few seconds after you join, **While you were away** shows each worker's haul, with
    **Collect all**, **Sell all** and **Open the crew**.
 5. **Grow it** on the crew page:
@@ -23,17 +24,27 @@ Everything is set in game, in `/tempest`, tabs **Jobs crew** and **Jobs crew ite
    - **Milestones** at levels 10, 25, 50, 100, 150 and 200 each double what it gathers.
    - **Stamina**: one more hour of work for each one bought.
    - **Bigger crate**: room for 500 more items each time.
+   - **Each upgrade asks first**: the first click turns its button green ("Click again: 3,146 copper") and the line
+     above says what you get, such as "Tamsin's crate holds 5,000 instead of 4,500"; a second click within a few
+     seconds buys it. Without enough coins it says so at once.
    - **Pep talk**: double speed for 30 seconds, every 2 minutes.
    - **Golden moments**: while the crew page is open, now and then a golden button appears over a worker. Click it
      within 20 seconds for seven times the speed for a minute.
-6. **Collect or sell.** Collect puts the items in your inventory (through the mailbox, so nothing is lost when it is
+   - **The next unlock**: the page shows the next item a higher level brings.
+6. **Open the daily gift** on the crew page, once a day (a new one at midnight UTC): the whole crew works at double
+   speed for a while, with some coins, and the seventh day brings a sure rare find. Miss a day and the next
+   gift is still there. While a boost runs, the page shows how many times faster, the time left and what it adds an hour.
+7. **Take rare finds.** While it works, a worker may find something special, such as a ruby. It waits on the page until
+   you take it. Point at "Sure rare find in..." to see every chance; after 20 hours of work without one, a find is sure.
+   Boosts do not change the chances, and a resting worker or a full crate finds nothing.
+8. **Collect or sell.** Collect puts the items in your inventory (through the mailbox, so nothing is lost when it is
    full); Sell turns the crate into coins at once.
 
 You can rename your workers, and (when the server allows it) pick their look from eight animated workers.
 
 ![While you were away: each worker's items, why it stopped, and Collect all or Sell all](assets/crew/away-report.jpg)
 
-![The crew page: the worker at work, its milestone, the crate and what it gathers, and the upgrades](assets/crew/crew-page.jpg)
+![The crew page: the worker at work, a rare find, a running boost, the daily gift, its milestone, the crate and what it gathers, and the upgrades](assets/crew/crew-page.jpg)
 
 ## For admins
 
@@ -44,15 +55,18 @@ Two tabs in `/tempest`. Every number below is the default; change any of them.
 | The crew | Crew on or off, workers a player may have, highest worker level, worker never above its owner's job level |
 | Prices | First worker free, hiring (500), level 2 (40) and how much more each level costs (15%), milestone levels and multiplier |
 | Rest and the crate | Hours a worker works (4), whether workers gather while the server is off, Stamina (+1 hour each, at most 20), crate size (2,000) |
+| Who and how | A permission to use the crew (empty: everyone), and the second click before a player pays: on or off, and how many seconds it waits |
 | Crate upgrades | On or off, items each upgrade adds (500), most upgrades (20), first price and growth |
 | Selling and limits | Players may sell the crate, the share of the price paid (100%), **most coins from the crew a day** (0: no limit) |
 | Players choose | What their worker gathers, renaming, picking a look |
 | Pep talk and golden moments | On or off, multiplier, seconds, cooldown, chance a minute |
+| Daily gift | On or off, up to 7 days (boost minutes, coins, a sure rare find), the boost (x2), missed days that start the track again (0: never) |
+| Rare finds | On or off, hours of work until a find is sure (20; 0: no promise) |
 | Away report | The page on joining, items before it opens (10), seconds after joining (6), how long it waits for a free moment, items shown per worker, the chat line when the page does not open |
-| Sounds | Crew sounds on or off, loudness, and the sound of every moment: report, hire, level up, milestone, upgrades, pep talk, golden moments, collect, sell, a failure (none at first) |
+| Sounds | Crew sounds on or off, loudness, and the sound of every moment: report, hire, level up, milestone, upgrades, pep talk, golden moments, rare find, daily gift, collect, sell, a failure (none at first) |
 
-**Jobs crew items** has a table for each job: what its worker gathers, how many an hour at worker level 1, from which
-worker level, and what each sells for, plus coins an hour and the job's worker look. A miner starts with stone and
+**Jobs crew items** has a table for each job (pick the job at the top): what its worker gathers, how many an hour at worker level 1, from which
+worker level, and what each sells for; a second table with what it may find, the chance an hour and from which level; plus coins an hour and the job's worker look. A miner starts with stone and
 copper; iron, silver, gold, emerald, thorium and diamond come at higher worker levels.
 
 ![Eight animated workers, one for each job](assets/crew/workers.jpg)
@@ -75,7 +89,9 @@ copper; iron, silver, gold, emerald, thorium and diamond come at higher worker l
 |---|---|---|
 | Workers | One | A worker for every job (8 at first) |
 | Highest level | 25 | 200 |
-| Away report, sounds, upgrades, pep talks, golden moments | Yes | Yes |
+| Daily gift, rare finds, away report, sounds, upgrades, pep talks, golden moments | Yes | Yes |
+
+With Pro, ranks can get more workers: a player with the permission `jobs.crew.workers.3` may have 3 (up to 20).
 
 A Pro jar replaces the free one and keeps every worker. If a server goes back to free, workers keep their level; they
 just cannot go past 25.

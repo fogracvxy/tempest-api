@@ -2,6 +2,53 @@
 
 Wallets, coins, banks, daily rewards and ore and monster gold.
 
+## Start in 3 steps
+
+1. **Get the files.** Download Tempest Economy and Tempest Core. All of it is free. Put the files in the `mods` folder of your server.
+2. **Start your server** and join it.
+3. **Type `/wallet`.** Your money is there. Coins drop from monsters and ores right away.
+
+Never done this before? [Your first server, step by step](first-server.html) shows every click.
+
+## See how it works
+
+These are the real menus. **Click a number** in a picture, or a line below it, to see what belongs together. Click a picture to make it bigger.
+
+### Money you can pick up and hold.
+
+An economy you can touch. Monsters and ores drop coins that you can pick up and hold in your hand. Put them in your wallet, spend them, or pay a friend.
+
+<div class="shot"><img src="assets/guide/coins_wallet-6f5be49c.webp" width="1500" height="866" alt="Money you can pick up and hold." loading="lazy"></div>
+
+1. Defeat monsters or mine ores
+2. Pick up the coins they drop
+3. Type /wallet to see your money
+
+### Cash machines that stand in your world
+
+Money is not only a number in the corner. Players walk to a cash machine in your town and take out real coins.
+
+<div class="pcards big"><div class="pcard"><div class="shot"><img src="assets/guide/game184-96626895.webp" width="900" height="642" alt="Five designs" loading="lazy"></div><b>Five designs</b><span>A classic machine, a bank vault with a spinning wheel, a teller's booth, a royal treasury and a crystal font. All are free, animated and have their own sound.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/game22-50b7e953.webp" width="900" height="962" alt="Coins fly out" loading="lazy"></div><b>Coins fly out</b><span>Take out 1, 10 or 100 of any coin. A shower of coins flies out, and yours land in your bag.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/coins_daily-5689af2f.webp" width="900" height="541" alt="A reward every day" loading="lazy"></div><b>A reward every day</b><span>Players come back each day for a bigger reward. On day 7 a treasure chest waits.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/coins_bank_deposit-1bcb2bee.webp" width="900" height="883" alt="Shared banks" loading="lazy"></div><b>Shared banks</b><span>Friends, towns and teams save together. The owner decides who may take money out.</span></div></div>
+
+### One wallet, everything on one page
+
+Type /wallet, or press F on a cash machine. You see everything about your money on one page.
+
+<div class="tour"><div class="shot"><img src="assets/guide/coins_wallet-6f5be49c.webp" width="1500" height="866" alt="One wallet, everything on one page" loading="lazy"><button class="spot" type="button" style="left:70.0%;top:16.0%" data-n="1" aria-label="Your balance">1</button><button class="spot" type="button" style="left:56.0%;top:33.0%" data-n="2" aria-label="Take coins out">2</button><button class="spot" type="button" style="left:97.0%;top:30.0%" data-n="3" aria-label="Your last changes">3</button><button class="spot" type="button" style="left:62.0%;top:96.0%" data-n="4" aria-label="Pay a player">4</button></div><ol><li data-n="1"><b>Your balance</b> All your money in one number. You can rename the money and all six coins in game.</li><li data-n="2"><b>Take coins out</b> Turn your balance into real coins that you can hold, drop or trade.</li><li data-n="3"><b>Your last changes</b> Every coin that came in or went out, with the reason. No more "where did my money go?"</li><li data-n="4"><b>Pay a player</b> Pick a player who is online, type an amount, done. No command to remember.</li></ol></div>
+
+### See where the money comes from
+
+Is everything getting too expensive? This page for owners shows you where the money comes from.
+
+<div class="tour"><div class="shot"><img src="assets/guide/coins_economy-8b0d400f.webp" width="1500" height="938" alt="See where the money comes from" loading="lazy"><button class="spot" type="button" style="left:3.0%;top:27.0%" data-n="1" aria-label="Is money growing too fast?">1</button><button class="spot" type="button" style="left:59.5%;top:35.0%" data-n="2" aria-label="Made and destroyed">2</button><button class="spot" type="button" style="left:3.0%;top:62.0%" data-n="3" aria-label="The biggest source">3</button></div><ol><li data-n="1"><b>Is money growing too fast?</b> See how much money your players have in their wallets and banks, and compare the days.</li><li data-n="2"><b>Made and destroyed</b> Money that was made and money that was spent, for today, the last 7 days or the last 30.</li><li data-n="3"><b>The biggest source</b> Is it quests, ores or slots? You know at once which setting to change first.</li><li data-n="4"><b>Move in from another plugin</b> Do you use Ecotale or another economy? /eco import copies every player's balance.</li></ol></div>
+
+## Everything it can do
+
+It works alone, or as the money of every other plugin on your server. All of it is free.
+
+<div class="tiles"><div class="tile"><b>Six coins</b><span>Copper, Iron, Silver, Gold, Emerald and Diamond. Change each name and value.</span></div><div class="tile"><b>A wallet for everybody</b><span>Balance, coins, payments and the last changes on one page.</span></div><div class="tile"><b>Five cash machines</b><span>Animated 3D models with sound, shown on the map.</span></div><div class="tile"><b>Coins from playing</b><span>Monsters and ores drop them. Ores that players placed pay nothing.</span></div><div class="tile"><b>A daily reward</b><span>Seven days, better each day. It opens by itself when one is waiting.</span></div><div class="tile"><b>Shared banks</b><span>For friends, towns and teams, with interest if you switch it on.</span></div><div class="tile"><b>Top lists</b><span>Richest, top earners, biggest win, best traders and longest streak.</span></div><div class="tile"><b>A page for owners</b><span>How much money was made, how much was spent, and where it came from.</span></div><div class="tile"><b>Everything is logged</b><span>Each change has a reason, for example "Bought 16 x Iron Bar".</span></div><div class="tile"><b>Move in one command</b><span>/eco import brings the balances from Ecotale, EssentialsPlus and others.</span></div><div class="tile"><b>Works with other plugins</b><span>Everything that uses VaultUnlocked or Cassaforte can use your coins.</span></div><div class="tile"><b>News on Discord</b><span>Jackpots, lottery winners and achievements, sent to your channel.</span></div></div>
+
+
 ## For players
 
 Coins are the server's money. You earn them by playing, keep them safe in your wallet, and spend them in the shop, on
@@ -31,6 +78,20 @@ emerald and diamond coins are worth more copper each (`/guide`, Welcome, shows h
   allow can take coins out, and the history shows who did what.
 - The bottom of the wallet shows your latest gains and spending.
 
+### Your item vault
+
+A chest only you can open, from anywhere: type **`/vault`**.
+
+- It starts with 3 rows of 9 slots (your server may give more). **`/vault upgrade`** buys one more row, a bit
+  dearer each time, up to 6 rows on most servers. Buying is refused while the vault is open: close it first.
+- Items keep everything: enchantments, wear, and the data other mods add (reforges, captured creatures, backpacks
+  with their contents). An item of a mod the server removed for a while stays with its data until the mod is back.
+- The vault is **saved the moment anything goes in or out**, together with your inventory, so a crash can neither
+  copy nor lose what you moved.
+- **Put All** in the vault window moves the rows of your inventory above the hotbar; drag hotbar items in yourself.
+- Your server may keep some items out of vaults; the chest refuses them.
+- `/guide`, Item vault, shows your vault's size and what the next row costs.
+
 ### Tips
 
 - See who leads the server with `/leaderboards` (`/ranks`) or `/baltop`: the richest, the top earners, the biggest wins.
@@ -48,6 +109,8 @@ emerald and diamond coins are worth more copper each (`/guide`, Welcome, shows h
 | `/daily` | Open the daily reward calendar |
 | `/leaderboards` (/leaderboard, /ranks) | The richest players, biggest winners and best traders |
 | `/pay` | Send money from your wallet to another player |
+| `/vault` | Your item vault: a chest only you can open |
+| `/vault upgrade` | Buy one more row for your vault |
 | `/wallet` (/balance, /bal) | Open your wallet: balance, coins, payments and history |
 
 ### In the game: /guide
@@ -57,37 +120,39 @@ The same help is in game, in your language: type `/guide` and pick the page. Thi
 #### Welcome
 
 - Coins are the money on this server. You earn them, keep them in your wallet, and spend them on what the server offers.
-- Your balance: 12,901 copper.
+- Your balance: 14,739 copper.
 
 **What the coins are worth**
 
 - Every price is counted in copper. The other coins are worth:
-- Coin Iron5,Coin Silver10,Coin Gold50,Coin Emerald100,Coin Diamond500
+- Iron Coin 5,  Silver Coin 10,  Gold Coin 50,  Emerald Coin 100,  Diamond Coin 500
 
 **On this server**
 
-- -Wallet and ATM
-- -Earning coins
-- -Daily rewards
-- -Money counter
-- -Shared banks
-- -Keys
-- -Crates
-- -Leaderboards
-- -Shop
-- -Quests and achievements
-- -Slot machines
-- -Lottery
-- -Coinflip
-- -Server events
-- -Battle pass
-- -Name colours
-- -Contracts
-- -Jobs
-- -Trade
-- -Land claims
-- -Town
-- -Town projects
+- Wallet and ATM
+- Earning coins
+- Daily rewards
+- Money counter
+- Shared banks
+- Keys
+- Item vault
+- Crates
+- Leaderboards
+- Shop
+- Quests and achievements
+- Slot machines
+- Lottery
+- Coinflip
+- Server events
+- Battle pass
+- Name colours
+- Contracts
+- Jobs
+- Trade
+- Your crew
+- Land claims
+- Town
+- Town projects
 - Pick a page on the left to read more. Open this screen any time with /coins.
 
 #### Wallet and ATM
@@ -193,6 +258,17 @@ The same help is in game, in your language: type `/guide` and pick the page. Thi
 
 - Steves_Team: 1,000 copper
 
+#### Item vault
+
+- /vault opens your item vault: a chest only you can open, from anywhere.
+- Yours has 27 slots. /vault upgrade buys one more row of 9, up to 54 slots; each row costs more than the last. Next row: 1,000 copper.
+
+**What it keeps**
+
+- Items keep everything: enchantments, wear and other mods' data. The vault is saved the moment anything goes in or out.
+- Put All moves the rows of your inventory above the hotbar into the vault; drag items from the hotbar yourself.
+- Only you can open it. If its file is ever damaged it stays shut, so nothing is lost: tell an admin.
+
 #### Leaderboards
 
 - See who leads the server: the richest players, the top earners, the biggest single wins, and the best at the slot machines, the lottery and the shop, as far as this server has them.
@@ -204,105 +280,106 @@ The same help is in game, in your language: type `/guide` and pick the page. Thi
 
 **Claims**
 
-- /claims  -Your party and its land
+- /claims  -  Your party and its land
 
 **Coinflip**
 
-- /coinflip  (or /cf)  -Open the rooms: join one, watch a flip, or make your own
-- /cf create <amount> [heads|tails]  -Open a room with a stake (heads if you pick no side)
-- /cf join <player>  -Join a player's room with the same stake
-- /cf cancel  -Close your open rooms; your stakes come back
-- /cf list  -List the open rooms in chat
+- /coinflip  (or /cf)  -  Open the rooms: join one, watch a flip, or make your own
+- /cf create <amount> [heads|tails]  -  Open a room with a stake (heads if you pick no side)
+- /cf join <player>  -  Join a player's room with the same stake
+- /cf cancel  -  Close your open rooms; your stakes come back
+- /cf list  -  List the open rooms in chat
 
 **Coins**
 
-- /coins  -This help screen
-- /wallet  (or /bal)  -Your wallet: withdraw, deposit, pay and history
-- /pay <player> <amount>  -Give money to another player
-- /daily  -The daily reward calendar
-- /baltop  (or /rich)  -The richest players, in chat
-- /bank  -Your shared bank accounts: save up together with friends
-- /leaderboards  (or /ranks)  -Leaderboards: richest, top earners, biggest wins and more
+- /coins  -  This help screen
+- /wallet  (or /bal)  -  Your wallet: withdraw, deposit, pay and history
+- /pay <player> <amount>  -  Give money to another player
+- /daily  -  The daily reward calendar
+- /baltop  (or /rich)  -  The richest players, in chat
+- /bank  -  Your shared bank accounts: save up together with friends
+- /vault  -  Your item vault: a chest only you open, anywhere. /vault upgrade buys more rows.
+- /leaderboards  (or /ranks)  -  Leaderboards: richest, top earners, biggest wins and more
 
 **Name colours**
 
-- /names  -Pick the colour of your name
+- /names  -  Pick the colour of your name
 
 **Contracts**
 
-- /contracts  -Open the contracts board
+- /contracts  -  Open the contracts board
 
 **General**
 
-- /keybinds  -Your keys in Controls, and what your own keys run
-- /guide  -This help screen
-- /hud  -Show or hide your money counter; /hud top, left or low moves it
-- /board  -Pick what your board on the right of the screen shows, or hide it
-- /mail  -Your mailbox: rewards that did not fit or came while you were away
-- /info  (or /rules, /serverinfo)  -The server's rules and info, from the admins
-- /places  -Places on the world map, nearest first; pick what your map shows
-- /fishlog  -Your fishing log: every fish you caught and the server's records
+- /keybinds  -  Your keys in Controls, and what your own keys run
+- /guide  -  This help screen
+- /hud  -  Show or hide your money counter; /hud top, left or low moves it
+- /board  -  Pick what your board on the right of the screen shows, or hide it
+- /mail  -  Your mailbox: rewards that did not fit or came while you were away
+- /info  (or /rules, /serverinfo)  -  The server's rules and info, from the admins
+- /places  -  Places on the world map, nearest first; pick what your map shows
+- /fishlog  -  Your fishing log: every fish you caught and the server's records
 
 **Crates**
 
-- /crates  -Open crates for prizes
-- /cratekey <player> <bronze|silver|gold> <amount>  -Give crate keys (admins)
+- /crates  -  Open crates for prizes
+- /cratekey <player> <bronze|silver|gold> <amount>  -  Give crate keys (admins)
 
 **Events**
 
-- /events  -What is on, what is coming, and the community goal
+- /events  -  What is on, what is coming, and the community goal
 
 **Holograms**
 
-- /holo create <name> <text>  -Admins: floating text where you stand; | starts a new line, {placeholders} work
-- /holo edit|move|delete <name>  -Admins: change, move or delete a hologram; /holo lists them
-- /holo copy <name> <new name>  -Admins: a new hologram like another, where you stand
-- /holo create <name> top:<list> [places]  -Admins: a live top list where you stand, such as top:money 5; /holo boards lists them
-- /holo menu  -Admins: a menu of all holograms: teleport to, edit and delete them
-- /holo picture <name> <picture>  -Admins: a picture (PNG, JPG or GIF, animated in Pro) where you stand, facing you
-- /holo download <picture> <link>  -Admins: fetch a picture from an https link for holograms
-- /holo renamepicture <picture> <new name>  -Admins: give a picture a new name; holograms that show it follow
+- /holo create <name> <text>  -  Admins: floating text where you stand; | starts a new line, {placeholders} work
+- /holo edit|move|delete <name>  -  Admins: change, move or delete a hologram; /holo lists them
+- /holo copy <name> <new name>  -  Admins: a new hologram like another, where you stand
+- /holo create <name> top:<list> [places]  -  Admins: a live top list where you stand, such as top:money 5; /holo boards lists them
+- /holo  -  Admins: a menu of all holograms: teleport to, edit and delete them
+- /holo picture <name> <picture>  -  Admins: a picture (PNG, JPG or GIF, animated in Pro) where you stand, facing you
+- /holo download <picture> <link>  -  Admins: fetch a picture from an https link for holograms
+- /holo renamepicture <picture> <new name>  -  Admins: give a picture a new name; holograms that show it follow
 
 **Jobs**
 
-- /jobs  -The jobs and your levels
+- /jobs  -  The jobs and your levels
 
 **Lottery**
 
-- /lottery  (or /lotto)  -The current round: pot, tickets and time left
-- /lottery buy <amount>  -Buy tickets for the current round
+- /lottery  (or /lotto)  -  The current round: pot, tickets and time left
+- /lottery buy <amount>  -  Buy tickets for the current round
 
 **Battle pass**
 
-- /pass  -Your tiers, rewards and XP this season
+- /pass  -  Your tiers, rewards and XP this season
 
 **Town projects**
 
-- /projects  -See the projects and donate
+- /projects  -  See the projects and donate
 
 **Quests**
 
-- /quests  -Your quests and the quest board
-- /achievements  (or /ach)  -Your achievements and how close you are
+- /quests  -  Your quests and the quest board
+- /achievements  (or /ach)  -  Your achievements and how close you are
 
 **Shop**
 
-- /shop  -Open the shop (where the server allows it)
-- /sell hand  -Sell the item in your hand (where the server allows /shop)
-- /sell all  -Sell everything the shop buys (where the server allows /shop)
+- /shop  -  Open the shop (where the server allows it)
+- /sell hand  -  Sell the item in your hand (where the server allows /shop)
+- /sell all  -  Sell everything the shop buys (where the server allows /shop)
 
 **Slot Machine**
 
-- /jackpot  -How big the jackpot is right now
-- /slotbet  -Choose how much each slot machine spin costs
+- /jackpot  -  How big the jackpot is right now
+- /slotbet  -  Choose how much each slot machine spin costs
 
 **Town**
 
-- /town  -What the town has unlocked and what it still needs
+- /town  -  What the town has unlocked and what it still needs
 
 **Trade**
 
-- /trade  -Trade with a player
+- /trade  -  Trade with a player
 
 
 ## For admins
@@ -353,6 +430,8 @@ In `/guide`, admins also read:
 | `/economy unblock` | `coins.admin.economy` | Unblock a source by its number in /eco blocks |
 | `/leaderboards` (/leaderboard, /ranks) | Everyone | The richest players, biggest winners and best traders |
 | `/pay` | Everyone | Send money from your wallet to another player |
+| `/vault` | Everyone | Your item vault: a chest only you can open |
+| `/vault upgrade` | Everyone | Buy one more row for your vault |
 | `/wallet` (/balance, /bal) | Everyone | Open your wallet: balance, coins, payments and history |
 
 
@@ -480,6 +559,27 @@ What each day of the calendar pays. After day 7 it starts over.
 | Day 5 | Reward | 0 to 1000000000 |
 | Day 6 | Reward | 0 to 1000000000 |
 | Day 7 (big one) | Reward | 0 to 1000000000 |
+
+
+### Item Vault
+
+`/tempest` → Item Vault. Who can change it: `tempest.admin` or `tempest.admin.coins`.
+
+#### Item vault
+
+A chest only its owner opens, anywhere, with /vault. More rows are bought with money: a money sink.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Item vault | Off: /vault opens nothing. What players keep in their vaults stays saved. | On or off |
+| Free rows | Every player starts with these. A row is 9 slots. A player with coins.vault.rows.5 starts with 5. | 1 to 10 |
+| Players may buy rows | Off: /vault upgrade sells nothing; rows come only from Free rows and coins.vault.rows.N. | On or off |
+| Only at an ATM | On: the vault opens from an ATM's wallet page only, not with /vault anywhere. | On or off |
+| Permission to use the vault | Empty: everyone. | Text |
+| Most rows | Fewer than a player has: their items stay and move up, nothing is lost. | 1 to 10 |
+| First row price | What the first bought row costs. 0: free. | 0 to 1000000000 |
+| Price growth % | Each next row costs this much more than the one before. | 0 to 1000 |
+| Items kept out | These cannot be put in a vault. | Text |
 
 
 ### Ore Drops

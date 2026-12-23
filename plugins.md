@@ -9,7 +9,8 @@ shop, jobs pay more for what contracts ask for, and so on).
 ## Where to get them
 
 - **Free plugins:** on [CurseForge](https://www.curseforge.com/hytale/mods/tempest-core), one page per plugin (links
-  below). Download the jar and put it in your server's `mods` folder, next to Tempest Core.
+  below). Download the jar and put it in your server's `mods` folder, next to the newest Tempest Core. Always
+  update Core first.
 - **Tempest Pro:** every Pro edition in one bundle on the
   [Tempest Pro store page](https://builtbybit.com/resources/tempest-pro-economy-suite-plugins.136368). A Pro jar has the same name
   as the free one and replaces it; it keeps everything your server already made.

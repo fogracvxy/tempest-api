@@ -134,6 +134,15 @@ core.setupPart(new ServerSetup.Part() {          // Registrations: removed again
 });
 ```
 
+What the admin still has to do by hand goes in `next()` (API version 58): a short sentence each, shown under "What to do
+now". It is asked after `apply`, so leave out what is done already.
+
+```java
+    public List<String> next() {
+        return stallPlaced() ? List.of() : List.of("Players need a stall to shop at: type /shop stall classic and place the block.");
+    }
+```
+
 The rules, so a setup never spoils a server that has its own content:
 - only add what is missing (matched by name or item id), never delete, rename or reprice what the admin made;
 - a setting the admin changed from how it comes is offered unticked (`Change(id, text, false)`);

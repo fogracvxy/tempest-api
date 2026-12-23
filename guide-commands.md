@@ -40,14 +40,15 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/serverinfo` (/rules, /info) | Everyone | The server's rules and info |
 | `/tempest` (/casino) | Everyone | Tempest: the settings menu for admins, the help screen for players |
 | `/tempest backup` | `tempest.admin` | Makes a backup of every Tempest plugin's data now (admins) |
+| `/tempest connect` | `tempest.admin` | Every mod on this server, what Tempest does with it, and its items added with one click (admins) |
 | `/tempest doctor` | `tempest.admin` | Finds ways players could make money from nothing in the settings (admins) |
 | `/tempest hub` | `tempest.admin` | The Tempest hub: every plugin in one place, and protection for your spawn |
 | `/tempest hub corner` | `tempest.admin` | Mark a corner of an area to protect |
 | `/tempest hub mine` | `tempest.admin` | A mine with ore that grows back, for showing mining |
-| `/tempest hub mine place` | `tempest.admin` | Build the mine in front of you |
+| `/tempest hub mine place` | `tempest.admin` | Build the mine here: first says where it goes, then type it again |
 | `/tempest hub mine refill` | `tempest.admin` | Put every mined ore back now |
 | `/tempest hub mine remove` | `tempest.admin` | Remove the mine and put the ground back |
-| `/tempest hub place` | `tempest.admin` | Build the Tempest hub in front of you |
+| `/tempest hub place` | `tempest.admin` | Build the Tempest hub here: first says where it goes, then type it again |
 | `/tempest hub protect` | `tempest.admin` | Turn the hub's protection on or off |
 | `/tempest hub protect-area` | `tempest.admin` | Protect the area between your two corners |
 | `/tempest hub remove` | `tempest.admin` | Remove the hub and put the ground back |
@@ -55,6 +56,7 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/tempest info` | `tempest.admin` | Tempest plugins: versions, editions and the economy (admins) |
 | `/tempest item` | `tempest.admin` | Every field of the item in your hand and how shops and rewards treat it (admins) |
 | `/tempest log` | `tempest.admin` | Who changed what: the newest lines of the admin log (admins) |
+| `/tempest mods` | `tempest.admin` | Lists the mods that add items, and which ores, trees and crops Tempest knows (admins) |
 | `/tempest players` | `tempest.admin` | Player health: who is new, who comes back, busiest hours (admins) |
 | `/tempest report` | `tempest.admin` | Writes a support report to paste when asking for help (admins) |
 | `/tempest rollback` | `tempest.admin` | Puts a player back to a snapshot on every server (admins) |
@@ -93,13 +95,15 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/economy unblock` | `coins.admin.economy` | Unblock a source by its number in /eco blocks |
 | `/leaderboards` (/leaderboard, /ranks) | Everyone | The richest players, biggest winners and best traders |
 | `/pay` | Everyone | Send money from your wallet to another player |
+| `/vault` | Everyone | Your item vault: a chest only you can open |
+| `/vault upgrade` | Everyone | Buy one more row for your vault |
 | `/wallet` (/balance, /bal) | Everyone | Open your wallet: balance, coins, payments and history |
 
 ## Holograms
 
 | Command | Who can use it | What it does |
 |---|---|---|
-| `/holo` (/hologram, /holograms) | `holograms.admin` | Floating text: list, create, edit, move or delete holograms |
+| `/holo` (/hologram, /holograms) | `holograms.admin` | Floating text: opens the menu to make, change, move and delete it |
 | `/holo boards` (/tops) | `holograms.admin` | List the top lists a hologram can show |
 | `/holo clicktest` | `holograms.admin` | Put up three click boxes to test the F prompt |
 | `/holo copy` | `holograms.admin` | Copy a hologram to where you stand |
@@ -234,6 +238,7 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 |---|---|---|
 | `/jobs` | Everyone | Jobs: the jobs, your levels, and how to take one |
 | `/jobs crew` | Everyone | Your crew: workers who gather while you are away |
+| `/jobs import` | Everyone | Copy players' levels from another jobs mod (admins) |
 | `/jobs info` | Everyone | Your jobs and what they paid today |
 | `/jobs join` | Everyone | Take a job |
 | `/jobs learn` | Everyone | Learn one rank of a job skill |
@@ -279,7 +284,7 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/claims forgive` | Everyone | Forgive a member's tax debt (owner or assistant) |
 | `/claims info` | Everyone | Your party and its land in chat |
 | `/claims invite` | Everyone | Invite a player to your party |
-| `/claims join` | Everyone | Join a party that invited you or is open |
+| `/claims join` | Everyone | Join the party that invited you last, or type its name after it |
 | `/claims kick` | Everyone | Remove a member from your party |
 | `/claims leave` | Everyone | Leave your party |
 | `/claims list` | Everyone | The parties with the most land |

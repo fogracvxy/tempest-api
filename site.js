@@ -66,6 +66,27 @@
       Object.keys(byId).forEach(function (id) { var h = document.getElementById(id); if (h) observer.observe(h); });
     }
 
+    // Pictures with numbers: the number and its line light up together
+    document.querySelectorAll('.tour').forEach(function (tour) {
+      function pick(n) { tour.querySelectorAll('[data-n]').forEach(function (e) { e.classList.toggle('on', e.getAttribute('data-n') === n); }); }
+      tour.querySelectorAll('[data-n]').forEach(function (e) {
+        e.addEventListener('click', function () { pick(e.getAttribute('data-n')); });
+        e.addEventListener('mouseenter', function () { pick(e.getAttribute('data-n')); });
+      });
+    });
+
+    // A click makes a picture bigger; a click or Escape closes it
+    function close() { var open = document.querySelector('.big-picture'); if (open) open.remove(); }
+    document.querySelectorAll('.shot img, figure img').forEach(function (img) {
+      if (img.closest('a')) return;
+      img.addEventListener('click', function () {
+        var box = document.createElement('div'), big = document.createElement('img');
+        box.className = 'big-picture'; big.src = img.src; big.alt = img.alt;
+        box.appendChild(big); box.onclick = close; document.body.appendChild(box);
+      });
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+
     // Search: pages and their sections, from search.json
     var input = document.getElementById('q');
     var box = document.getElementById('results');

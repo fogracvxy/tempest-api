@@ -5,22 +5,32 @@ How the Tempest plugins work in game, for server owners and admins: commands, pe
 The pages in this section are made from the plugins themselves: the commands, the `/tempest` settings with their
 explanations, and the `/guide` pages players read. They say exactly what the game says.
 
+**New to this?** [Your first server, step by step](first-server.html) explains the same with every click and pictures.
+
 ## Install
 
-1. Put **Tempest Core** in your server's `mods` folder. Every other Tempest plugin needs it.
+1. Put the newest **Tempest Core** (free) in the `mods` folder. Every other Tempest plugin needs it. On a server the
+   `mods` folder is next to `universe`; for your own world on Windows it is `%APPDATA%\Hytale\UserData\Mods`.
 2. Put the plugins you want next to it. Each one works on its own; together they connect (quests count crates,
    events boost the shop, jobs pay more for what contracts want, and so on).
 3. Money comes from **Tempest Economy (Coins)**, or from any economy plugin through VaultUnlocked.
 4. Start the server. Each plugin makes its files under `universe/mods` with safe defaults.
 
+**Updating? Always update Tempest Core first.** With an older Core the server does not start and says "UPDATE TEMPEST
+CORE". Delete the old Core jar, put in the new one, start again. Your world and data are safe. Keep one jar per plugin:
+never two versions, never the free and the Pro jar together.
+
 ## First steps
 
-1. Open **`/tempest`** as an admin. A new server's first admin gets the **setup wizard**: pick what kind of server you
+1. Become an admin, once. On a server: join, then type `op add YourName` in the server console. In your own world: type
+   `/op self` (a second time takes it away again). With a permissions plugin such as LuckPerms: give yourself
+   `tempest.admin`.
+2. Type **`/tempest`**. A new server's first admin gets the **setup wizard**: pick what kind of server you
    run and it sets the plugins up to match. It opens again any time with `/tempest setup`.
-2. Read **`/guide`** as your players will see it.
-3. Check your prices with **`/tempest doctor`**, which finds ways players could make money from nothing.
-4. Try things as a player with **`/playerview`** (`/playerview` again to stop).
-5. With Hytale Update 8, add keys to the game's Controls: [Hytale Update 8](update-8.html).
+3. Read **`/guide`** as your players will see it.
+4. Check your prices with **`/tempest doctor`**, which finds ways players could make money from nothing.
+5. Try things as a player with **`/playerview`** (`/playerview` again to stop).
+6. With Hytale Update 8, add keys to the game's Controls: [Hytale Update 8](update-8.html).
 
 Stuck? [Help and problems](help.html). What players can do: [For players](players.html).
 

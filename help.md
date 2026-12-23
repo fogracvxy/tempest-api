@@ -18,10 +18,29 @@ Answers to what server owners ask most, and how to get help fast.
 The server log names it. Almost always:
 
 - **Tempest Core is missing.** Every Tempest plugin needs Core in the same `mods` folder.
-- **Core is older than the plugin needs.** A plugin loads with an older Core and tells admins on join which features
-  wait for a newer one; update Core from [CurseForge](https://www.curseforge.com/hytale/mods/tempest-core).
+- **Core is too old.** The server does not start and says "UPDATE TEMPEST CORE". Get the newest Core (free) from
+  [CurseForge](https://www.curseforge.com/hytale/mods/tempest-core), delete the old Core jar from `mods`, put in the new
+  one and start again. Your world and data are safe.
 - **Two versions of one plugin.** Keep one jar per plugin in `mods` (a Pro jar replaces the free one; do not keep
   both).
+
+## Never reload Tempest Core in a running world
+
+After an update, **stop the server and start it again**. Do not use `/plugin reload` for Tempest Core: Hytale then stops every
+other Tempest plugin and does not start them again. Crates, stalls, cash machines and slot machines turn into purple blocks,
+and the world can be saved like that.
+
+**Did you do it already?** Do not leave the world and do not stop the server yet. Type these four, one by one, and the blocks
+come back:
+
+```
+/plugin load AtomicTempest:Coins
+/plugin load AtomicTempest:Shop
+/plugin load AtomicTempest:Crates
+/plugin load AtomicTempest:SlotMachine
+```
+
+Then restart, so that the other plugins start again too. If blocks are missing after that, put back your last world backup.
 
 ## Prices do not work, or "economy: none"
 

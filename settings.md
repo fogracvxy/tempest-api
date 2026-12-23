@@ -37,6 +37,14 @@ Setting.text("Command per kill", true, () -> config.command, v -> config.command
         .permission("tempest.admin")   // staff with only tempest.admin.dragons see it but cannot change it
 ```
 
+A toggle or number the server cannot take now is turned down with `refused` (API version 58): give back a whole sentence that
+says why, or null when the value is fine. The menu shows the sentence and the saved value again. A toggle's value is 1 or 0.
+
+```java
+Setting.toggle("Save in a database", config::isDatabase, config::setDatabase)
+        .refused(value -> value == 1 && !connected() ? "The database does not answer. Test the connection first." : null);
+```
+
 Where there are only a few right answers, give admins a dropdown instead of a number or a code (API 3):
 
 ```java

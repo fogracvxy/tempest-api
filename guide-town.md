@@ -2,6 +2,63 @@
 
 Features the town unlocks, and the mayor.
 
+## Start in 3 steps
+
+1. **Get the files.** Download Tempest Town and Tempest Core. All of it is free. Put the files in the `mods` folder of your server.
+2. **Start your server** and join it.
+3. **Type `/town`.** An example is there. Choose what your players have to unlock.
+
+Never done this before? [Your first server, step by step](first-server.html) shows every click.
+
+## See how it works
+
+These are the real menus. **Click a number** in a picture, or a line below it, to see what belongs together. Click a picture to make it bigger.
+
+### Build a bank. Unlock the bank.
+
+You decide what is closed at first. When your players finish the bank building, savings interest opens for everyone. So your server grows with its players.
+
+<div class="shot"><img src="assets/guide/town_player-fe3da7b7.webp" width="1500" height="1202" alt="Build a bank. Unlock the bank." loading="lazy"></div>
+
+1. Type /town and choose what to unlock
+2. Say what players have to do for it
+3. They do it, and it opens for everyone
+
+### Your server grows with its players
+
+It turns your server into one big shared game, with a goal that everybody understands.
+
+<div class="pcards"><div class="pcard"><div class="shot"><img src="assets/guide/game114-d1423140.webp" width="883" height="1015" alt="Players build" loading="lazy"></div><b>1. Players build</b><span>They bring blocks for a building with Tempest Projects, or reach a different goal.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/town_player-b835f4d0.webp" width="900" height="858" alt="The town unlocks" loading="lazy"></div><b>2. The town unlocks</b><span>The whole server gets the good news, and each player reads it in their own language.</span></div><div class="pcard"><div class="shot"><img src="assets/guide/coins_bank_deposit-53d610a0.webp" width="900" height="865" alt="A feature opens" loading="lazy"></div><b>3. A feature opens</b><span>For example interest on savings, stalls for players, new jobs, or your own command.</span></div></div>
+
+### Everyone sees what comes next
+
+Every player can look this up with /town, and knows what to help with next.
+
+<div class="tour"><div class="shot"><img src="assets/guide/town_season-b3e7a2bf.webp" width="1500" height="1202" alt="Everyone sees what comes next" loading="lazy"><button class="spot" type="button" style="left:97.0%;top:36.0%" data-n="1" aria-label="What is open">1</button><button class="spot" type="button" style="left:97.0%;top:50.0%" data-n="2" aria-label="What is missing">2</button><button class="spot" type="button" style="left:97.0%;top:21.0%" data-n="3" aria-label="Seasons (Pro)">3</button></div><ol><li data-n="1"><b>What is open</b> A green mark means it is unlocked. Below it you read what it gives to everyone.</li><li data-n="2"><b>What is missing</b> You see what is needed, for example "Town hall 37%", so everyone knows where to help.</li><li data-n="3"><b>Seasons (Pro)</b> The town starts again after a while, and the three best builders win prizes. It is never finished.</li><li data-n="4"><b>Your own unlocks</b> It can wait for a building, a date, enough different helpers, or a level.</li></ol></div>
+
+### Make your own unlocks in game
+
+You decide what the town can open, from a market to a command of your own.
+
+<div class="tour"><div class="shot"><img src="assets/guide/town_edit-32adec3b.webp" width="1500" height="1202" alt="Make your own unlocks in game" loading="lazy"></div><ol><li data-n="1"><b>What it takes</b> Choose a building, how many different players must help, a date, or another unlock first.</li><li data-n="2"><b>What it gives</b> Switch on a part of a Tempest plugin, or run a command for any other plugin.</li><li data-n="3"><b>On, off or automatic</b> Automatic waits for the players. With On or Off you decide it yourself at any time.</li><li data-n="4"><b>Your words</b> Choose the icon and the name, and write the message that everybody will read.</li></ol></div>
+
+## Everything it can do
+
+It connects all plugins to one story: the town that your players make bigger.
+
+<div class="tiles"><div class="tile"><b>One town for all</b><span>Nobody has to join anything. The whole server works together.</span></div><div class="tile"><b>Up to 100 unlocks</b><span>All made in game, with your own names and icons.</span></div><div class="tile"><b>Buildings as goals</b><span>With Tempest Projects players really build what they unlock.</span></div><div class="tile"><b>Other goals</b><span>A date, enough different helpers, a level, or another unlock.</span></div><div class="tile"><b>Opens features</b><span>Interest, player stalls, jobs, better pay and more in other plugins.</span></div><div class="tile"><b>Runs your commands</b><span>So it can open something in any other plugin as well.</span></div><div class="tile"><b>Everybody knows</b><span>The news comes in chat, each player in their own language.</span></div><div class="tile"><b>No bad surprise</b><span>After installing nothing changes, until you decide it.</span></div><div class="tile"><b>Seven leveling buildings</b><span>Training Grounds, Academy, Arena and more, in one click.</span></div><div class="tile"><b>Seasons (Pro)</b><span>The buildings come down, and players build them up again.</span></div><div class="tile"><b>Prizes (Pro)</b><span>The best three builders of the season win.</span></div><div class="tile"><b>Safe</b><span>All data is saved before a season, and you can look at what will happen.</span></div></div>
+
+## Free and Pro
+
+Every unlock is free. Pro makes a town that is never finished. You never have to buy it.
+
+| | Free | Pro |
+|---|---|---|
+| **Unlocks** | Up to 100 | Up to 100 |
+| **Buildings** | Built once | **Come down and open again** each season |
+| **Prizes** | – | **Season prizes** for the top three builders |
+
+
 ## For players
 
 The whole server is one town. There is nothing to found or join: everyone works on the same unlocks, and the town
