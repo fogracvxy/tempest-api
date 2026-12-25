@@ -142,17 +142,23 @@ The same help is in game, in your language: type `/guide` and pick the page. Thi
 
 Everything below is for the server's owner and staff: every command with who may use it, and every setting in `/tempest`.
 
+In `/guide`, admins also read:
+
+**Travel and kits**
+
+- /sethome makes a home where you stand, /home goes there. You can have 50, and open one to visitors.
+
 ## Commands
 
 | Command | Who can use it | What it does |
 |---|---|---|
 | `/back` | Everyone | To where you were before |
 | `/delhome` | Everyone | Removes a home |
-| `/delspawn` | `tempest.admin.essentials` | Admins: take a spawn away |
-| `/delwarp` | `tempest.admin.essentials` | Admins: removes a warp |
+| `/delspawn` | `essentials.admin.spawn` | Admins: take a spawn away |
+| `/delwarp` | `essentials.admin.warps` | Admins: removes a warp |
 | `/essimport` | `tempest.admin.essentials` | Admins: take over homes and warps of EliteEssentials |
 | `/fly` | `essentials.fly` | Fly, or stop flying |
-| `/freeze` | `essentials.staff` | For staff: hold a player still, or let them go |
+| `/freeze` | `essentials.staff.freeze` | For staff: hold a player still, or let them go |
 | `/god` | `essentials.god` | Nothing hurts you |
 | `/goto` | `essentials.goto` | Go to a player at once |
 | `/graves` | Everyone | Your graves: where they are and what is in them |
@@ -166,12 +172,12 @@ Everything below is for the server's owner and staff: every command with who may
 | `/playtime` | Everyone | How long you have played |
 | `/pvp` | Everyone | Choose whether you fight other players |
 | `/repair` | `essentials.repair` | Repair what you hold |
-| `/restore` | `tempest.admin.essentials` | Admins: a player's lost items and backups |
+| `/restore` | `essentials.admin.restore` | Admins: a player's lost items and backups |
 | `/rtp` | Everyone | To a random place |
 | `/seen` | Everyone | When a player was last here |
 | `/sethome` | Everyone | Makes a home where you stand |
-| `/setspawn` | `tempest.admin.essentials` | Admins: spawn is where you stand |
-| `/setwarp` | `tempest.admin.essentials` | Admins: makes a warp where you stand |
+| `/setspawn` | `essentials.admin.spawn` | Admins: spawn is where you stand |
+| `/setwarp` | `essentials.admin.warps` | Admins: makes a warp where you stand |
 | `/spawn` | Everyone | To spawn |
 | `/staff` | `essentials.staff` | Staff: who is here, notes, kick and ban |
 | `/stones` | Everyone | The travel stones you know |
@@ -204,7 +210,7 @@ Homes, warps, a way to other players and kits, all in one window: /travel. Works
 | Setting | What it does | Values |
 |---|---|---|
 | Essentials is on | Off: its commands do nothing. Homes, warps and kits are kept. | On or off |
-| Only with a permission | On: a player needs essentials.home, .warp, .spawn, .back, .player, .wild or .place for each way to travel. | On or off |
+| Only with a permission | On: a player needs essentials.home, .warp, .spawn, .back, .player, .wild, .place or .stone for each way to travel, .kit for kits, .grave for a grave and .open to open a home. | On or off |
 | Take over other mods' commands | Counts after a restart. Off: a command another mod already has, such as /home, stays with it. The game's own /warp and /spawn stay there as /hywarp and /hyspawn. | On or off |
 
 #### Homes
@@ -217,7 +223,7 @@ Players' own places.
 | Stand still first (seconds) | 0: at once. | 0 to 60 |
 | Pause before the next (seconds) | Counts from the last time they arrived. | 0 to 86400 |
 | Costs | Paid on leaving, and only when they arrive. Free without an economy. | 0 to 1000000000 |
-| Homes for each player | Ranks can have more: see Essentials travel. | 0 to 50 |
+| Homes for each player | The permission essentials.homes.10 gives a player 10 and essentials.homes.1 only one: the highest number they have counts. | 0 to 50 |
 | Homes over the limit still work | When a rank ran out. Off: only as many as they may have now, the first ones. None is ever deleted. | On or off |
 | Only where they may build | With a land claim plugin: no home on somebody else's land. | On or off |
 | Homes can be opened to visitors | A player opens a home, and everybody finds it in the window or with /visit: for shops and builds worth seeing. | On or off |
@@ -233,8 +239,9 @@ The server's own places. Make one in the window or with /setwarp.
 | Stand still first (seconds) | 0: at once. | 0 to 60 |
 | Pause before the next (seconds) | Counts from the last time they arrived. | 0 to 86400 |
 | Costs | Paid on leaving, and only when they arrive. Free without an economy. | 0 to 1000000000 |
+| Every warp needs its permission | On: a player only sees warps they have the permission for. That of the warp Market is essentials.warps.market, and essentials.warps.* is for all. | On or off |
 | Players can mark favourites | A star on each warp and open home in /travel. What a player marked comes first, just for them. | On or off |
-| Warps on the world map | Warps for some players only are never shown there. | On or off |
+| Warps on the world map | A warp for some players only is shown to nobody else. | On or off |
 
 #### Spawn
 
@@ -256,6 +263,7 @@ Make one in the window or with /kit create: everything you carry goes in, with e
 | Setting | What it does | Values |
 |---|---|---|
 | Players can take kits | How often, for whom and for how much: Edit beside the kit. One can be for new players. | On or off |
+| Every kit needs its permission | On: a player only sees kits they have the permission for. That of the kit Miner is essentials.kits.miner, and essentials.kits.* is for all. | On or off |
 
 
 ### Essentials travel
@@ -317,7 +325,7 @@ Better homes and shorter waits for some. Whoever has several permissions gets th
 
 | Setting | What it does | Values |
 |---|---|---|
-| Ranks | Homes: how many. Wait, Pause and Price: what is left of the usual one in percent, 0 is none. essentials.bypass has no limits at all. | Text |
+| Ranks | Homes: how many. Wait, Pause and Price: what is left of the usual one in percent, 0 is none. essentials.bypass has no limits at all; essentials.bypass.pause.home only takes the pause of /home away. The same goes for .wait and .price. | Text |
 
 #### Fair journeys
 
@@ -395,7 +403,7 @@ Small helpers, each with its command and most with a button in /travel. Admins m
 
 #### Staff
 
-/staff opens one window for helpers: who is here, notes, kick and ban for a time. Admins have it. Helpers need the permission essentials.staff, and essentials.staff.ban to ban.
+For helpers, /staff opens one window: who is here, notes, kick and ban for a time. Admins have it. Helpers need the permission essentials.staff to see it, and .staff.kick, .staff.freeze and .staff.ban for the rest.
 
 #### Peaceful players
 
@@ -493,7 +501,7 @@ What a death takes lies safe in a grave instead of on the ground. How much it ta
 | Their party may open it | With a land claim plugin that has parties. | On or off |
 | Everybody may open it after (minutes) | 0: never, it stays theirs. | 0 to 100000 |
 | Stays for (hours) | 0: until somebody opens it. | 0 to 8760 |
-| Graves for each player | With one more, the oldest is over. | 1 to 50 |
+| Graves for each player | With one more, the oldest is over. The permission essentials.graves.10 gives a player 10. | 1 to 50 |
 | When a grave is over, its things | Admins can still give them back with /restore. | Go to their mailbox, Fall on the ground, Are gone |
 | Where no grave can stand, things | In the void or deep in lava. | Go to their mailbox, Fall on the ground |
 | On their map | Each player sees only their own. | On or off |
@@ -513,7 +521,7 @@ A block to set up. Click it and choose another stone to go to.
 | Costs | Paid on leaving, and only when they arrive. Free without an economy. | 0 to 1000000000 |
 | Who sets them up | The permission is essentials.stones. | Everyone, With a permission, Admins |
 | Players can craft them | At the workbench. Off: only from you, a shop or a kit. | On or off |
-| Stones for each player | Admins and essentials.bypass have no limit. | 0 to 100 |
+| Stones for each player | The permission essentials.stones.5 gives a player 5. Admins and essentials.bypass have no limit. | 0 to 100 |
 | A stone must be found first | Players travel only to stones they have clicked once: a reason to explore. The pencil on a stone lets you make it known to all. Off: everybody knows every stone. | On or off |
 | From anywhere with /stones | Off: they have to stand at a stone. | On or off |
 | Into other worlds |  | On or off |

@@ -282,6 +282,7 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/claims disband` | Everyone | End your party and free its land |
 | `/claims flags` | Everyone | Show or hide the claim flags on your world map |
 | `/claims forgive` | Everyone | Forgive a member's tax debt (owner or assistant) |
+| `/claims home` | Everyone | To your party's home |
 | `/claims info` | Everyone | Your party and its land in chat |
 | `/claims invite` | Everyone | Invite a player to your party |
 | `/claims join` | Everyone | Join the party that invited you last, or type its name after it |
@@ -290,6 +291,7 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/claims list` | Everyone | The parties with the most land |
 | `/claims map` | Everyone | A map of the claims around you |
 | `/claims open` | Everyone | Let anyone join your party, on or off |
+| `/claims openhome` | Everyone | Opens the party's home to visitors, or closes it |
 | `/claims paytax` | Everyone | Pay what you owe your party in taxes |
 | `/claims plot` | Everyone | The plot you stand in: who holds it, its price and rent |
 | `/claims plotbuy` | Everyone | Buy the plot you stand in, for the price /claims plot shows |
@@ -305,6 +307,7 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/claims rule` | Everyone | Change a rule: /claims rule visitor doors on |
 | `/claims rules` | Everyone | Who may do what on your land |
 | `/claims select` | Everyone | Pick a chunk to claim (the map uses this) |
+| `/claims sethome` | Everyone | The party's home is where you stand |
 | `/claims show` | Everyone | Outline the claimed land around you |
 | `/claims tax` | Everyone | The tax each member pays the party each time (0 = none) |
 | `/claims town` | `tempest.admin.claims` | For admins: server land and its plots (create, claim, plot, price, rent, days, sell, evict, rules, delete, list) |
@@ -323,11 +326,11 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 |---|---|---|
 | `/back` | Everyone | To where you were before |
 | `/delhome` | Everyone | Removes a home |
-| `/delspawn` | `tempest.admin.essentials` | Admins: take a spawn away |
-| `/delwarp` | `tempest.admin.essentials` | Admins: removes a warp |
+| `/delspawn` | `essentials.admin.spawn` | Admins: take a spawn away |
+| `/delwarp` | `essentials.admin.warps` | Admins: removes a warp |
 | `/essimport` | `tempest.admin.essentials` | Admins: take over homes and warps of EliteEssentials |
 | `/fly` | `essentials.fly` | Fly, or stop flying |
-| `/freeze` | `essentials.staff` | For staff: hold a player still, or let them go |
+| `/freeze` | `essentials.staff.freeze` | For staff: hold a player still, or let them go |
 | `/god` | `essentials.god` | Nothing hurts you |
 | `/goto` | `essentials.goto` | Go to a player at once |
 | `/graves` | Everyone | Your graves: where they are and what is in them |
@@ -341,12 +344,12 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/playtime` | Everyone | How long you have played |
 | `/pvp` | Everyone | Choose whether you fight other players |
 | `/repair` | `essentials.repair` | Repair what you hold |
-| `/restore` | `tempest.admin.essentials` | Admins: a player's lost items and backups |
+| `/restore` | `essentials.admin.restore` | Admins: a player's lost items and backups |
 | `/rtp` | Everyone | To a random place |
 | `/seen` | Everyone | When a player was last here |
 | `/sethome` | Everyone | Makes a home where you stand |
-| `/setspawn` | `tempest.admin.essentials` | Admins: spawn is where you stand |
-| `/setwarp` | `tempest.admin.essentials` | Admins: makes a warp where you stand |
+| `/setspawn` | `essentials.admin.spawn` | Admins: spawn is where you stand |
+| `/setwarp` | `essentials.admin.warps` | Admins: makes a warp where you stand |
 | `/spawn` | Everyone | To spawn |
 | `/staff` | `essentials.staff` | Staff: who is here, notes, kick and ban |
 | `/stones` | Everyone | The travel stones you know |
@@ -369,6 +372,13 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 
 | Command | Who can use it | What it does |
 |---|---|---|
+| `/afk` | Everyone | Say that you are away, or back again |
+| `/announce` | `colorednames.chat.announce` | Announce something to everyone |
+| `/chat` | Everyone | Open the chat window |
+| `/chathud` | Everyone | Choose how the chat sits on your screen |
+| `/chatimport` | `tempest.admin.colorednames` | Show what can be taken over from ChatHeads (admins) |
+| `/chatimport confirm` | `tempest.admin.colorednames` | Take over what the preview showed |
+| `/chatprivacy` | Everyone | What this server keeps about your chat |
 | `/names` (/colorednames, /namecolor) | Everyone | Pick the colour of your name |
 | `/names admin` | `tempest.admin.colorednames` | Give, take or block a player's name colour (admins) |
 | `/names buy` | Everyone | Buy a name colour |
@@ -379,6 +389,16 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/names style` | Everyone | Bold or italic name: bold, italic, bolditalic or off |
 | `/names try` | Everyone | Try a name colour for a moment before buying it |
 | `/names use` | Everyone | Show a name colour you have (or off) |
+| `/overhead` | Everyone | What you see and show over heads |
+| `/overhead bubbles` | Everyone | See what others write over their heads |
+| `/overhead mybubble` | Everyone | Show others what I write over my head |
+| `/overhead mysigns` | Everyone | Show signs over my head (AFK, writing, rank) |
+| `/overhead ownbubble` | Everyone | See my own words over my head, too |
+| `/overhead signs` | Everyone | See signs over others' heads (AFK, writing, rank) |
+| `/poll` | Everyone | Show the running poll |
+| `/poll start` | `colorednames.chat.poll` | Start a poll: question \| one \| two |
+| `/poll stop` | `colorednames.chat.poll` | End the poll and show the result |
+| `/vote` | Everyone | Vote in the poll |
 
 ## Slot machines
 

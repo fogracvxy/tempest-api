@@ -36,6 +36,7 @@
 - [Trade](guide-trade.md): Safe trades between players.
 - [Claims](guide-claims.md): Land claims for parties: protection, the claim page and map, taxes and upkeep.
 - [Essentials](guide-essentials.md): Homes, warps, kits, graves, travel stones, and what helps your staff.
+- [Essentials: permissions](essentials-permissions.md): Decide for each group and each player: how many homes, which warps and kits, who waits, who pays, and who helps you. Works with LuckPerms and with the game's own groups.
 - [Coloured names](guide-colorednames.md): Names in colour, prefixes, titles, nicknames and chat styles, in chat and over heads.
 - [Slot machines](guide-slots.md)
 - [Lottery](guide-lottery.md)

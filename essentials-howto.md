@@ -146,7 +146,7 @@ That is enough. Everything below is for later.
 | **A word about it** | One sentence that players read, such as "All player stalls, open day and night" |
 | **Picture** | Click and type a word, such as `sword` |
 | **Price** | What a journey costs. 0 is free |
-| **Permission** | Leave it empty: everybody may come. Or write `warp.vip`: only players with this permission even see it |
+| **Permission** | Leave it empty: everybody may come. Or write `warp.vip`: only players with this permission even see it. [More about permissions](essentials-permissions.html) |
 | **On the map** | Shows the warp on everybody's map |
 
 ### Make a kit
@@ -211,6 +211,16 @@ Too many stones? In `/tempest`, tab **Graves and travel stones**, you choose who
 > player first.
 
 Backups are made when a player joins, just before a death, and every 30 minutes. They hold what players carry, not what is in chests.
+
+### More homes for VIPs, and other permissions
+
+With a permissions plugin such as LuckPerms, or the game's own groups, one word is enough. `essentials.homes.10` gives a group 10 homes:
+
+```
+/lp group vip permission set essentials.homes.10
+```
+
+Every warp, every kit, every tool and every pause has such a word. All of them, with the commands to type: [Essentials: permissions](essentials-permissions.html).
 
 ### Ranks: more for some players
 
@@ -307,7 +317,8 @@ Type **`/staff`**. You see who is here. Press **OPEN**, or write the name of som
 
 Kick and ban ask once more before they do it. Every ban is written down with your name.
 
-**Make somebody a helper** without making them an admin: give them the permission `essentials.staff`. For bans they also need `essentials.staff.ban`.
+**Make somebody a helper** without making them an admin: give them the permission `essentials.staff`. It opens the page and lets them write notes. Add `essentials.staff.freeze`, `essentials.staff.kick` and
+`essentials.staff.ban` for the buttons they may use.
 Helpers can never kick or ban an admin.
 
 ## Good to know
