@@ -37,7 +37,7 @@ each page shows the real menus with an explanation of every button.
 
 ### Land and the town
 
-<div class="cards"><a class="card" href="guide-claims.html#for-players"><b>Claims</b><span>Your party's land: claim it, set who may do what, grow it</span></a><a class="card" href="guide-town.html#for-players"><b>Town</b><span>What the town unlocks as it grows, the mayor, seasons</span></a><a class="card" href="guide-projects.html#for-players"><b>Town projects</b><span>Buildings everyone builds together, block by block</span></a></div>
+<div class="cards"><a class="card" href="guide-essentials.html#for-players"><b>Getting around (Essentials) - coming soon</b><span>Homes, warps, visiting friends, kits, your grave, travel stones</span></a><a class="card" href="guide-claims.html#for-players"><b>Claims</b><span>Your party's land: claim it, set who may do what, grow it</span></a><a class="card" href="guide-town.html#for-players"><b>Town</b><span>What the town unlocks as it grows, the mayor, seasons</span></a><a class="card" href="guide-projects.html#for-players"><b>Town projects</b><span>Buildings everyone builds together, block by block</span></a></div>
 
 ### Games of luck
 

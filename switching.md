@@ -43,6 +43,17 @@ copied.
 Copying from YAS Currency, EliteEssentials, EconomyAPI and Coins & Markets needs Tempest Economy newer than 2.7.2 (the
 next release). Ecotale, PJ Money and EssentialsPlus work with 2.7.2 already.
 
+## Homes, warps and spawns from EliteEssentials
+
+This is part of [Tempest Essentials](guide-essentials.html), which is not out yet.
+
+1. Add Tempest Core and Tempest Essentials, and start the server.
+2. Type `/essimport`: it counts the homes, warps and spawns in `mods/EliteEssentials` and changes nothing.
+3. Type `/essimport confirm` to bring them over. Nothing you already have is changed, and the old files are only read.
+
+Kits are not brought over: carry the items and type `/kit create` and a name. A server that kept its EliteEssentials data in a
+database has no homes in those files.
+
 ## Moving from Coins & Markets
 
 Coins & Markets keeps its money in coins players carry, in their inventory and Coin Pouch, and only sees them while

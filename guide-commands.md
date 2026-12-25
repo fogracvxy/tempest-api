@@ -317,6 +317,54 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/claims worktax` | Everyone | The party's share of members' job pay, in percent |
 | `/claims zone` | Everyone | Leaders: no monsters spawning, or safe from monsters, on your land (-) or an area |
 
+## Essentials
+
+| Command | Who can use it | What it does |
+|---|---|---|
+| `/back` | Everyone | To where you were before |
+| `/delhome` | Everyone | Removes a home |
+| `/delspawn` | `tempest.admin.essentials` | Admins: take a spawn away |
+| `/delwarp` | `tempest.admin.essentials` | Admins: removes a warp |
+| `/essimport` | `tempest.admin.essentials` | Admins: take over homes and warps of EliteEssentials |
+| `/fly` | `essentials.fly` | Fly, or stop flying |
+| `/freeze` | `essentials.staff` | For staff: hold a player still, or let them go |
+| `/god` | `essentials.god` | Nothing hurts you |
+| `/goto` | `essentials.goto` | Go to a player at once |
+| `/graves` | Everyone | Your graves: where they are and what is in them |
+| `/heal` | `essentials.heal` | Full health and stamina |
+| `/home` | Everyone | To your home |
+| `/homes` | Everyone | All your homes |
+| `/invsee` | `essentials.invsee` | See what a player carries |
+| `/kit` | Everyone | Takes a kit |
+| `/kits` | Everyone | All kits |
+| `/near` | `essentials.near` | Who is close by |
+| `/playtime` | Everyone | How long you have played |
+| `/pvp` | Everyone | Choose whether you fight other players |
+| `/repair` | `essentials.repair` | Repair what you hold |
+| `/restore` | `tempest.admin.essentials` | Admins: a player's lost items and backups |
+| `/rtp` | Everyone | To a random place |
+| `/seen` | Everyone | When a player was last here |
+| `/sethome` | Everyone | Makes a home where you stand |
+| `/setspawn` | `tempest.admin.essentials` | Admins: spawn is where you stand |
+| `/setwarp` | `tempest.admin.essentials` | Admins: makes a warp where you stand |
+| `/spawn` | Everyone | To spawn |
+| `/staff` | `essentials.staff` | Staff: who is here, notes, kick and ban |
+| `/stones` | Everyone | The travel stones you know |
+| `/tools` | Everyone | Small helpers in one window |
+| `/top` | `essentials.top` | Up to the surface |
+| `/tpa` | Everyone | Asks a player if you may come |
+| `/tpaccept` | Everyone | Says yes to a request |
+| `/tpahere` | Everyone | Asks a player to come to you |
+| `/tpatoggle` | Everyone | Requests of others on or off |
+| `/tpdeny` | Everyone | Says no to a request |
+| `/tphere` | `essentials.tphere` | Bring a player to you |
+| `/trash` | Everyone | Throw items away for good |
+| `/travel` | Everyone | Homes, warps, players and kits |
+| `/vanish` | `essentials.vanish` | Nobody sees you |
+| `/visit` | Everyone | To another player's open home |
+| `/warp` | Everyone | To a warp of the server |
+| `/warps` | Everyone | All warps and open homes |
+
 ## Coloured names
 
 | Command | Who can use it | What it does |

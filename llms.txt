@@ -34,6 +34,7 @@
 - [The Jobs crew](crew.md): Workers who gather for your players, even while they are offline. New in Jobs 1.6.0.
 - [Trade](guide-trade.md): Safe trades between players.
 - [Claims](guide-claims.md): Land claims for parties: protection, the claim page and map, taxes and upkeep.
+- [Essentials](guide-essentials.md): Homes, warps, kits, graves, travel stones, and what helps your staff.
 - [Coloured names](guide-colorednames.md): Names in colour, prefixes, titles, nicknames and chat styles, in chat and over heads.
 - [Slot machines](guide-slots.md)
 - [Lottery](guide-lottery.md)

@@ -36,6 +36,7 @@ holograms...): they never break what a server already has. Core, Economy and eve
 | Tempest Projects | Buildings the players build together, block by block, from donations | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-projects) |
 | Tempest Town | Features the town unlocks as it grows, and a mayor | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-town) |
 | Tempest Claims | Land claims for parties: protection, the claim page and map, taxes and upkeep | Free | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-claims) |
+| Tempest Essentials (coming soon) | Homes, warps, teleport requests, random places, kits, [graves and travel stones](guide-essentials.html), backups of what players carry, a page for staff | Free | Not out yet: [Discord](https://discord.gg/Q9PNVCMZXK) tells you first |
 | Tempest Trade | Safe trades between two players, with a countdown | Free | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-trade) |
 | Tempest Holograms | Floating text, top lists, pictures and statues | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-holograms) |
 | Tempest ColoredNames | Names in colour, prefixes, titles, nicknames and chat styles, in chat and over heads (Hytale Update 8); Pro adds rainbow names and auras | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-colorednames) |
