@@ -12,6 +12,7 @@
 - [Your first server, step by step](first-server.md): Never installed a plugin before? Follow this page from top to bottom. You need no config files and no coding.
 - [For players](players.md): New on a server with the Tempest plugins? Start here: your first steps, then a page for everything you can do.
 - [Claims, explained](claims-howto.md): Protect your home so nobody can break it or steal from it, and protect your spawn with one command. With pictures, from the first click to the last setting.
+- [Essentials, explained](essentials-howto.md): Everything Tempest Essentials does, in plain words and step by step: for players, for the owner of a server, and for helpers. With the real menus.
 - [Add the items of any mod](tempest-connect.md): Tempest Connect finds the mods on your server and puts their items in your shop, crates and quests. You only click switches.
 - [News in your Discord](discord-news.md): Your server can post its big moments in your Discord channel by itself. It takes about two minutes, and you need no bot.
 

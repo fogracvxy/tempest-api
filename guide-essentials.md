@@ -60,7 +60,7 @@ Getting around, getting your things back, and helping your players. You can swit
 ## For players
 
 Essentials brings you home, to your friends and to the places of your server. Everything is in one window: type
-**`/travel`**.
+**`/travel`**. New to all this? [Essentials, explained](essentials-howto.html) shows every step with pictures.
 
 ### Your first home
 
