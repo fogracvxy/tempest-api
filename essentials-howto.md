@@ -2,8 +2,6 @@
 
 Everything Tempest Essentials does, in plain words and step by step: for players, for the owner of a server, and for helpers. With the real menus.
 
-> **Coming soon.** Tempest Essentials is finished and in its last tests. It will be free on CurseForge. The day it comes out is told first on [Discord](https://discord.gg/Q9PNVCMZXK).
-
 ## What is it?
 
 Essentials does three jobs:
@@ -63,6 +61,8 @@ Open `/travel` and click **WARPS**. A blue frame is a place of the server, a gre
 With commands: `/tpa Anna` asks to go to Anna, `/tpahere Anna` asks her to come, `/tpaccept` says yes and `/tpdeny` says no. You do not
 want to be asked? `/tpatoggle`, and again to allow it.
 
+**A good friend?** Click the little **star** on their card. From now on they can come to you without asking. Click it again to end it.
+
 ### The three quick buttons
 
 | Button | Command | Where it brings you |
@@ -101,6 +101,13 @@ To move it, break it and place it again.
 
 ![Your travel stones, with a pencil on your own](assets/guide/page-ess-stones.webp)
 
+### You need help from the staff
+
+Type **`/helpop`**, or open `/travel`, **TOOLS**, **Ask the staff for help**. Write what is wrong and press **SEND**. Nobody of the staff is here? They read it
+when they come, and the answer waits for you.
+
+![Your question waits, and you can take it back](assets/guide/page-ess-help.webp)
+
 ### Kits
 
 Open `/travel` and click **KITS**. A green frame means you can take it now: press **TAKE**. The others say why not, for example "Again in 5 h". No
@@ -113,6 +120,7 @@ room in your bag? The rest waits in your mailbox.
 | You moved, so you stay here | Press GO again and stand still until the bar is full |
 | You are in a fight. Wait | Nobody can travel out of a fight with another player. Wait 15 seconds after the last hit |
 | You can do this again in | Each way to travel has a short pause. The time is on the card |
+| No journey leads back to a fight between players | Another player killed you there. Walk, or ask a friend |
 | There is no safe place to stand there | Somebody built there, or there is lava or water. You paid nothing |
 | You can have 3 homes | Remove one first, or ask your server about ranks |
 | This is somebody else's land | You can only make a home where you are allowed to build |
@@ -151,9 +159,10 @@ That is enough. Everything below is for later.
 
 ### Make a kit
 
-1. **Put the things into your bag** that should be in the kit, and nothing else.
-2. Open **`/travel`**, click **KITS**, write a name and press **KIT OF WHAT I CARRY**.
-3. Press the **pencil** to say who gets it, and how often.
+1. Open **`/travel`**, click **KITS**, write a name and press **KIT OF WHAT I CARRY**. The kit's window opens, with everything you carry in it.
+2. **What is in it:** click the **X** of what does not belong there, or **EMPTY THE LIST** and begin anew. To add something, click its picture under "You carry this now", or search for any item in the list **+ Add an item**. The number is how many.
+3. **Who can take it:** the settings below. Everything is saved at once.
+4. **ALL KITS** brings you back. The **pencil** on a kit opens this window again.
 
 ![The settings of a kit](assets/guide/page-ess-kit.webp)
 
@@ -166,6 +175,7 @@ That is enough. Everything below is for later.
 | It costs something | **Price** |
 | Only for VIPs | **Permission**: for example `kit.vip` |
 | Armour is put on by itself | **Armour goes on at once** on |
+| Something else happens, too | **Commands it runs**, **+ Add command**: write `{player}` for the player's name |
 
 ### Spawns
 
@@ -201,7 +211,7 @@ Too many stones? In `/tempest`, tab **Graves and travel stones**, you choose who
 
 ### A player lost something
 
-1. Type **`/restore`** and press **OPEN** beside the player. They have left already? Type `/restore` and their name.
+1. Type **`/restore`** and press **OPEN** beside the player. A gold frame means there is something to give back. They have left already? Type a part of their name into the search.
 2. **LOST IN DEATHS** shows what their last deaths took. **GIVE BACK** sends it to their mailbox. This works once for each death.
 3. **BACKUPS** shows everything they carried at different times. **PUT BACK** gives them exactly that.
 
@@ -293,6 +303,7 @@ For each tool you choose who may use it: **Everyone**, **With a permission** or 
 | The night ends when half of the players sleep | **Essentials tools**, So many players must sleep: 50 |
 | Players who stand around for long make room | **Essentials tools**, Has to leave after |
 | No travelling in some worlds | **Essentials travel**, Worlds nobody travels to or from |
+| A restart every night, with a countdown for players | **Essentials tools**, Restart every day at: `04:00`. Your host must start the server again. By hand: `/restart 5` |
 | Travel costs coins | **Essentials** and **Essentials travel**, Costs, for each way |
 | Something not at all | Each way to travel has its own switch. Its button is gone for players, too |
 
@@ -304,6 +315,9 @@ Type **`/staff`**. You see who is here. Press **OPEN**, or write the name of som
 
 ![Everything about one player on one page](assets/guide/page-ess-staff.webp)
 
+**Somebody asked for help?** Their question is at the top, in gold. Press **LOOK**, help them, write an answer into the field and press **ANSWER, DONE**. They
+read it at once, or when they come back.
+
 | Button | What it does |
 |---|---|
 | **GO THERE** / **BRING HERE** | Brings you to the player, or the player to you |
@@ -311,6 +325,7 @@ Type **`/staff`**. You see who is here. Press **OPEN**, or write the name of som
 | **LOST ITEMS AND BACKUPS** | Gives back what they lost: see [A player lost something](#a-player-lost-something). Only for admins |
 | **HOLD STILL** | The player cannot move or do anything, only write. Talk to them. **LET GO** ends it |
 | **ADD A NOTE** | Write something for the other helpers |
+| **HOMES AND KITS** | Where the player left the server, and their homes, to go there. **ALLOW AGAIN** lets them take every kit anew |
 | **KICK** | Sends the player off. They can come back at once |
 | **BAN FOR** | 1 hour, 1, 7 or 30 days, or for good. What you wrote in the field is the reason the player reads |
 | **HIDE ME** | Nobody but staff sees you: not in the world, on the map or in the list |

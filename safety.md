@@ -98,6 +98,26 @@ SafeFiles.exists(path);                                            // also true 
 used instead.
 
 
+## Saving without holding up the game: `SaveSoon` (Core, API version 59)
+
+A file written on a world's thread stops that world for as long as the disk takes. `SaveSoon` writes in the background:
+many changes within two seconds become one save, the newest state wins, and a save that fails is tried again.
+
+```java
+private final SaveSoon saver = new SaveSoon("MyMod");
+
+saver.save(FILE, this::text);                      // returns at once; text() is called on the saving thread
+String text() { synchronized (lock) { return JsonFiles.toJson(data); } }   // your lock only while it reads
+
+public void shutdown() { saver.close(); }          // writes what is left, at most 5 seconds
+```
+
+For something that was paid for, wait before you tell the player: `saver.saveAndWait(FILE, this::text, 10_000)`. Take the
+money, mark the item, save, tell; when it answers false, give the money back and take the mark away. It waits for the
+disk, so never on a world's thread (a command's `execute` runs on a thread of its own; from a page use
+`CompletableFuture.supplyAsync` and come back with `world.execute`), and never while you hold the lock `text()` takes.
+
+
 ## Who really plays: `PlayerHealth` (API version 39)
 
 Core keeps, for each player, the first day they joined and the minutes they really played (time away from the
@@ -168,6 +188,21 @@ Creatures.is(store, ref);                    // any creature: mob, animal, trade
 `Later` waits on Core's timer, then hands the task to the world's queue (skipped if the world stopped, as before).
 A system's query can stay `NPCEntity.getComponentType()`: 0.8 still puts it on every creature, only its methods are
 gone. Check `CoreAPI.runningVersion() >= 37` before using them when your plugin may meet an older Core.
+
+
+## Keys in the game's Controls: `InputKeys` (Core, API version 48; keys that come and go 59)
+
+A key in your jar (`Server/InputActions/<id>.json`) is there even while the feature behind it is off. Define it instead when the
+feature starts:
+
+```java
+InputKeys.define(plugin, "Mymod_Open", "server.mymod.key.name", "server.mymod.key.desc", null);  // null: unbound; or "T"
+InputKeys.onPress(plugin, "Mymod_Open", player -> open(player));   // once, not each time it is defined
+InputKeys.undefine(plugin, "Mymod_Open");                          // the feature is off, and in shutdown()
+```
+
+False on Hytale 0.7, for an id another plugin has, or when the game does not take it (the log says why). Each word of the id
+starts with a capital. Not on a world's thread: it writes a small file.
 
 
 ## Other helpers

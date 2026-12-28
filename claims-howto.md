@@ -7,6 +7,9 @@ Protect your home so nobody can break it or steal from it, and protect your spaw
 The world is cut into squares of **32 x 32 blocks**, from the ground up to the sky. Such a square is called a **chunk**. When
 you **claim** a chunk, it is yours: other players cannot build, break blocks or open chests there, unless you let them.
 
+Since Claims 1.11.0 a server can also let you claim [exactly the blocks you choose](#claim-exactly-the-blocks-you-want), even
+a small garden.
+
 Land belongs to a **party**. A party is you and your friends. You play alone? Then you are a party of one, and the
 game makes it for you when you claim for the first time.
 
@@ -17,6 +20,7 @@ game makes it for you when you claim for the first time.
 | I want to protect | Use this | Who can do it |
 |---|---|---|
 | My house, alone or with friends | **`/claims`** | Every player |
+| A corner of my land, for one friend | [A plot](#give-a-friend-a-plot) | The party's owner |
 | Spawn, a town, shops, an arena | **`/claims protect`** | Admins only |
 | A whole lobby world | `/tempest`, **Claims**, "Add a world protected as a whole" | Admins only |
 
@@ -56,6 +60,52 @@ The arrows at the sides move the map. **-** and **+** zoom, and **BACK TO ME** b
 Now your friend can build on your land too. You only want to trust somebody without a party? Type
 `/claims trust <player>`.
 
+## Claim exactly the blocks you want
+
+> This needs Claims 1.11.0 and Core 1.20.0 or newer, and an admin has to switch it on: `/tempest`, **Claims**, "whole squares",
+> "exactly what they select" or "both". Nothing changes until then, and all land claimed before stays.
+
+1. Type **`/claims`** and press **EXACT BLOCKS**. The map comes closer.
+2. **Click one corner** of the land you want. A yellow **1** shows where it is.
+3. **Click the opposite corner.** It gets the **2**, and everything between them is yellow.
+4. Look on the right: it shows the size, the price and the daily upkeep. Then press **CLAIM**.
+
+![Two corners are clicked on the claim map, and the land between them is chosen](assets/guide/page-claims-exact.webp)
+
+- **+** makes the fields smaller, down to a single block, and **-** makes them bigger.
+- The white frame is only where your mouse is. **Yellow** is what you chose.
+- The height does not matter: land always goes from the bottom of the world to the sky.
+- **Would you rather walk?** Press **IN THE WORLD** and hit two blocks. The outline is green where you can claim and red where you cannot.
+- Small land costs little, because the price and the upkeep count by the block.
+
+### Give back only a part
+
+Click two corners on **your own** land, press **GIVE BACK**, and press it once more. Only what you chose goes back, and you get
+your share of its price. Whole squares of 32 x 32 blocks can only go back whole.
+
+Would a line of only 1 to 3 blocks be left beside it? Then that line goes back too. You see it dark on the map before you click.
+Admins can change the number: "Narrowest strip that may stay".
+
+### Give a friend a plot
+
+A **plot** is a part of your land for one player, even just 4 x 4 blocks. They build there and nowhere else.
+
+1. The party's owner types **`/claims give Anna`**, or presses **PLOTS** on the map.
+2. Click two corners on your own land and press **CREATE PLOT**.
+
+![A plot for a player, chosen on the map](assets/guide/page-claims-lot.webp)
+
+Point at a plot on the map to see whose it is and how big. **Add land** makes it bigger later. Taking it back takes only the
+right to build there: the land stays yours.
+
+### For admins: the numbers
+
+All in `/tempest`, **Claims**: the shortest and longest side, how many separate places a party may have, the free blocks between
+two parties, how far away players may claim, and whether parties may give plots.
+
+> **Tip:** Leave "Shortest side" at 8 and "Free blocks between two parties" at 8. Then nobody can wall in another player with thin lines
+> of land.
+
 ## Who may do what
 
 Type **`/claims rules`**, or press **RULES** on the map. Read the table like a sentence: "Visitors may not open chests."
@@ -84,7 +134,9 @@ own rules.
 - **Your own items come back to you.** Did you drop something on land that is not yours, or die there? You can pick it up
   again. Nobody else can take it. (Claims 1.9.3 or newer. Admins can switch it off in `/tempest`, **Claims**, "Players can
   take back their own items".)
-- **Give land back:** stand on it and type `/claims unclaim`.
+- **Give land back:** stand on it and type `/claims unclaim`, or choose it on the map.
+- **Your horse, cart or boat stays yours** on your land: strangers cannot ride it away. Whoever rode in can always ride out.
+  (Claims 1.11.0 or newer.)
 - **Explosions** break nothing on claimed land, whoever lit them, unless the server changed that.
 
 ### Your party grows: renown

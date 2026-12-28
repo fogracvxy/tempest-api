@@ -85,6 +85,23 @@ if (CoreAPI.runningVersion() >= 56) {   // in a class Main reaches only after th
 }
 ```
 
+Since API version 59: `PlayerHeads.onDrawn(uuid -> ...)` tells when a head is there, so a page that showed `UNKNOWN` can ask
+for the path again (called on the drawing thread; `stopListening` in `shutdown()`). `PlayerHeads.pathNow(viewer, uuid)` is
+`path` without ever reading a file: use it on a timer or for every chat line.
+
+### Your own pictures: `Pictures` (Core, API version 59)
+
+Pictures in your jar need nothing. For one made or added while the server runs:
+
+```java
+Pictures.add("mymod-crown", bytes);                    // a PNG up to 256x256 and 128 KB; answers ADDED or why not
+String path = Pictures.path(viewer, "mymod-crown");    // sent to this viewer the first time; null: none
+if (path != null) cmd.set("#Row #Icon.AssetPath", path);
+Pictures.removeAll("mymod-");                          // in shutdown()
+```
+
+`add` looks at every pixel: not on a world's thread. Nothing is kept on disk, so add yours again at each start.
+
 ### Every player's catches: `FishLog` (Core, API version 55)
 
 Core keeps a fishing log from every mod at once: for each player the catches, fish, trash, treasure, monsters, perfect

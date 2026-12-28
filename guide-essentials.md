@@ -2,8 +2,6 @@
 
 Homes, warps, kits, graves, travel stones, and what helps your staff.
 
-> **Coming soon.** Tempest Essentials is finished and in its last tests. It will be free on CurseForge. The day it comes out is told first on [Discord](https://discord.gg/Q9PNVCMZXK).
-
 ## Start in 3 steps
 
 1. **Get the files.** Download Tempest Essentials and Tempest Core. All of it is free. Put the files in the `mods` folder of your server.
@@ -101,6 +99,7 @@ one at a workbench, place it, and give it a name.
 | `/back` | To where you were before |
 | `/delhome` | Removes a home |
 | `/graves` | Your graves: where they are and what is in them |
+| `/helpop` | Ask the staff for help |
 | `/home` | To your home |
 | `/homes` | All your homes |
 | `/kit` | Takes a kit |
@@ -163,6 +162,7 @@ In `/guide`, admins also read:
 | `/goto` | `essentials.goto` | Go to a player at once |
 | `/graves` | Everyone | Your graves: where they are and what is in them |
 | `/heal` | `essentials.heal` | Full health and stamina |
+| `/helpop` | Everyone | Ask the staff for help |
 | `/home` | Everyone | To your home |
 | `/homes` | Everyone | All your homes |
 | `/invsee` | `essentials.invsee` | See what a player carries |
@@ -172,6 +172,7 @@ In `/guide`, admins also read:
 | `/playtime` | Everyone | How long you have played |
 | `/pvp` | Everyone | Choose whether you fight other players |
 | `/repair` | `essentials.repair` | Repair what you hold |
+| `/restart` | `tempest.admin` | Admins: plan a restart everybody is told of |
 | `/restore` | `essentials.admin.restore` | Admins: a player's lost items and backups |
 | `/rtp` | Everyone | To a random place |
 | `/seen` | Everyone | When a player was last here |
@@ -281,6 +282,7 @@ To where they were before the last journey.
 | Pause before the next (seconds) | Counts from the last time they arrived. | 0 to 86400 |
 | Costs | Paid on leaving, and only when they arrive. Free without an economy. | 0 to 1000000000 |
 | Also to where they died | Off: /back only goes back before a journey, so what a death took stays harder to get. | On or off |
+| Also to where another player killed them | Off: nobody is back at the winner of a fight within seconds. Counts for the way to a grave, too. | On or off |
 
 #### To other players
 
@@ -294,6 +296,7 @@ One asks, the other says yes. A hidden admin counts as not here.
 | Costs | Paid on leaving, and only when they arrive. Free without an economy. | 0 to 1000000000 |
 | A request waits (seconds) | After that it is gone. | 10 to 600 |
 | After a no, ask again (seconds) | So nobody is asked again and again. 0: at once. | 0 to 3600 |
+| Friends may come without asking | A player marks a friend with the star on their card in /travel. Never into a fight, and who takes no requests stays alone. | On or off |
 
 #### Random place
 
@@ -398,12 +401,27 @@ Small helpers, each with its command and most with a button in /travel. Admins m
 | Hidden: for whom | /vanish  -  essentials.vanish | With a permission, Nobody |
 | Hidden: pause (seconds) |  | 0 to 86400 |
 | Hidden: price |  | 0 to 1000000000 |
+| Ask the staff: for whom | /helpop  -  essentials.helpop | Everyone, With a permission, Nobody |
+| Ask the staff: pause (seconds) |  | 0 to 86400 |
+| Ask the staff: price |  | 0 to 1000000000 |
 | Flying: how many times faster at most | /fly 2 is twice as fast. Admins may go up to 10. | 1 to 10 |
 | Near means (blocks) | For /near. Hidden admins are never named. | 10 to 10000 |
 
 #### Staff
 
 For helpers, /staff opens one window: who is here, notes, kick and ban for a time. Admins have it. Helpers need the permission essentials.staff to see it, and .staff.kick, .staff.freeze and .staff.ban for the rest.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Hidden admins come back hidden | Who leaves while hidden with /vanish is hidden from the first moment when they join again, and reads it. Off: leaving ends it. | On or off |
+
+#### Restarts
+
+Everybody is told from ten minutes before, down to the last seconds. /restart 5 plans one in five minutes, /restart stop calls it off.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Restart every day at | Such as 04:00, 16:00, by the server's own clock. The plugin only stops the server: your host or start script must start it again. Empty: never. | Text |
 
 #### Peaceful players
 

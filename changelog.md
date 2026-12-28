@@ -2,6 +2,117 @@
 
 Every release of the Tempest plugins, newest first.
 
+## 2026-12-28
+
+### Core 1.20.0
+
+- New: choose an area by hitting two corners, by so many blocks around you, or with the game's own selection tool. Land claims use it first; switch it on or off in /tempest, Choosing areas.
+- Look at a block and click, also from far away: the outline follows your eyes, a panel says what to do next, green can be used and red cannot. Right click opens the window again, and nothing you chose is lost when you close it.
+- Fixed: in rare cases two payments at the same moment (a contract delivered while somebody bought lottery tickets, or a claim's taxes) could stop the server until a restart.
+- Fixed: /plugin reload could freeze the whole server when a player had just joined, or an admin had a page with a command list open.
+- Typing in a text field of /tempest, General no longer sends all texts to all players with every letter.
+- An open /tempest follows when a plugin's tabs come or go (a plugin reloaded, a leveling mod started), and a click in an outdated menu never changes another setting.
+- In the hub, a hit that is refused no longer pushes anybody.
+- More admin texts and hints of /tempest are translated into every language.
+
+### Coins 2.10.4
+
+- Fixed: a /pay and a quest reroll of the same player at the same moment could wait for each other for ever.
+
+### Quests 1.10.2
+
+- Fixed: /plugin reload could freeze the server when an admin opened the goal editor at that moment.
+
+### Pass 1.6.4
+
+- Claim all saves once instead of once per reward: with a shared database the world no longer waits for each one. When the server cannot save, the player is told so.
+
+### Events 1.7.4
+
+- Fixed: /plugin reload could freeze the server when an admin opened the event editor at that moment.
+
+### Jobs 1.6.3
+
+- Fixed: /plugin reload could freeze the server when a player opened the jobs page at that moment.
+
+### Claims 1.11.0
+
+- New: claim exactly the blocks you choose. In /tempest, Claims you decide whether players claim whole squares (as before), exactly what they select, or both. All land claimed so far stays as it is, also when you switch.
+- New: choose exact blocks on the claim map. Press Exact blocks, zoom in as far as a single block, and click two corners.
+- New: click two corners on your own land there to give back just that part, and get your share of the price back.
+- New: give a player a plot on your land, also just 4 x 4 blocks. Plots on the claim page, or /claims give Anna, then two corners on the map or in the world. They build there and nowhere else. Add land makes a plot bigger later.
+- Land that cannot be claimed shows in red with the reason, and one button takes the biggest part of your choice that can.
+- Two corners are enough, at any height: the land always goes from the bottom of the world to the sky. The window shows blocks, price and daily upkeep before anybody pays.
+- Small land costs little: price and upkeep count by the block. Shortest and longest side, the distance to other parties, how many separate places, the price of a block and more are settings.
+- A list of all your pieces: see each one in the world, give back a whole one or a part of it.
+- Whole squares can be chosen by two corners too (Choose an area, on the claim map), and admins protect a place the same way.
+- Better protected: strangers no longer ride away with horses, carts and boats, or break the carts and boats. Whoever rode in can always ride out.
+- A free bed on players' land becomes the respawn point only of those who may use things there. Hit a stranger's bed on your land to get it back.
+- Many more gaps in the protection of claimed land closed, among them items on the ground, chests, animals, coops, doors and water at a border. We recommend this update to every server.
+- Bought chunks stay with a party as long as its land needs them, and come back by themselves. Nobody loses land.
+- Before you ally with a party that anybody can join, and before /claims disband, Claims says what it means and asks once more.
+- Days on which the server was off no longer count as days without paying or playing.
+- Fixed: a party that could not pay and then gave back all its land could never claim again.
+- Fixed: /claims buy took money although the party was already at the server's hard limit.
+- After the update: a horse that a visitor left on your land before is not known yet. Ride it out for them once. A party with an inn allows visitors "use", so that they can sleep in its free beds.
+- Going back to an older Claims later: land claimed exactly is not protected while the older version runs. It is kept, and is there again after updating.
+
+## 2026-12-25
+
+### Core 1.19.1
+
+- **Important fix for Hytale 0.8: changing a setting on the General tab of `/tempest`, such as the board title, could freeze the whole server.** Please update.
+
+## 2026-12-25
+
+### Core 1.19.0
+
+- **Ready for the new Tempest Essentials:** homes, warps, kits, graves and travel stones. Update Core first, then the other plugins.
+- Your map can show places that only one player sees, such as their own grave or a warp they have the permission for.
+- `/tempest doctor` warns you when a shop buys an item that players can multiply by crafting.
+- An admin who is hidden counts as not here, in every Tempest plugin that asks who is online.
+- In `/tempest`, the name of each plugin stands right over its tabs.
+- Fixed: `/plugin reload` of Tempest Core left every other Tempest plugin stopped. Core now starts them again by itself.
+- For developers, API 59: places to travel to, places on the map for one player, who lets a player fly, items kept with their wear, words not allowed in names, and one settings tab opened on its own. Everything older works as before.
+
+### Coins 2.10.3
+
+- An admin who is hidden is not offered as somebody to pay.
+
+### Events 1.7.3
+
+- Fixed: the time left of an event no longer runs into the painted tent on `/events`.
+
+### Contracts 1.6.4
+
+- An admin who is hidden is not offered when players put out a bounty.
+
+### Trade 1.3.4
+
+- An admin who is hidden counts as not here when somebody wants to trade.
+
+### Claims 1.10.0
+
+- **A home for your party:** `/claims sethome` on your own land, and `/claims home` brings every member there. `/claims openhome` lets visitors come, too. It needs Tempest Essentials, which does the travelling.
+- **Members can fly on their own land.** It is off at first: switch it on in `/tempest`, Claims, for everyone or for a price a minute. Who flies over the border lands softly.
+- Flying that another plugin allows, such as `/fly`, is left alone.
+- A hidden admin is not shown when players invite somebody.
+- Fixed: when your bag was full, a visitor beside you could get the rest of an item lying on your land.
+- With a Tempest Core that is too old, it says so and tells you what to do.
+
+### Essentials 1.0.0
+
+- **First release: homes, warps, kits, graves and travel stones in one window.** Type `/travel`.
+- **You died? Your things wait for you.** They lie safe in a grave, shown on your map. Click it, and everything goes back to where you had it.
+- **Travel stones:** craft one, place it, click it, and travel to the other stones you have found.
+- Homes with a name and a picture, open to visitors if you like; warps, spawn, the way back, a random place, and asking a friend with `/tpa`.
+- Kits made of what you carry: once, every few hours, for new players or for a rank.
+- For admins: give back lost items, backups of what players carry, what dying takes, items nobody may use, peace for newcomers, your own commands such as `/rules`, and a page for your helpers with notes, kick and bans.
+- **Players ask the staff for help** with `/helpop`, and read the answer even when they come back later.
+- A restart every day with a countdown for players, or one with `/restart 5`.
+- Permissions as you know them from Minecraft, such as `essentials.homes.10`. Works with LuckPerms and the game's own groups.
+- Everything is changed in `/tempest`, in 8 languages. Homes, warps and spawns of EliteEssentials can be taken over.
+
 ## 2026-12-23
 
 ### Core 1.18.1

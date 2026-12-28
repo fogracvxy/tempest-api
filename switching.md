@@ -45,7 +45,7 @@ next release). Ecotale, PJ Money and EssentialsPlus work with 2.7.2 already.
 
 ## Homes, warps and spawns from EliteEssentials
 
-This is part of [Tempest Essentials](guide-essentials.html), which is not out yet.
+
 
 1. Add Tempest Core and Tempest Essentials, and start the server.
 2. Type `/essimport`: it counts the homes, warps and spawns in `mods/EliteEssentials` and changes nothing.

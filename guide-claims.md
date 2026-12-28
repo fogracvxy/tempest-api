@@ -66,6 +66,11 @@ claimed land only your party decides who may build, break, open chests and fight
 
 One party is enough for every world: its land in all worlds counts together.
 
+### Exactly the blocks you want
+
+Does your server allow it? Then press **Exact blocks** on the map and click two corners, down to a single block. On your own land the same
+two clicks give a part of it back. The party's owner can give one player a **plot** on it: `/claims give Anna`.
+
 ### Deciding who may do what
 
 - **`/claims rules`** shows a table: members, allies and visitors, each for building, breaking, using blocks, chests,
@@ -130,6 +135,9 @@ to see its price and rent, then `/claims plotbuy <price>`. `/claims plots` lists
 | `/claims disband` | End your party and free its land |
 | `/claims flags` | Show or hide the claim flags on your world map |
 | `/claims forgive` | Forgive a member's tax debt (owner or assistant) |
+| `/claims give` | Give a player a plot on your land: choose two corners, also 4 x 4 blocks |
+| `/claims given` | The plots your party gave to players |
+| `/claims home` | To your party's home |
 | `/claims info` | Your party and its land in chat |
 | `/claims invite` | Invite a player to your party |
 | `/claims join` | Join the party that invited you last, or type its name after it |
@@ -138,7 +146,9 @@ to see its price and rent, then `/claims plotbuy <price>`. `/claims plots` lists
 | `/claims list` | The parties with the most land |
 | `/claims map` | A map of the claims around you |
 | `/claims open` | Let anyone join your party, on or off |
+| `/claims openhome` | Opens the party's home to visitors, or closes it |
 | `/claims paytax` | Pay what you owe your party in taxes |
+| `/claims pieces` | The pieces of land you chose to the block |
 | `/claims plot` | The plot you stand in: who holds it, its price and rent |
 | `/claims plotbuy` | Buy the plot you stand in, for the price /claims plot shows |
 | `/claims plotleave` | Give one of your plots up |
@@ -152,6 +162,7 @@ to see its price and rent, then `/claims plotbuy <price>`. `/claims plots` lists
 | `/claims rule` | Change a rule: /claims rule visitor doors on |
 | `/claims rules` | Who may do what on your land |
 | `/claims select` | Pick a chunk to claim (the map uses this) |
+| `/claims sethome` | The party's home is where you stand |
 | `/claims show` | Outline the claimed land around you |
 | `/claims tax` | The tax each member pays the party each time (0 = none) |
 | `/claims trust` | Trust one player on your land |
@@ -191,6 +202,7 @@ The same help is in game, in your language: type `/guide` and pick the page. Thi
 **Areas**
 
 - Give parts of your land their own rules: a farm friends may harvest, a shop visitors may open, a base only members enter. Select your chunks on the claim map and type an area name, or stand in one and type /claims area <name>. In /claims rules pick the area and click the cells; trust a player there and they have a member's rights in that area only. The owner chooses what assistants may change (Who may change) and can make a member keeper of one area.
+- Give one player a plot of their own on your land, also only 4 x 4 blocks: Plots on the claim page, or /claims give Anna. They build there and nowhere else.
 
 **Plots**
 
@@ -214,6 +226,7 @@ In `/guide`, admins also read:
 **For admins: spawn and towns**
 
 - Protect spawn: stand there and type /claims protect. A second place with its own rules, such as an arena: /claims protect Arena. A whole lobby world: /tempest, Claims, Worlds protected as a whole.
+- A place of another shape: /claims protectarea, then hit two corners. With a name of its own: /claims protectarea Arena.
 - What visitors may do there (doors, chests, fighting): /claims town rules Protected, or /claims town rules Arena.
 - Spawn, towns and shops need no party. They are server land: no limit, no price, in any world.
 - Or do it by clicking: type /claims town, give the new land a name, click chunks on the map, then Claim. /claims town list shows all server land, and /claims town delete Spawn removes one at once and frees its land.
@@ -245,6 +258,9 @@ In `/guide`, admins also read:
 | `/claims disband` | Everyone | End your party and free its land |
 | `/claims flags` | Everyone | Show or hide the claim flags on your world map |
 | `/claims forgive` | Everyone | Forgive a member's tax debt (owner or assistant) |
+| `/claims give` | Everyone | Give a player a plot on your land: choose two corners, also 4 x 4 blocks |
+| `/claims given` | Everyone | The plots your party gave to players |
+| `/claims home` | Everyone | To your party's home |
 | `/claims info` | Everyone | Your party and its land in chat |
 | `/claims invite` | Everyone | Invite a player to your party |
 | `/claims join` | Everyone | Join the party that invited you last, or type its name after it |
@@ -253,7 +269,9 @@ In `/guide`, admins also read:
 | `/claims list` | Everyone | The parties with the most land |
 | `/claims map` | Everyone | A map of the claims around you |
 | `/claims open` | Everyone | Let anyone join your party, on or off |
+| `/claims openhome` | Everyone | Opens the party's home to visitors, or closes it |
 | `/claims paytax` | Everyone | Pay what you owe your party in taxes |
+| `/claims pieces` | Everyone | The pieces of land you chose to the block |
 | `/claims plot` | Everyone | The plot you stand in: who holds it, its price and rent |
 | `/claims plotbuy` | Everyone | Buy the plot you stand in, for the price /claims plot shows |
 | `/claims plotleave` | Everyone | Give one of your plots up |
@@ -263,11 +281,13 @@ In `/guide`, admins also read:
 | `/claims plotuntrust` | Everyone | Stop trusting a player in your plot |
 | `/claims promote` | Everyone | Make a member an assistant |
 | `/claims protect` | Everyone | Admins: protect the place you stand on so nobody builds or breaks there (2 chunks each way if no size) |
+| `/claims protectarea` | Everyone | Admins: protect an area chosen by two corners |
 | `/claims rename` | Everyone | Give your party a new name |
 | `/claims renown` | Everyone | Your party's renown and level |
 | `/claims rule` | Everyone | Change a rule: /claims rule visitor doors on |
 | `/claims rules` | Everyone | Who may do what on your land |
 | `/claims select` | Everyone | Pick a chunk to claim (the map uses this) |
+| `/claims sethome` | Everyone | The party's home is where you stand |
 | `/claims show` | Everyone | Outline the claimed land around you |
 | `/claims tax` | Everyone | The tax each member pays the party each time (0 = none) |
 | `/claims town` | `tempest.admin.claims` | For admins: server land and its plots (create, claim, plot, price, rent, days, sell, evict, rules, delete, list) |
@@ -295,6 +315,24 @@ To protect your spawn: stand there and type /claims protect. Players protect the
 |---|---|---|
 | Claims is on | Off: nothing is protected and /claims does nothing. The land is kept. | On or off |
 
+#### How land is claimed
+
+Land that is claimed already always stays as it is, whatever you choose here. You can switch back at any time.
+
+| Setting | What it does | Values |
+|---|---|---|
+| How players claim land | Exactly: players hit two corners and get that ground to the block, from the bottom of the world to the sky. They see the price first. Everything that counts in chunks (limits, renown) counts exact land by its blocks: 1,024 blocks are one chunk. Daily upkeep: Claims money tab. | Whole squares (32 x 32 blocks), Exactly what they select, Both: each player decides |
+| Shortest side (blocks) | No side of a new piece may be shorter. It stops thin strips made to annoy others. | 1 to 64 |
+| Narrowest strip that may stay (blocks) | When a player gives back a part, the land left beside it may be this narrow. A thinner line goes back too, so that nobody walls others in with it. | 1 to 64 |
+| Longest side (blocks) | No side of a new piece may be longer. The claim map shows 544 blocks at once. | 1 to 2048 |
+| Separate places of a party | How many pieces of exact land a party may have that do not touch each other. 0 = any number. | 0 to 1000 |
+| Free blocks between two parties | How far exact land stays from other parties' land. 0 = side by side. A party that allied another lets it come close. | 0 to 256 |
+| Claim from how far away (blocks) | The nearest block of the chosen land may be this far from the player. 0 = they must stand on it. | 0 to 2048 |
+| A choice waits for /claims confirm (seconds) |  | 10 to 3600 |
+| Exact blocks can be clicked on the map | The claim page's map zooms in until one field is one block; two clicks are two corners. Off: two corners in the world only. | On or off |
+| Show the edges of a piece for (seconds) | When a player presses Show in their list of pieces. | 3 to 300 |
+| Price of one block | 0 = as much as a chunk costs (Claims money tab), shared out over its 1,024 blocks. | 0 to 1000000 |
+
 #### How much land
 
 A party's limit is the sum of the parts below, up to the hard limit. /claims shows each party its own.
@@ -304,6 +342,7 @@ A party's limit is the sum of the parts below, up to the hard limit. /claims sho
 | Chunks for a new party | How many chunks a party of one player may claim. | 0 to 1000 |
 | More for each other member | Added for every member after the first. When a member leaves, land already claimed is kept; the party just cannot claim more. | 0 to 100 |
 | Hard limit for any party | No party ever holds more than this, whatever it bought or earned. | 1 to 10000 |
+| Bought chunks stay while a party needs them | When a player leaves, the bought or earned chunks their old party's land still needs do not count for their next party. Nobody loses land and nobody pays. The chunks go back to the player by themselves as soon as the party gives land back, gets other room or ends. Off: a player's chunks always go with them, so one player can lift the limit of one party after another. | On or off |
 | Chunks for a party with a VIP | Counts while a member with the permission tempest.claims.vip is online. 0 = off. | 0 to 1000 |
 | Chunks from the town | Every party gets these once Tempest Town unlocks "More land for every party". Needs Tempest Town with an unlock that gives the feature "Claims: more land for every party". Without Tempest Town nothing is added. | 0 to 1000 |
 
@@ -316,6 +355,8 @@ Players found a party with /claims create, invite others, and choose allies.
 | Most members in a party |  | 1 to 200 |
 | Minutes to accept an invite |  | 1 to 1440 |
 | Most allies of a party | Allied parties and single trusted players together. | 0 to 100 |
+| Warn about allies anybody can join | Allying with an open party asks first, and leaders are told once when an ally opens itself. Whoever joins it has an ally's rights. | On or off |
+| Ending a party asks first | /claims disband says what would be lost and ends the party when it is typed again within 30 seconds. | On or off |
 | Make a party on the first claim | A player with no party who claims gets one named after them, to rename with /claims rename. Only while founding a party is free. | On or off |
 
 #### Where
@@ -332,6 +373,29 @@ Rules that keep the map tidy.
 | Worlds protected as a whole | A lobby or spawn world: nobody builds or breaks anywhere there, no claiming needed. Everywhere nobody claimed follows the server land "Protected": change what visitors may do with /claims town rules Protected. Admins build there with /claims admin bypass. Needs server land (Claims areas tab). One spot instead: stand there and type /claims protect. | Text |
 | Players can claim while walking | /claims auto: every new chunk the player walks into is claimed, while the limit and money last. | On or off |
 
+#### Party home
+
+One place on the party's land everyone in it can go to: /claims sethome, /claims home.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Parties have a home | Needs Tempest Essentials (free), which brings players there: the wait and the price are in its tab. | On or off |
+| Parties can open it to visitors | The owner types /claims openhome. Everybody then finds it in /travel, or goes there with /claims home and the party's name. | On or off |
+
+#### Flying
+
+For building on one's own land. It ends at the border, and that one fall does not hurt.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Members fly on their own land | Players whom the game or another mod lets fly anyway are left alone. | On or off |
+| Allies fly there too | Parties and players the owner chose as allies. | On or off |
+| Everyone flies on server land | Spawn and other land admins claimed for the server. | On or off |
+| From party level | A reason to earn renown. Counts only while party renown is on. | 1 to 100 |
+| Flying costs a minute | Only while they are in the air. 0: free. Whoever cannot pay comes down. | 0 to 1000000000 |
+| No flying after a fight between players (seconds) | A hit brings both down. | 0 to 300 |
+| Permission to fly | Empty: for everyone. With one, such as claims.fly, only that rank can fly. | Text |
+
 #### What players see
 
 Messages, the map and creatures.
@@ -339,6 +403,7 @@ Messages, the map and creatures.
 | Setting | What it does | Values |
 |---|---|---|
 | Tell players whose land they enter | The party's name, or Wilderness; a plot shows its name and whether it is for sale. | Title on screen, Line in chat, Not at all |
+| Choose areas by two corners | A button in /claims: hit two corners and the squares between them are marked on the map. Prices and limits stay the same. | On or off |
 | Borders key | "Show land borders" in the game's Settings, Controls: players bind it to a key of their own. A tap shows the borders around them for 20 seconds and whose land they stand on; held, only while it is down. Needs Hytale Update 8. | On or off |
 | Party names on the borders | When borders show (/claims show or the borders key), each party's name floats over its land nearest the player, in its colour. Needs Hytale Update 8. | On or off |
 | Parties on the world map | One marker per party, in the middle of its land. | On or off |
@@ -352,6 +417,8 @@ Messages, the map and creatures.
 | Map menu command starts with / | Off (the default): the game adds the / itself. Switch on only if claiming from the map says the command is unknown. | On or off |
 | Claiming asks to confirm | /claims claim outlines the chunk and its cost first; /claims confirm claims it. | On or off |
 | Players can take back their own items | What they dropped or lost by dying, also where the land lets them pick up nothing. Others still cannot take it. | On or off |
+| Strangers cannot take horses, carts and boats | On claimed land only those who may use things ride them. Whoever rode in can always ride out. Carts and boats are not broken by strangers either. On server land, what nobody brought along is for everyone who may sit there. | On or off |
+| Strangers cannot take beds | On players' land a free bed becomes the respawn point only of those who may use things there. Whoever may break blocks there gets a stranger's bed back by hitting it. Inns on server land stay open to all. | On or off |
 | Creatures may change claimed land | Off: blocks broken or placed by anything that is not a player are stopped on claimed land. | On or off |
 | Explosions break claimed land | Off: blasts break nothing on claimed land, whoever lit them. They still break the wilderness and stop at the border. Players and creatures standing in the blast are still hurt as the game decides; PvP rules decide whether players hurt each other. | On or off |
 | Release land after days without a member online | 0 = never. The land of a party is released when none of its members was online for this many days. The party itself stays. | 0 to 3650 |
@@ -389,6 +456,8 @@ A daily cost for holding land, paid from the party bank (/claims deposit).
 | Setting | What it does | Values |
 |---|---|---|
 | Upkeep per chunk each day | 0 = free, best to start with. Tell players first: a party with an empty bank loses its land in the end. Taken once a day from the party bank. A party that cannot pay falls to ruins: its land stays protected but it cannot claim more. It is restored the day its bank can pay again. | 0 to 1000000 |
+| Exact land pays upkeep by the block | On: small land costs little. Off: all land of a party counts as whole chunks, so 8 x 8 blocks cost as much as a chunk. | On or off |
+| Upkeep of one block each day | For exact land only. 0 = as much as a chunk costs each day, shared out over its 1,024 blocks. | 0 to 1000000 |
 | Days in ruins before the land is released |  | 1 to 365 |
 
 
@@ -671,6 +740,8 @@ Parties name parts of their land (a farm, a shop, an arena) and give each its ow
 | Most chunks in an area | 0 = any number. 1 = every area is one chunk (rules chunk by chunk). | 0 to 10000 |
 | Parties may trust players in one area | A trusted player has a member's rights in that area and nowhere else. Off: players trusted in areas lose those rights at once (the lists are kept for when it is back on). Allies and /claims trust are not touched. | On or off |
 | Most trusted players in an area |  | 0 to 100 |
+| Parties may give plots to players | A leader chooses any part of the party's land, also 4 x 4 blocks, and gives it to one player. Plots on the claim page, or /claims give <player>. The player may do everything there except PvP; others in the party only what visitors may, until the leader opens the plot for them. Players from outside get one only while parties may trust players in one area. Off: plots do nothing and are kept. | On or off |
+| Most plots a party may give |  | 1 to 200 |
 | Owners may name area keepers | A keeper is a member who changes one area's rules and trusted players, nothing else. For a shop run by one member, or a farm a friend looks after. Only the party's owner names keepers. Off: keepers lose those rights at once. | On or off |
 | Parties may change their rules | Off: every party's land and areas follow Claims rules (the server's grid) only, as if every cell were locked. To lock only some cells, leave this on and use Claims rule locks. Admins still change any party's rules with /claims admin rules. | On or off |
 

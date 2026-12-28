@@ -130,6 +130,7 @@ The same help is in game, in your language: type `/guide` and pick the page. Thi
 **On this server**
 
 - Wallet and ATM
+- Travel and kits
 - Earning coins
 - Daily rewards
 - Money counter
@@ -311,6 +312,7 @@ The same help is in game, in your language: type `/guide` and pick the page. Thi
 
 **General**
 
+- /corner  -  Choose an area without hitting blocks
 - /keybinds  -  Your keys in Controls, and what your own keys run
 - /guide  -  This help screen
 - /hud  -  Show or hide your money counter; /hud top, left or low moves it
@@ -324,6 +326,13 @@ The same help is in game, in your language: type `/guide` and pick the page. Thi
 
 - /crates  -  Open crates for prizes
 - /cratekey <player> <bronze|silver|gold> <amount>  -  Give crate keys (admins)
+
+**Essentials**
+
+- /travel  -  Opens everything in one window
+- /sethome  -  Makes a home where you stand
+- /tpa  -  Asks a player if you may come
+- /back  -  To where you were before
 
 **Events**
 

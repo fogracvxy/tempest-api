@@ -27,6 +27,9 @@ ColoredNamesAPI.addListener(new ColoredNamesAPI.Listener() {      // removeListe
 });
 ```
 
+`buy` and `gift` answer once the purchase is saved (with the money back when it cannot be: key `buy.notSaved`), so they may wait for
+the disk: do not call them on a world's thread.
+
 Tries, gifts and purchases keep every switch and limit the admin set in /tempest (on or off, seconds, minutes between
 tries, tries a day, switching during a try, seconds between gifts): nothing here gets around them. ColoredNames also
 reports `colorednames_buy`, `colorednames_gift` (amount: the price) and `colorednames_try` through Core's

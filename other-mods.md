@@ -17,6 +17,19 @@ ModItems.suggest("Greens_Potion_Red");    // buy, sell and the reason, from what
 Keep a group's `pack`, not its name.
 
 
+## How an item reads: `ItemLook` (Core, API version 59)
+
+```java
+ItemLook look = ItemLook.of(stack);        // null for no item; any thread
+look.named();                              // its name in its quality's colour, in each player's language
+look.quality();                            // "Rare", or null; look.color() is "#RRGGBB"
+look.durability();                         // percent, -1 for what does not wear out
+look.lines();                              // what makes this one special ("Sharpness III"), then the description
+```
+
+It is made once from the stack and does not change when the item does.
+
+
 ## Other mods' ores, trees and crops: `ModBlocks` (Core, API version 58)
 
 A mod may call its iron ore anything. `ModBlocks.known(blockId)` gives the id the way the game would write it, by what

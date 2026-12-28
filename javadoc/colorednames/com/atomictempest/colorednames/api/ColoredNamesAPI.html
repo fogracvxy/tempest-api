@@ -542,7 +542,8 @@ title ("title:custom"), or a feature ("styles", "chatcolor", "nick").</div>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type"><a href="ColoredNamesAPI.Result.html" title="class in com.atomictempest.colorednames.api">ColoredNamesAPI.Result</a></span>&nbsp;<span class="element-name">buy</span><wbr><span class="parameters">(com.hypixel.hytale.server.core.universe.PlayerRef&nbsp;player,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;colour)</span></div>
-<div class="block">Buys a colour for the player for its price, from the server's economy, and shows it.</div>
+<div class="block">Buys a colour for the player for its price, from the server's economy, and shows it. Answers once it is saved (with
+the money back when it cannot be), so it may wait for the disk: do not call it on a world's thread.</div>
 </div>
 </section>
 </li>
@@ -553,7 +554,8 @@ title ("title:custom"), or a feature ("styles", "chatcolor", "nick").</div>
 <div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type"><a href="ColoredNamesAPI.Result.html" title="class in com.atomictempest.colorednames.api">ColoredNamesAPI.Result</a></span>&nbsp;<span class="element-name">gift</span><wbr><span class="parameters">(com.hypixel.hytale.server.core.universe.PlayerRef&nbsp;giver,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;receiverName,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;colour)</span></div>
-<div class="block">The giver buys a colour for another online player, found by name (any case).</div>
+<div class="block">The giver buys a colour for another online player, found by name (any case). Waits for the disk as <a href="#buy(com.hypixel.hytale.server.core.universe.PlayerRef,java.lang.String)"><code>buy(PlayerRef, String)</code></a> does:
+do not call it on a world's thread.</div>
 </div>
 </section>
 </li>

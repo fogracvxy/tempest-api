@@ -2,8 +2,6 @@
 
 Decide for each group and each player: how many homes, which warps and kits, who waits, who pays, and who helps you. Works with LuckPerms and with the game's own groups.
 
-> **Coming soon.** Tempest Essentials is finished and in its last tests. The day it comes out is told first on [Discord](https://discord.gg/Q9PNVCMZXK).
-
 ## In one minute
 
 A **permission** is a word that a player or a group has, such as `essentials.homes.10`. Essentials asks: "Do they have it?" That is
@@ -99,6 +97,7 @@ Each tool asks for its permission when it is set to **With a permission** in `/t
 | `essentials.repair` | `/repair` for what they hold |
 | `essentials.repair.all` | `/repair all` |
 | `essentials.top`, `essentials.near`, `essentials.trash`, `essentials.seen`, `essentials.playtime` | The command of the same name |
+| `essentials.helpop` | `/helpop`: ask the staff. Everybody may at first |
 | `essentials.goto`, `essentials.tphere`, `essentials.invsee`, `essentials.vanish` | For staff |
 
 ## More

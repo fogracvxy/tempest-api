@@ -28,6 +28,38 @@ Icons are files in `Common/UI/WorldMap/MapMarkers`, so an asset pack can add its
 server has. Paint them white with a dark edge and the admin's colour tints them.
 
 
+## Choosing an area: `Areas` (Core, API version 60)
+
+One way to choose an area for every plugin: two corners hit by hand (nothing breaks while they choose), so many blocks around the player, or
+the box a builder drew with the game's own selection tool. The player sees the box in the world and its size, and presses "Use this area"
+before your plugin hears of it.
+
+```java
+core.areas();                                        // once, with your Registrations
+
+Areas.choose("MyMod", player, Message.translation("server.mymod.lair"), Areas.Limits.blocks("mymod.lair", 100_000, 64), result -> {
+    if (result.end() == Areas.End.CHOSEN) {
+        makeLair(result.choice().box());             // check your own rules again here
+    }
+});
+```
+
+- `Limits.blocks(permission, mostBlocks, mostSide)` or `Limits.chunks(permission, mostChunks)`: with chunks the area grows to whole ones.
+  `Limits.ground(permission, mostBlocks, mostSide)` is for land: from the bottom of the world to the sky, whatever heights the corners
+  have, and `mostBlocks` counts blocks of ground.
+- What your plugin thinks of the area while they choose: `Areas.choose(plugin, player, what, limits, box -> Areas.Look.good(priceLine(box)), then)`.
+  `Look.good(line)` makes the outline green, `Look.bad(line)` red, and only a good one can be used. `new Look(line, false, taken, better)`
+  draws the parts in the way in red and offers the part you would take (`better` is asked for once) with one press. It is asked a few
+  times a second at most, on the player's world thread. Check price and rules again with the answer.
+- `Areas.reopen(plugin, player)` opens the window again while they still choose for you: call it from your command. What a player chose for
+  your plugin stays for some minutes, so the next question begins with it; `Areas.clear(player)` when it is used up.
+- Left click sets a corner, also far away; the outline follows the player's eyes until the second one; right click opens the window.
+- The answer comes exactly once, on the player's world thread (`LEFT` and `STOPPED` on any). On `REPLACED` do not ask again by yourself.
+- `Areas.of(player)` is the area they chose or drew before; `Areas.show`/`hide` draws an outline only that player sees; `Areas.on()` says
+  whether the server allows it (/tempest, Choosing areas): hide your button when not.
+- A chosen area only says where; what may be done there is your plugin's to check.
+
+
 ## The Tempest hub: `Hub` (API version 23)
 
 `/tempest hub place` builds a spawn area with a row for every plugin's blocks and a sign for every page; `remove` puts

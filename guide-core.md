@@ -44,7 +44,7 @@ You never made a server before? Good, this was made for you. Everything is a men
 
 ## Everything it can do
 
-The free base of all 18 plugins. It gives every one of them the things below.
+The free base of all 19 plugins. It gives every one of them the things below.
 
 <div class="tiles"><div class="tile"><b>Tempest Connect</b><span>Finds the items of your other mods and puts them into the shop, crates, orders and quests.</span></div><div class="tile"><b>One menu for everything</b><span>Type /tempest. Every setting has an example and an explanation, and you can undo it.</span></div><div class="tile"><b>Help for new owners</b><span>Choose your kind of server, and it is set up for you. Then follow a short list.</span></div><div class="tile"><b>The Tempest doctor</b><span>Checks your settings for ways to make money from nothing, and says how to fix them.</span></div><div class="tile"><b>8 languages</b><span>Every player picks their own. The menus for owners are translated too.</span></div><div class="tile"><b>One mailbox</b><span>Is your bag full, or were you away? Rewards wait in a parcel and never fall on the ground.</span></div><div class="tile"><b>Your places on the map</b><span>Shops, crates, cash machines and your own places show on everybody's map.</span></div><div class="tile"><b>Your own keys</b><span>Set a key that opens the shop or runs a command. Needs Hytale Update 8.</span></div><div class="tile"><b>A board on the screen</b><span>Money, level, event and more. Put it where you want it, in three sizes.</span></div><div class="tile"><b>Perks for ranks</b><span>VIPs get a discount, better prices or bigger rewards, in all plugins at once.</span></div><div class="tile"><b>Seven looks</b><span>Gold, crimson, emerald, frost, amethyst, neon, parchment, or your own colours.</span></div><div class="tile"><b>Any economy</b><span>Tempest Economy, or one that uses VaultUnlocked. It is found by itself.</span></div></div>
 
@@ -92,6 +92,7 @@ shares: the help screen, your money counter, the board on the right, your mailbo
 | Command | What it does |
 |---|---|
 | `/board` (/sidebar) | Pick what your board on the right of the screen shows, or hide it |
+| `/corner` | Choose an area: corners where you stand |
 | `/fishlog` | Open your fishing log: your catches and the server's records |
 | `/guide` (/serverhelp) | How the server's shop, crates, quests and money work |
 | `/hud` (/coinhud) | Show or hide your money counter (/hud top, left or low moves it) |
@@ -158,6 +159,7 @@ Everything below is for the server's owner and staff: every command with who may
 |---|---|---|
 | `/board` (/sidebar) | Everyone | Pick what your board on the right of the screen shows, or hide it |
 | `/booster` | `tempest.boosters` | Give a player a booster for a while (admins, crate and vote rewards) |
+| `/corner` | Everyone | Choose an area: corners where you stand |
 | `/fishlog` | Everyone | Open your fishing log: your catches and the server's records |
 | `/guide` (/serverhelp) | Everyone | How the server's shop, crates, quests and money work |
 | `/hud` (/coinhud) | Everyone | Show or hide your money counter (/hud top, left or low moves it) |
@@ -261,11 +263,12 @@ A panel on the right of each player's screen with their name, world and money, t
 | Setting | What it does | Values |
 |---|---|---|
 | Show the board | The plugins' lines move from the money counter to the board. | On or off |
-| Where it starts | Players move theirs in /board. Pick a free side if another plugin has a panel there. | Right, top, Right, middle, Right, bottom, Left, top, Left, middle, Left, bottom |
+| Where it starts | For players who have not moved theirs in /board. Pick a free side if another plugin has a panel there. | Right, top, Right, middle, Right, bottom, Left, top, Left, middle, Left, bottom |
 | Size | Players pick their own in /board. | Small, Normal, Large |
 | Distance from the side | 0: where the place puts it. Higher moves the board towards the middle of the screen. | -12 to 1600 |
 | Move down | 0: where the place puts it. Below 0 moves it up. | -900 to 900 |
 | Players move and resize their board | Off: every board sits where and how big you set here, and /board only picks what it shows. | On or off |
+| Put every player's board here | Tick it: boards that players moved or resized themselves go back to the place and size above, yours too. | On or off |
 | Hide the money counter with the board | While a player's board shows their money, the counter at the top goes away. | On or off |
 | Board title | Your server's name, in the menu theme's colour. Empty: no title. | Text |
 | Line under the title | Such as your server's address or Discord. Empty: none. | Text |
@@ -602,6 +605,25 @@ A cave with ore in its walls, richer toward the back: /tempest hub mine place sa
 | Minutes until it grows back | Every mined ore in the mine comes back at once, every this many minutes | 1 to 1440 |
 
 
+### Choosing areas
+
+`/tempest` → Choosing areas. Who can change it: `tempest.admin` or `tempest.admin.core`.
+
+Plugins that need an area (land claims, repairs) ask for it in the same way: two corners hit by hand, so many blocks around the player, or the game's own selection tool. Nothing breaks while choosing.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Players can choose areas | Off: the buttons for choosing an area do nothing. | On or off |
+| Corners by hitting blocks | Off: only the window, /corner and the selection tool. | On or off |
+| Use the game's selection tool | For builders who may use the selection tool (hytale.editor.selection.use): the box they drew can be used as the area. | On or off |
+| Show areas in the world | Lines around the area, seen only by the player who chooses. Green: it can be used. Red: it cannot. | On or off |
+| Show what to do next | A small panel on the screen while a player chooses: the next step, the size and the price. | On or off |
+| Corners from how far away (blocks) | A player looks at a block and clicks. The outline follows their eyes just as far. | 8 to 100 |
+| Longest side of an area (blocks) | For every plugin. A plugin's own smaller limit still counts. | 1 to 5000 |
+| Time to choose (seconds) | Starts again with every corner. | 30 to 1800 |
+| Remember corners (minutes) |  | 1 to 120 |
+
+
 ### World map
 
 `/tempest` → World map. Who can change it: `tempest.admin` or `tempest.admin.map`.
@@ -774,6 +796,72 @@ How these look on the map and who gets them. To change one of them, use /places.
 `/tempest` → Map: Claims. Who can change it: `tempest.admin` or `tempest.admin.map`.
 
 #### Claims
+
+How these look on the map and who gets them. To change one of them, use /places.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Show on the map | Shows every place of this kind on players' maps. Off: they are hidden, but stay known, so switching it on brings them back. | On or off |
+| Icon | A resource pack's own picture: put its file name in map.json. | A list |
+| Colour | White shows the icon as it was drawn. | A colour |
+| Name on the map | Empty: each place's own name. Written here, every one of them shows this. | Text |
+| Big icon | A larger icon on the map, for places players should find easily. | On or off |
+| On the compass too | These places also show on the compass at the top of the screen, not only on the map. | On or off |
+| Who sees it (permission) | Empty: everyone. With a permission, only players or ranks who have it. | Text |
+| Shown within (blocks) | Only players this near see them. 0: from anywhere. | 0 to 100000 |
+| Only in these worlds | Empty: every world. | Every world, default, Several (type their names) |
+| World names | World names with commas between them. | Text |
+
+
+### Map: Warps
+
+`/tempest` → Map: Warps. Who can change it: `tempest.admin` or `tempest.admin.map`.
+
+#### Warps
+
+How these look on the map and who gets them. To change one of them, use /places.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Show on the map | Shows every place of this kind on players' maps. Off: they are hidden, but stay known, so switching it on brings them back. | On or off |
+| Icon | A resource pack's own picture: put its file name in map.json. | A list |
+| Colour | White shows the icon as it was drawn. | A colour |
+| Name on the map | Empty: each place's own name. Written here, every one of them shows this. | Text |
+| Big icon | A larger icon on the map, for places players should find easily. | On or off |
+| On the compass too | These places also show on the compass at the top of the screen, not only on the map. | On or off |
+| Who sees it (permission) | Empty: everyone. With a permission, only players or ranks who have it. | Text |
+| Shown within (blocks) | Only players this near see them. 0: from anywhere. | 0 to 100000 |
+| Only in these worlds | Empty: every world. | Every world, default, Several (type their names) |
+| World names | World names with commas between them. | Text |
+
+
+### Map: Graves
+
+`/tempest` → Map: Graves. Who can change it: `tempest.admin` or `tempest.admin.map`.
+
+#### Graves
+
+How these look on the map and who gets them. To change one of them, use /places.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Show on the map | Shows every place of this kind on players' maps. Off: they are hidden, but stay known, so switching it on brings them back. | On or off |
+| Icon | A resource pack's own picture: put its file name in map.json. | A list |
+| Colour | White shows the icon as it was drawn. | A colour |
+| Name on the map | Empty: each place's own name. Written here, every one of them shows this. | Text |
+| Big icon | A larger icon on the map, for places players should find easily. | On or off |
+| On the compass too | These places also show on the compass at the top of the screen, not only on the map. | On or off |
+| Who sees it (permission) | Empty: everyone. With a permission, only players or ranks who have it. | Text |
+| Shown within (blocks) | Only players this near see them. 0: from anywhere. | 0 to 100000 |
+| Only in these worlds | Empty: every world. | Every world, default, Several (type their names) |
+| World names | World names with commas between them. | Text |
+
+
+### Map: Travel stones
+
+`/tempest` → Map: Travel stones. Who can change it: `tempest.admin` or `tempest.admin.map`.
+
+#### Travel stones
 
 How these look on the map and who gets them. To change one of them, use /places.
 

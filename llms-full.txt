@@ -4,7 +4,7 @@ Economy, jobs, shops, crates, quests, land claims and more for your Hytale serve
 
 <div class="hero"><div><span class="new">NEW HERE?</span><p><b>Your first server in six steps.</b> Every click, from the download to the first player. You need no config files and no coding.</p><a class="go" href="first-server.html">Start here</a><a class="go alt" href="plugins.html">Downloads</a></div><a href="first-server.html"><img src="assets/guide/page-stalls.webp" alt="Market stalls on a Tempest server"></a></div>
 
-Tempest is a set of 18 plugins for Hytale servers. **Tempest Core** is the free base every plugin needs. Each plugin works on
+Tempest is a set of 19 plugins for Hytale servers. **Tempest Core** is the free base every plugin needs. Each plugin works on
 its own, and together they connect: quests count crate openings, events boost the shop, and jobs pay more for what
 contracts ask for. Every setting is a button in the game, in `/tempest`.
 
@@ -16,16 +16,18 @@ contracts ask for. Every setting is a button in the game, in `/tempest`.
 
 Click a picture to see how it works, with the real menus and what every button does.
 
-<div class="pcards"><a class="pcard" href="guide-jobs.html"><div class="shot"><img src="assets/guide/jobs_crew-defba3ff.webp" width="560" height="362" alt="Tempest Jobs" loading="lazy"></div><b>Jobs</b><span>Meet Tamsin, your first worker</span></a><a class="pcard" href="guide-core.html"><div class="shot"><img src="assets/guide/core_connect_list-db2f9971.webp" width="560" height="315" alt="Tempest Core" loading="lazy"></div><b>Core</b><span>Add any mod. Tempest connects it.</span></a><a class="pcard" href="guide-essentials.html"><div class="shot"><img src="assets/guide/essentials_warps-ac4fe172.webp" width="560" height="212" alt="Tempest Essentials" loading="lazy"></div><b>Essentials (coming soon)</b><span>Never walk an hour home again.</span></a><a class="pcard" href="guide-claims.html"><div class="shot"><img src="assets/guide/game211-88524bfa.webp" width="560" height="350" alt="Tempest Claims" loading="lazy"></div><b>Claims</b><span>Your land. Your rules. Click to claim.</span></a><a class="pcard" href="guide-economy.html"><div class="shot"><img src="assets/guide/coins_wallet-57212c34.webp" width="560" height="323" alt="Tempest Economy" loading="lazy"></div><b>Economy</b><span>Money you can pick up and hold.</span></a><a class="pcard" href="guide-shop.html"><div class="shot"><img src="assets/guide/shop_buy-f3549985.webp" width="560" height="368" alt="Tempest Shop" loading="lazy"></div><b>Shop</b><span>A market, not just a menu.</span></a><a class="pcard" href="guide-crates.html"><div class="shot"><img src="assets/guide/crates_wheel_won-7f2491ef.webp" width="560" height="358" alt="Tempest Crates" loading="lazy"></div><b>Crates</b><span>Crates players gather around.</span></a><a class="pcard" href="guide-quests.html"><div class="shot"><img src="assets/guide/quests_board-28a3f31e.webp" width="560" height="375" alt="Tempest Quests" loading="lazy"></div><b>Quests</b><span>A reason to come back tomorrow.</span></a><a class="pcard" href="guide-holograms.html"><div class="shot"><img src="assets/guide/holograms_picture-3bc04364.webp" width="560" height="324" alt="Tempest Holograms" loading="lazy"></div><b>Holograms</b><span>Text, pictures and top lists in your world.</span></a><a class="pcard" href="guide-pass.html"><div class="shot"><img src="assets/guide/pass_player-0646a295.webp" width="560" height="391" alt="Tempest Pass" loading="lazy"></div><b>Pass</b><span>A real battle pass for your server.</span></a><a class="pcard" href="guide-slots.html"><div class="shot"><img src="assets/guide/slots_bet-1d91c3bd.webp" width="560" height="318" alt="Tempest Slots" loading="lazy"></div><b>Slots</b><span>A real slot machine in your world.</span></a><a class="pcard" href="guide-lottery.html"><div class="shot"><img src="assets/guide/casino_37-b6808f78.webp" width="560" height="332" alt="Tempest Lottery" loading="lazy"></div><b>Lottery</b><span>A lottery that draws by itself.</span></a><a class="pcard" href="guide-coinflip.html"><div class="shot"><img src="assets/guide/coinflip_result-457e77a8.webp" width="560" height="386" alt="Tempest Coinflip" loading="lazy"></div><b>Coinflip</b><span>Heads or tails?</span></a><a class="pcard" href="guide-events.html"><div class="shot"><img src="assets/guide/events_overdrive-c0ffeba8.webp" width="560" height="373" alt="Tempest Events" loading="lazy"></div><b>Events</b><span>Make tonight worth joining.</span></a><a class="pcard" href="guide-contracts.html"><div class="shot"><img src="assets/guide/contracts_board-c703125a.webp" width="560" height="370" alt="Tempest Contracts" loading="lazy"></div><b>Contracts</b><span>Need iron? Post a contract.</span></a><a class="pcard" href="guide-projects.html"><div class="shot"><img src="assets/guide/projects_project-f022aea2.webp" width="560" height="330" alt="Tempest Projects" loading="lazy"></div><b>Projects</b><span>Your players build the town.</span></a><a class="pcard" href="guide-town.html"><div class="shot"><img src="assets/guide/town_player-8c6aae61.webp" width="560" height="449" alt="Tempest Town" loading="lazy"></div><b>Town</b><span>Build a bank. Unlock the bank.</span></a><a class="pcard" href="guide-trade.html"><div class="shot"><img src="assets/guide/trade_they_ready-cab995d0.webp" width="560" height="372" alt="Tempest Trade" loading="lazy"></div><b>Trade</b><span>Trade without getting scammed.</span></a><a class="pcard" href="guide-colorednames.html"><div class="shot"><img src="assets/guide/names_rainbow-9dedc677.webp" width="560" height="310" alt="Tempest ColoredNames" loading="lazy"></div><b>ColoredNames</b><span>Be somebody. In colour.</span></a></div>
+<div class="pcards"><a class="pcard" href="guide-jobs.html"><div class="shot"><img src="assets/guide/jobs_crew-defba3ff.webp" width="560" height="362" alt="Tempest Jobs" loading="lazy"></div><b>Jobs</b><span>Meet Tamsin, your first worker</span></a><a class="pcard" href="guide-core.html"><div class="shot"><img src="assets/guide/core_connect_list-db2f9971.webp" width="560" height="315" alt="Tempest Core" loading="lazy"></div><b>Core</b><span>Add any mod. Tempest connects it.</span></a><a class="pcard" href="guide-essentials.html"><div class="shot"><img src="assets/guide/essentials_warps-ac4fe172.webp" width="560" height="212" alt="Tempest Essentials" loading="lazy"></div><b>Essentials</b><span>Never walk an hour home again.</span></a><a class="pcard" href="guide-claims.html"><div class="shot"><img src="assets/guide/game211-88524bfa.webp" width="560" height="350" alt="Tempest Claims" loading="lazy"></div><b>Claims</b><span>Your land. Your rules. Click to claim.</span></a><a class="pcard" href="guide-economy.html"><div class="shot"><img src="assets/guide/coins_wallet-57212c34.webp" width="560" height="323" alt="Tempest Economy" loading="lazy"></div><b>Economy</b><span>Money you can pick up and hold.</span></a><a class="pcard" href="guide-shop.html"><div class="shot"><img src="assets/guide/shop_buy-f3549985.webp" width="560" height="368" alt="Tempest Shop" loading="lazy"></div><b>Shop</b><span>A market, not just a menu.</span></a><a class="pcard" href="guide-crates.html"><div class="shot"><img src="assets/guide/crates_wheel_won-7f2491ef.webp" width="560" height="358" alt="Tempest Crates" loading="lazy"></div><b>Crates</b><span>Crates players gather around.</span></a><a class="pcard" href="guide-quests.html"><div class="shot"><img src="assets/guide/quests_board-28a3f31e.webp" width="560" height="375" alt="Tempest Quests" loading="lazy"></div><b>Quests</b><span>A reason to come back tomorrow.</span></a><a class="pcard" href="guide-holograms.html"><div class="shot"><img src="assets/guide/holograms_picture-3bc04364.webp" width="560" height="324" alt="Tempest Holograms" loading="lazy"></div><b>Holograms</b><span>Text, pictures and top lists in your world.</span></a><a class="pcard" href="guide-pass.html"><div class="shot"><img src="assets/guide/pass_player-0646a295.webp" width="560" height="391" alt="Tempest Pass" loading="lazy"></div><b>Pass</b><span>A real battle pass for your server.</span></a><a class="pcard" href="guide-slots.html"><div class="shot"><img src="assets/guide/slots_bet-1d91c3bd.webp" width="560" height="318" alt="Tempest Slots" loading="lazy"></div><b>Slots</b><span>A real slot machine in your world.</span></a><a class="pcard" href="guide-lottery.html"><div class="shot"><img src="assets/guide/casino_37-b6808f78.webp" width="560" height="332" alt="Tempest Lottery" loading="lazy"></div><b>Lottery</b><span>A lottery that draws by itself.</span></a><a class="pcard" href="guide-coinflip.html"><div class="shot"><img src="assets/guide/coinflip_result-457e77a8.webp" width="560" height="386" alt="Tempest Coinflip" loading="lazy"></div><b>Coinflip</b><span>Heads or tails?</span></a><a class="pcard" href="guide-events.html"><div class="shot"><img src="assets/guide/events_overdrive-c0ffeba8.webp" width="560" height="373" alt="Tempest Events" loading="lazy"></div><b>Events</b><span>Make tonight worth joining.</span></a><a class="pcard" href="guide-contracts.html"><div class="shot"><img src="assets/guide/contracts_board-c703125a.webp" width="560" height="370" alt="Tempest Contracts" loading="lazy"></div><b>Contracts</b><span>Need iron? Post a contract.</span></a><a class="pcard" href="guide-projects.html"><div class="shot"><img src="assets/guide/projects_project-f022aea2.webp" width="560" height="330" alt="Tempest Projects" loading="lazy"></div><b>Projects</b><span>Your players build the town.</span></a><a class="pcard" href="guide-town.html"><div class="shot"><img src="assets/guide/town_player-8c6aae61.webp" width="560" height="449" alt="Tempest Town" loading="lazy"></div><b>Town</b><span>Build a bank. Unlock the bank.</span></a><a class="pcard" href="guide-trade.html"><div class="shot"><img src="assets/guide/trade_they_ready-cab995d0.webp" width="560" height="372" alt="Tempest Trade" loading="lazy"></div><b>Trade</b><span>Trade without getting scammed.</span></a><a class="pcard" href="guide-colorednames.html"><div class="shot"><img src="assets/guide/names_rainbow-9dedc677.webp" width="560" height="310" alt="Tempest ColoredNames" loading="lazy"></div><b>ColoredNames</b><span>Be somebody. In colour.</span></a></div>
 
 ## What's new
 
-**Coming next: [Tempest Essentials](guide-essentials.html).** Homes, warps, kits, a grave that keeps your things when you die, and
-travel stones that bring you from place to place. Everything in one window, and free. Have a look at the real menus now;
-[Discord](https://discord.gg/Q9PNVCMZXK) tells you when it is out.
 
-**December 2026: a new version of all 18 plugins.** The highlights:
 
+**December 2026: new versions, and a new plugin.** The highlights:
+
+- **[Claim exactly the blocks you want](claims-howto.html#claim-exactly-the-blocks-you-want).** Click two corners on the map, down to a
+  single block. The admin decides: whole squares, exact land, or both.
+- **[Plots for friends](claims-howto.html#give-a-friend-a-plot).** Give one player a part of your land. They build there and nowhere else.
+- **[Tempest Essentials](guide-essentials.html).** Homes, warps, kits, a grave that keeps your things when you die, and travel stones.
 - **[Add the items of any mod](tempest-connect.html).** Tempest Connect puts them into your shop, crates and quests, at safe
   prices. You only click switches.
 - **[Protect your spawn with one button](claims-howto.html#protect-spawn-server-land).** The map shows you first which squares
@@ -41,14 +43,14 @@ travel stones that bring you from place to place. Everything in one window, and 
 
 ### The newest versions
 
-- **Core 1.18.1** (2026-12-23): Tempest Connect (`/tempest connect`): every mod on your server, what Tempest does with it, and each of its items with a switch for the shop...
-- **Shop 1.9.7** (2026-12-23): Tempest Connect adds another mod's items at safe prices, with undo.
-- **Claims 1.9.3** (2026-12-23): Your own items always come back to you: what you drop on protected land, or lose by dying there, you can pick up again.
-- **Holograms 1.6.4** (2026-12-23): Waiting times of hologram clicks survive a restart.
-- **Coins 2.10.2** (2026-12-23): A server crash right after spending or banking coins no longer mixes up money and items.
-- **Lottery 1.1.7** (2026-12-23): If the winner cannot be paid, tickets and pot stay for the next drawing.
-- **SlotMachine 1.5.1** (2026-12-23): A win is paid into your wallet if you leave while the reels turn.
-- **Quests 1.10.1** (2026-12-23): Tempest Connect makes gather and craft quests for another mod's items, hidden from players until you show them.
+- **Core 1.20.0** (2026-12-28): New: choose an area by hitting two corners, by so many blocks around you, or with the game's own selection tool.
+- **Coins 2.10.4** (2026-12-28): Fixed: a /pay and a quest reroll of the same player at the same moment could wait for each other for ever.
+- **Quests 1.10.2** (2026-12-28): Fixed: /plugin reload could freeze the server when an admin opened the goal editor at that moment.
+- **Pass 1.6.4** (2026-12-28): Claim all saves once instead of once per reward: with a shared database the world no longer waits for each one.
+- **Events 1.7.4** (2026-12-28): Fixed: /plugin reload could freeze the server when an admin opened the event editor at that moment.
+- **Jobs 1.6.3** (2026-12-28): Fixed: /plugin reload could freeze the server when a player opened the jobs page at that moment.
+- **Claims 1.11.0** (2026-12-28): New: claim exactly the blocks you choose.
+- **Contracts 1.6.4** (2026-12-25): An admin who is hidden is not offered when players put out a bounty.
 
 Every release: [Changelog](changelog.html). New releases are also posted on [Discord](https://discord.gg/Q9PNVCMZXK).
 
@@ -97,7 +99,7 @@ holograms...): they never break what a server already has. Core, Economy and eve
 | Tempest Projects | Buildings the players build together, block by block, from donations | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-projects) |
 | Tempest Town | Features the town unlocks as it grows, and a mayor | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-town) |
 | Tempest Claims | Land claims for parties: protection, the claim page and map, taxes and upkeep | Free | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-claims) |
-| Tempest Essentials (coming soon) | Homes, warps, teleport requests, random places, kits, [graves and travel stones](guide-essentials.html), backups of what players carry, a page for staff | Free | Not out yet: [Discord](https://discord.gg/Q9PNVCMZXK) tells you first |
+| Tempest Essentials | Homes, warps, teleport requests, random places, kits, [graves and travel stones](guide-essentials.html), backups of what players carry, a page for staff | Free | [CurseForge](https://www.curseforge.com/hytale/mods/search?search=tempest+essentials) |
 | Tempest Trade | Safe trades between two players, with a countdown | Free | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-trade) |
 | Tempest Holograms | Floating text, top lists, pictures and statues | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-holograms) |
 | Tempest ColoredNames | Names in colour, prefixes, titles, nicknames and chat styles, in chat and over heads (Hytale Update 8); Pro adds rainbow names and auras | Free and Pro | [CurseForge](https://www.curseforge.com/hytale/mods/tempest-colorednames) |
@@ -392,7 +394,7 @@ each page shows the real menus with an explanation of every button.
 
 ### Land and the town
 
-<div class="cards"><a class="card" href="guide-essentials.html#for-players"><b>Getting around (Essentials) - coming soon</b><span>Homes, warps, visiting friends, kits, your grave, travel stones</span></a><a class="card" href="guide-claims.html#for-players"><b>Claims</b><span>Your party's land: claim it, set who may do what, grow it</span></a><a class="card" href="guide-town.html#for-players"><b>Town</b><span>What the town unlocks as it grows, the mayor, seasons</span></a><a class="card" href="guide-projects.html#for-players"><b>Town projects</b><span>Buildings everyone builds together, block by block</span></a></div>
+<div class="cards"><a class="card" href="guide-essentials.html#for-players"><b>Getting around (Essentials)</b><span>Homes, warps, visiting friends, kits, your grave, travel stones</span></a><a class="card" href="guide-claims.html#for-players"><b>Claims</b><span>Your party's land: claim it, set who may do what, grow it</span></a><a class="card" href="guide-town.html#for-players"><b>Town</b><span>What the town unlocks as it grows, the mayor, seasons</span></a><a class="card" href="guide-projects.html#for-players"><b>Town projects</b><span>Buildings everyone builds together, block by block</span></a></div>
 
 ### Games of luck
 
@@ -455,6 +457,9 @@ Protect your home so nobody can break it or steal from it, and protect your spaw
 The world is cut into squares of **32 x 32 blocks**, from the ground up to the sky. Such a square is called a **chunk**. When
 you **claim** a chunk, it is yours: other players cannot build, break blocks or open chests there, unless you let them.
 
+Since Claims 1.11.0 a server can also let you claim [exactly the blocks you choose](#claim-exactly-the-blocks-you-want), even
+a small garden.
+
 Land belongs to a **party**. A party is you and your friends. You play alone? Then you are a party of one, and the
 game makes it for you when you claim for the first time.
 
@@ -465,6 +470,7 @@ game makes it for you when you claim for the first time.
 | I want to protect | Use this | Who can do it |
 |---|---|---|
 | My house, alone or with friends | **`/claims`** | Every player |
+| A corner of my land, for one friend | [A plot](#give-a-friend-a-plot) | The party's owner |
 | Spawn, a town, shops, an arena | **`/claims protect`** | Admins only |
 | A whole lobby world | `/tempest`, **Claims**, "Add a world protected as a whole" | Admins only |
 
@@ -504,6 +510,52 @@ The arrows at the sides move the map. **-** and **+** zoom, and **BACK TO ME** b
 Now your friend can build on your land too. You only want to trust somebody without a party? Type
 `/claims trust <player>`.
 
+## Claim exactly the blocks you want
+
+> This needs Claims 1.11.0 and Core 1.20.0 or newer, and an admin has to switch it on: `/tempest`, **Claims**, "whole squares",
+> "exactly what they select" or "both". Nothing changes until then, and all land claimed before stays.
+
+1. Type **`/claims`** and press **EXACT BLOCKS**. The map comes closer.
+2. **Click one corner** of the land you want. A yellow **1** shows where it is.
+3. **Click the opposite corner.** It gets the **2**, and everything between them is yellow.
+4. Look on the right: it shows the size, the price and the daily upkeep. Then press **CLAIM**.
+
+![Two corners are clicked on the claim map, and the land between them is chosen](assets/guide/page-claims-exact.webp)
+
+- **+** makes the fields smaller, down to a single block, and **-** makes them bigger.
+- The white frame is only where your mouse is. **Yellow** is what you chose.
+- The height does not matter: land always goes from the bottom of the world to the sky.
+- **Would you rather walk?** Press **IN THE WORLD** and hit two blocks. The outline is green where you can claim and red where you cannot.
+- Small land costs little, because the price and the upkeep count by the block.
+
+### Give back only a part
+
+Click two corners on **your own** land, press **GIVE BACK**, and press it once more. Only what you chose goes back, and you get
+your share of its price. Whole squares of 32 x 32 blocks can only go back whole.
+
+Would a line of only 1 to 3 blocks be left beside it? Then that line goes back too. You see it dark on the map before you click.
+Admins can change the number: "Narrowest strip that may stay".
+
+### Give a friend a plot
+
+A **plot** is a part of your land for one player, even just 4 x 4 blocks. They build there and nowhere else.
+
+1. The party's owner types **`/claims give Anna`**, or presses **PLOTS** on the map.
+2. Click two corners on your own land and press **CREATE PLOT**.
+
+![A plot for a player, chosen on the map](assets/guide/page-claims-lot.webp)
+
+Point at a plot on the map to see whose it is and how big. **Add land** makes it bigger later. Taking it back takes only the
+right to build there: the land stays yours.
+
+### For admins: the numbers
+
+All in `/tempest`, **Claims**: the shortest and longest side, how many separate places a party may have, the free blocks between
+two parties, how far away players may claim, and whether parties may give plots.
+
+> **Tip:** Leave "Shortest side" at 8 and "Free blocks between two parties" at 8. Then nobody can wall in another player with thin lines
+> of land.
+
 ## Who may do what
 
 Type **`/claims rules`**, or press **RULES** on the map. Read the table like a sentence: "Visitors may not open chests."
@@ -532,7 +584,9 @@ own rules.
 - **Your own items come back to you.** Did you drop something on land that is not yours, or die there? You can pick it up
   again. Nobody else can take it. (Claims 1.9.3 or newer. Admins can switch it off in `/tempest`, **Claims**, "Players can
   take back their own items".)
-- **Give land back:** stand on it and type `/claims unclaim`.
+- **Give land back:** stand on it and type `/claims unclaim`, or choose it on the map.
+- **Your horse, cart or boat stays yours** on your land: strangers cannot ride it away. Whoever rode in can always ride out.
+  (Claims 1.11.0 or newer.)
 - **Explosions** break nothing on claimed land, whoever lit them, unless the server changed that.
 
 ### Your party grows: renown
@@ -698,8 +752,6 @@ party, the area or a plot (title, chat or off in `/tempest`).
 
 Everything Tempest Essentials does, in plain words and step by step: for players, for the owner of a server, and for helpers. With the real menus.
 
-> **Coming soon.** Tempest Essentials is finished and in its last tests. It will be free on CurseForge. The day it comes out is told first on [Discord](https://discord.gg/Q9PNVCMZXK).
-
 ## What is it?
 
 Essentials does three jobs:
@@ -759,6 +811,8 @@ Open `/travel` and click **WARPS**. A blue frame is a place of the server, a gre
 With commands: `/tpa Anna` asks to go to Anna, `/tpahere Anna` asks her to come, `/tpaccept` says yes and `/tpdeny` says no. You do not
 want to be asked? `/tpatoggle`, and again to allow it.
 
+**A good friend?** Click the little **star** on their card. From now on they can come to you without asking. Click it again to end it.
+
 ### The three quick buttons
 
 | Button | Command | Where it brings you |
@@ -797,6 +851,13 @@ To move it, break it and place it again.
 
 ![Your travel stones, with a pencil on your own](assets/guide/page-ess-stones.webp)
 
+### You need help from the staff
+
+Type **`/helpop`**, or open `/travel`, **TOOLS**, **Ask the staff for help**. Write what is wrong and press **SEND**. Nobody of the staff is here? They read it
+when they come, and the answer waits for you.
+
+![Your question waits, and you can take it back](assets/guide/page-ess-help.webp)
+
 ### Kits
 
 Open `/travel` and click **KITS**. A green frame means you can take it now: press **TAKE**. The others say why not, for example "Again in 5 h". No
@@ -809,6 +870,7 @@ room in your bag? The rest waits in your mailbox.
 | You moved, so you stay here | Press GO again and stand still until the bar is full |
 | You are in a fight. Wait | Nobody can travel out of a fight with another player. Wait 15 seconds after the last hit |
 | You can do this again in | Each way to travel has a short pause. The time is on the card |
+| No journey leads back to a fight between players | Another player killed you there. Walk, or ask a friend |
 | There is no safe place to stand there | Somebody built there, or there is lava or water. You paid nothing |
 | You can have 3 homes | Remove one first, or ask your server about ranks |
 | This is somebody else's land | You can only make a home where you are allowed to build |
@@ -847,9 +909,10 @@ That is enough. Everything below is for later.
 
 ### Make a kit
 
-1. **Put the things into your bag** that should be in the kit, and nothing else.
-2. Open **`/travel`**, click **KITS**, write a name and press **KIT OF WHAT I CARRY**.
-3. Press the **pencil** to say who gets it, and how often.
+1. Open **`/travel`**, click **KITS**, write a name and press **KIT OF WHAT I CARRY**. The kit's window opens, with everything you carry in it.
+2. **What is in it:** click the **X** of what does not belong there, or **EMPTY THE LIST** and begin anew. To add something, click its picture under "You carry this now", or search for any item in the list **+ Add an item**. The number is how many.
+3. **Who can take it:** the settings below. Everything is saved at once.
+4. **ALL KITS** brings you back. The **pencil** on a kit opens this window again.
 
 ![The settings of a kit](assets/guide/page-ess-kit.webp)
 
@@ -862,6 +925,7 @@ That is enough. Everything below is for later.
 | It costs something | **Price** |
 | Only for VIPs | **Permission**: for example `kit.vip` |
 | Armour is put on by itself | **Armour goes on at once** on |
+| Something else happens, too | **Commands it runs**, **+ Add command**: write `{player}` for the player's name |
 
 ### Spawns
 
@@ -897,7 +961,7 @@ Too many stones? In `/tempest`, tab **Graves and travel stones**, you choose who
 
 ### A player lost something
 
-1. Type **`/restore`** and press **OPEN** beside the player. They have left already? Type `/restore` and their name.
+1. Type **`/restore`** and press **OPEN** beside the player. A gold frame means there is something to give back. They have left already? Type a part of their name into the search.
 2. **LOST IN DEATHS** shows what their last deaths took. **GIVE BACK** sends it to their mailbox. This works once for each death.
 3. **BACKUPS** shows everything they carried at different times. **PUT BACK** gives them exactly that.
 
@@ -989,6 +1053,7 @@ For each tool you choose who may use it: **Everyone**, **With a permission** or 
 | The night ends when half of the players sleep | **Essentials tools**, So many players must sleep: 50 |
 | Players who stand around for long make room | **Essentials tools**, Has to leave after |
 | No travelling in some worlds | **Essentials travel**, Worlds nobody travels to or from |
+| A restart every night, with a countdown for players | **Essentials tools**, Restart every day at: `04:00`. Your host must start the server again. By hand: `/restart 5` |
 | Travel costs coins | **Essentials** and **Essentials travel**, Costs, for each way |
 | Something not at all | Each way to travel has its own switch. Its button is gone for players, too |
 
@@ -1000,6 +1065,9 @@ Type **`/staff`**. You see who is here. Press **OPEN**, or write the name of som
 
 ![Everything about one player on one page](assets/guide/page-ess-staff.webp)
 
+**Somebody asked for help?** Their question is at the top, in gold. Press **LOOK**, help them, write an answer into the field and press **ANSWER, DONE**. They
+read it at once, or when they come back.
+
 | Button | What it does |
 |---|---|
 | **GO THERE** / **BRING HERE** | Brings you to the player, or the player to you |
@@ -1007,6 +1075,7 @@ Type **`/staff`**. You see who is here. Press **OPEN**, or write the name of som
 | **LOST ITEMS AND BACKUPS** | Gives back what they lost: see [A player lost something](#a-player-lost-something). Only for admins |
 | **HOLD STILL** | The player cannot move or do anything, only write. Talk to them. **LET GO** ends it |
 | **ADD A NOTE** | Write something for the other helpers |
+| **HOMES AND KITS** | Where the player left the server, and their homes, to go there. **ALLOW AGAIN** lets them take every kit anew |
 | **KICK** | Sends the player off. They can come back at once |
 | **BAN FOR** | 1 hour, 1, 7 or 30 days, or for good. What you wrote in the field is the reason the player reads |
 | **HIDE ME** | Nobody but staff sees you: not in the world, on the map or in the list |
@@ -1325,6 +1394,7 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 |---|---|---|
 | `/board` (/sidebar) | Everyone | Pick what your board on the right of the screen shows, or hide it |
 | `/booster` | `tempest.boosters` | Give a player a booster for a while (admins, crate and vote rewards) |
+| `/corner` | Everyone | Choose an area: corners where you stand |
 | `/fishlog` | Everyone | Open your fishing log: your catches and the server's records |
 | `/guide` (/serverhelp) | Everyone | How the server's shop, crates, quests and money work |
 | `/hud` (/coinhud) | Everyone | Show or hide your money counter (/hud top, left or low moves it) |
@@ -1597,6 +1667,8 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/claims disband` | Everyone | End your party and free its land |
 | `/claims flags` | Everyone | Show or hide the claim flags on your world map |
 | `/claims forgive` | Everyone | Forgive a member's tax debt (owner or assistant) |
+| `/claims give` | Everyone | Give a player a plot on your land: choose two corners, also 4 x 4 blocks |
+| `/claims given` | Everyone | The plots your party gave to players |
 | `/claims home` | Everyone | To your party's home |
 | `/claims info` | Everyone | Your party and its land in chat |
 | `/claims invite` | Everyone | Invite a player to your party |
@@ -1608,6 +1680,7 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/claims open` | Everyone | Let anyone join your party, on or off |
 | `/claims openhome` | Everyone | Opens the party's home to visitors, or closes it |
 | `/claims paytax` | Everyone | Pay what you owe your party in taxes |
+| `/claims pieces` | Everyone | The pieces of land you chose to the block |
 | `/claims plot` | Everyone | The plot you stand in: who holds it, its price and rent |
 | `/claims plotbuy` | Everyone | Buy the plot you stand in, for the price /claims plot shows |
 | `/claims plotleave` | Everyone | Give one of your plots up |
@@ -1617,6 +1690,7 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/claims plotuntrust` | Everyone | Stop trusting a player in your plot |
 | `/claims promote` | Everyone | Make a member an assistant |
 | `/claims protect` | Everyone | Admins: protect the place you stand on so nobody builds or breaks there (2 chunks each way if no size) |
+| `/claims protectarea` | Everyone | Admins: protect an area chosen by two corners |
 | `/claims rename` | Everyone | Give your party a new name |
 | `/claims renown` | Everyone | Your party's renown and level |
 | `/claims rule` | Everyone | Change a rule: /claims rule visitor doors on |
@@ -1650,6 +1724,7 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/goto` | `essentials.goto` | Go to a player at once |
 | `/graves` | Everyone | Your graves: where they are and what is in them |
 | `/heal` | `essentials.heal` | Full health and stamina |
+| `/helpop` | Everyone | Ask the staff for help |
 | `/home` | Everyone | To your home |
 | `/homes` | Everyone | All your homes |
 | `/invsee` | `essentials.invsee` | See what a player carries |
@@ -1659,6 +1734,7 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/playtime` | Everyone | How long you have played |
 | `/pvp` | Everyone | Choose whether you fight other players |
 | `/repair` | `essentials.repair` | Repair what you hold |
+| `/restart` | `tempest.admin` | Admins: plan a restart everybody is told of |
 | `/restore` | `essentials.admin.restore` | Admins: a player's lost items and backups |
 | `/rtp` | Everyone | To a random place |
 | `/seen` | Everyone | When a player was last here |
@@ -1687,13 +1763,6 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 
 | Command | Who can use it | What it does |
 |---|---|---|
-| `/afk` | Everyone | Say that you are away, or back again |
-| `/announce` | `colorednames.chat.announce` | Announce something to everyone |
-| `/chat` | Everyone | Open the chat window |
-| `/chathud` | Everyone | Choose how the chat sits on your screen |
-| `/chatimport` | `tempest.admin.colorednames` | Show what can be taken over from ChatHeads (admins) |
-| `/chatimport confirm` | `tempest.admin.colorednames` | Take over what the preview showed |
-| `/chatprivacy` | Everyone | What this server keeps about your chat |
 | `/names` (/colorednames, /namecolor) | Everyone | Pick the colour of your name |
 | `/names admin` | `tempest.admin.colorednames` | Give, take or block a player's name colour (admins) |
 | `/names buy` | Everyone | Buy a name colour |
@@ -1704,16 +1773,6 @@ Every command of the Tempest plugins, with the permission it needs. "Everyone" w
 | `/names style` | Everyone | Bold or italic name: bold, italic, bolditalic or off |
 | `/names try` | Everyone | Try a name colour for a moment before buying it |
 | `/names use` | Everyone | Show a name colour you have (or off) |
-| `/overhead` | Everyone | What you see and show over heads |
-| `/overhead bubbles` | Everyone | See what others write over their heads |
-| `/overhead mybubble` | Everyone | Show others what I write over my head |
-| `/overhead mysigns` | Everyone | Show signs over my head (AFK, writing, rank) |
-| `/overhead ownbubble` | Everyone | See my own words over my head, too |
-| `/overhead signs` | Everyone | See signs over others' heads (AFK, writing, rank) |
-| `/poll` | Everyone | Show the running poll |
-| `/poll start` | `colorednames.chat.poll` | Start a poll: question \| one \| two |
-| `/poll stop` | `colorednames.chat.poll` | End the poll and show the result |
-| `/vote` | Everyone | Vote in the poll |
 
 ## Slot machines
 
@@ -1790,7 +1849,7 @@ You never made a server before? Good, this was made for you. Everything is a men
 
 ## Everything it can do
 
-The free base of all 18 plugins. It gives every one of them the things below.
+The free base of all 19 plugins. It gives every one of them the things below.
 
 <div class="tiles"><div class="tile"><b>Tempest Connect</b><span>Finds the items of your other mods and puts them into the shop, crates, orders and quests.</span></div><div class="tile"><b>One menu for everything</b><span>Type /tempest. Every setting has an example and an explanation, and you can undo it.</span></div><div class="tile"><b>Help for new owners</b><span>Choose your kind of server, and it is set up for you. Then follow a short list.</span></div><div class="tile"><b>The Tempest doctor</b><span>Checks your settings for ways to make money from nothing, and says how to fix them.</span></div><div class="tile"><b>8 languages</b><span>Every player picks their own. The menus for owners are translated too.</span></div><div class="tile"><b>One mailbox</b><span>Is your bag full, or were you away? Rewards wait in a parcel and never fall on the ground.</span></div><div class="tile"><b>Your places on the map</b><span>Shops, crates, cash machines and your own places show on everybody's map.</span></div><div class="tile"><b>Your own keys</b><span>Set a key that opens the shop or runs a command. Needs Hytale Update 8.</span></div><div class="tile"><b>A board on the screen</b><span>Money, level, event and more. Put it where you want it, in three sizes.</span></div><div class="tile"><b>Perks for ranks</b><span>VIPs get a discount, better prices or bigger rewards, in all plugins at once.</span></div><div class="tile"><b>Seven looks</b><span>Gold, crimson, emerald, frost, amethyst, neon, parchment, or your own colours.</span></div><div class="tile"><b>Any economy</b><span>Tempest Economy, or one that uses VaultUnlocked. It is found by itself.</span></div></div>
 
@@ -1838,6 +1897,7 @@ shares: the help screen, your money counter, the board on the right, your mailbo
 | Command | What it does |
 |---|---|
 | `/board` (/sidebar) | Pick what your board on the right of the screen shows, or hide it |
+| `/corner` | Choose an area: corners where you stand |
 | `/fishlog` | Open your fishing log: your catches and the server's records |
 | `/guide` (/serverhelp) | How the server's shop, crates, quests and money work |
 | `/hud` (/coinhud) | Show or hide your money counter (/hud top, left or low moves it) |
@@ -1904,6 +1964,7 @@ Everything below is for the server's owner and staff: every command with who may
 |---|---|---|
 | `/board` (/sidebar) | Everyone | Pick what your board on the right of the screen shows, or hide it |
 | `/booster` | `tempest.boosters` | Give a player a booster for a while (admins, crate and vote rewards) |
+| `/corner` | Everyone | Choose an area: corners where you stand |
 | `/fishlog` | Everyone | Open your fishing log: your catches and the server's records |
 | `/guide` (/serverhelp) | Everyone | How the server's shop, crates, quests and money work |
 | `/hud` (/coinhud) | Everyone | Show or hide your money counter (/hud top, left or low moves it) |
@@ -2007,11 +2068,12 @@ A panel on the right of each player's screen with their name, world and money, t
 | Setting | What it does | Values |
 |---|---|---|
 | Show the board | The plugins' lines move from the money counter to the board. | On or off |
-| Where it starts | Players move theirs in /board. Pick a free side if another plugin has a panel there. | Right, top, Right, middle, Right, bottom, Left, top, Left, middle, Left, bottom |
+| Where it starts | For players who have not moved theirs in /board. Pick a free side if another plugin has a panel there. | Right, top, Right, middle, Right, bottom, Left, top, Left, middle, Left, bottom |
 | Size | Players pick their own in /board. | Small, Normal, Large |
 | Distance from the side | 0: where the place puts it. Higher moves the board towards the middle of the screen. | -12 to 1600 |
 | Move down | 0: where the place puts it. Below 0 moves it up. | -900 to 900 |
 | Players move and resize their board | Off: every board sits where and how big you set here, and /board only picks what it shows. | On or off |
+| Put every player's board here | Tick it: boards that players moved or resized themselves go back to the place and size above, yours too. | On or off |
 | Hide the money counter with the board | While a player's board shows their money, the counter at the top goes away. | On or off |
 | Board title | Your server's name, in the menu theme's colour. Empty: no title. | Text |
 | Line under the title | Such as your server's address or Discord. Empty: none. | Text |
@@ -2348,6 +2410,25 @@ A cave with ore in its walls, richer toward the back: /tempest hub mine place sa
 | Minutes until it grows back | Every mined ore in the mine comes back at once, every this many minutes | 1 to 1440 |
 
 
+### Choosing areas
+
+`/tempest` → Choosing areas. Who can change it: `tempest.admin` or `tempest.admin.core`.
+
+Plugins that need an area (land claims, repairs) ask for it in the same way: two corners hit by hand, so many blocks around the player, or the game's own selection tool. Nothing breaks while choosing.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Players can choose areas | Off: the buttons for choosing an area do nothing. | On or off |
+| Corners by hitting blocks | Off: only the window, /corner and the selection tool. | On or off |
+| Use the game's selection tool | For builders who may use the selection tool (hytale.editor.selection.use): the box they drew can be used as the area. | On or off |
+| Show areas in the world | Lines around the area, seen only by the player who chooses. Green: it can be used. Red: it cannot. | On or off |
+| Show what to do next | A small panel on the screen while a player chooses: the next step, the size and the price. | On or off |
+| Corners from how far away (blocks) | A player looks at a block and clicks. The outline follows their eyes just as far. | 8 to 100 |
+| Longest side of an area (blocks) | For every plugin. A plugin's own smaller limit still counts. | 1 to 5000 |
+| Time to choose (seconds) | Starts again with every corner. | 30 to 1800 |
+| Remember corners (minutes) |  | 1 to 120 |
+
+
 ### World map
 
 `/tempest` → World map. Who can change it: `tempest.admin` or `tempest.admin.map`.
@@ -2537,6 +2618,72 @@ How these look on the map and who gets them. To change one of them, use /places.
 | World names | World names with commas between them. | Text |
 
 
+### Map: Warps
+
+`/tempest` → Map: Warps. Who can change it: `tempest.admin` or `tempest.admin.map`.
+
+#### Warps
+
+How these look on the map and who gets them. To change one of them, use /places.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Show on the map | Shows every place of this kind on players' maps. Off: they are hidden, but stay known, so switching it on brings them back. | On or off |
+| Icon | A resource pack's own picture: put its file name in map.json. | A list |
+| Colour | White shows the icon as it was drawn. | A colour |
+| Name on the map | Empty: each place's own name. Written here, every one of them shows this. | Text |
+| Big icon | A larger icon on the map, for places players should find easily. | On or off |
+| On the compass too | These places also show on the compass at the top of the screen, not only on the map. | On or off |
+| Who sees it (permission) | Empty: everyone. With a permission, only players or ranks who have it. | Text |
+| Shown within (blocks) | Only players this near see them. 0: from anywhere. | 0 to 100000 |
+| Only in these worlds | Empty: every world. | Every world, default, Several (type their names) |
+| World names | World names with commas between them. | Text |
+
+
+### Map: Graves
+
+`/tempest` → Map: Graves. Who can change it: `tempest.admin` or `tempest.admin.map`.
+
+#### Graves
+
+How these look on the map and who gets them. To change one of them, use /places.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Show on the map | Shows every place of this kind on players' maps. Off: they are hidden, but stay known, so switching it on brings them back. | On or off |
+| Icon | A resource pack's own picture: put its file name in map.json. | A list |
+| Colour | White shows the icon as it was drawn. | A colour |
+| Name on the map | Empty: each place's own name. Written here, every one of them shows this. | Text |
+| Big icon | A larger icon on the map, for places players should find easily. | On or off |
+| On the compass too | These places also show on the compass at the top of the screen, not only on the map. | On or off |
+| Who sees it (permission) | Empty: everyone. With a permission, only players or ranks who have it. | Text |
+| Shown within (blocks) | Only players this near see them. 0: from anywhere. | 0 to 100000 |
+| Only in these worlds | Empty: every world. | Every world, default, Several (type their names) |
+| World names | World names with commas between them. | Text |
+
+
+### Map: Travel stones
+
+`/tempest` → Map: Travel stones. Who can change it: `tempest.admin` or `tempest.admin.map`.
+
+#### Travel stones
+
+How these look on the map and who gets them. To change one of them, use /places.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Show on the map | Shows every place of this kind on players' maps. Off: they are hidden, but stay known, so switching it on brings them back. | On or off |
+| Icon | A resource pack's own picture: put its file name in map.json. | A list |
+| Colour | White shows the icon as it was drawn. | A colour |
+| Name on the map | Empty: each place's own name. Written here, every one of them shows this. | Text |
+| Big icon | A larger icon on the map, for places players should find easily. | On or off |
+| On the compass too | These places also show on the compass at the top of the screen, not only on the map. | On or off |
+| Who sees it (permission) | Empty: everyone. With a permission, only players or ranks who have it. | Text |
+| Shown within (blocks) | Only players this near see them. 0: from anywhere. | 0 to 100000 |
+| Only in these worlds | Empty: every world. | Every world, default, Several (type their names) |
+| World names | World names with commas between them. | Text |
+
+
 # Economy (Coins)
 
 Wallets, coins, banks, daily rewards and ore and monster gold.
@@ -2669,6 +2816,7 @@ The same help is in game, in your language: type `/guide` and pick the page. Thi
 **On this server**
 
 - Wallet and ATM
+- Travel and kits
 - Earning coins
 - Daily rewards
 - Money counter
@@ -2850,6 +2998,7 @@ The same help is in game, in your language: type `/guide` and pick the page. Thi
 
 **General**
 
+- /corner  -  Choose an area without hitting blocks
 - /keybinds  -  Your keys in Controls, and what your own keys run
 - /guide  -  This help screen
 - /hud  -  Show or hide your money counter; /hud top, left or low moves it
@@ -2863,6 +3012,13 @@ The same help is in game, in your language: type `/guide` and pick the page. Thi
 
 - /crates  -  Open crates for prizes
 - /cratekey <player> <bronze|silver|gold> <amount>  -  Give crate keys (admins)
+
+**Essentials**
+
+- /travel  -  Opens everything in one window
+- /sethome  -  Makes a home where you stand
+- /tpa  -  Asks a player if you may come
+- /back  -  To where you were before
 
 **Events**
 
@@ -6265,6 +6421,11 @@ claimed land only your party decides who may build, break, open chests and fight
 
 One party is enough for every world: its land in all worlds counts together.
 
+### Exactly the blocks you want
+
+Does your server allow it? Then press **Exact blocks** on the map and click two corners, down to a single block. On your own land the same
+two clicks give a part of it back. The party's owner can give one player a **plot** on it: `/claims give Anna`.
+
 ### Deciding who may do what
 
 - **`/claims rules`** shows a table: members, allies and visitors, each for building, breaking, using blocks, chests,
@@ -6329,6 +6490,9 @@ to see its price and rent, then `/claims plotbuy <price>`. `/claims plots` lists
 | `/claims disband` | End your party and free its land |
 | `/claims flags` | Show or hide the claim flags on your world map |
 | `/claims forgive` | Forgive a member's tax debt (owner or assistant) |
+| `/claims give` | Give a player a plot on your land: choose two corners, also 4 x 4 blocks |
+| `/claims given` | The plots your party gave to players |
+| `/claims home` | To your party's home |
 | `/claims info` | Your party and its land in chat |
 | `/claims invite` | Invite a player to your party |
 | `/claims join` | Join the party that invited you last, or type its name after it |
@@ -6337,7 +6501,9 @@ to see its price and rent, then `/claims plotbuy <price>`. `/claims plots` lists
 | `/claims list` | The parties with the most land |
 | `/claims map` | A map of the claims around you |
 | `/claims open` | Let anyone join your party, on or off |
+| `/claims openhome` | Opens the party's home to visitors, or closes it |
 | `/claims paytax` | Pay what you owe your party in taxes |
+| `/claims pieces` | The pieces of land you chose to the block |
 | `/claims plot` | The plot you stand in: who holds it, its price and rent |
 | `/claims plotbuy` | Buy the plot you stand in, for the price /claims plot shows |
 | `/claims plotleave` | Give one of your plots up |
@@ -6351,6 +6517,7 @@ to see its price and rent, then `/claims plotbuy <price>`. `/claims plots` lists
 | `/claims rule` | Change a rule: /claims rule visitor doors on |
 | `/claims rules` | Who may do what on your land |
 | `/claims select` | Pick a chunk to claim (the map uses this) |
+| `/claims sethome` | The party's home is where you stand |
 | `/claims show` | Outline the claimed land around you |
 | `/claims tax` | The tax each member pays the party each time (0 = none) |
 | `/claims trust` | Trust one player on your land |
@@ -6390,6 +6557,7 @@ The same help is in game, in your language: type `/guide` and pick the page. Thi
 **Areas**
 
 - Give parts of your land their own rules: a farm friends may harvest, a shop visitors may open, a base only members enter. Select your chunks on the claim map and type an area name, or stand in one and type /claims area <name>. In /claims rules pick the area and click the cells; trust a player there and they have a member's rights in that area only. The owner chooses what assistants may change (Who may change) and can make a member keeper of one area.
+- Give one player a plot of their own on your land, also only 4 x 4 blocks: Plots on the claim page, or /claims give Anna. They build there and nowhere else.
 
 **Plots**
 
@@ -6413,6 +6581,7 @@ In `/guide`, admins also read:
 **For admins: spawn and towns**
 
 - Protect spawn: stand there and type /claims protect. A second place with its own rules, such as an arena: /claims protect Arena. A whole lobby world: /tempest, Claims, Worlds protected as a whole.
+- A place of another shape: /claims protectarea, then hit two corners. With a name of its own: /claims protectarea Arena.
 - What visitors may do there (doors, chests, fighting): /claims town rules Protected, or /claims town rules Arena.
 - Spawn, towns and shops need no party. They are server land: no limit, no price, in any world.
 - Or do it by clicking: type /claims town, give the new land a name, click chunks on the map, then Claim. /claims town list shows all server land, and /claims town delete Spawn removes one at once and frees its land.
@@ -6444,6 +6613,9 @@ In `/guide`, admins also read:
 | `/claims disband` | Everyone | End your party and free its land |
 | `/claims flags` | Everyone | Show or hide the claim flags on your world map |
 | `/claims forgive` | Everyone | Forgive a member's tax debt (owner or assistant) |
+| `/claims give` | Everyone | Give a player a plot on your land: choose two corners, also 4 x 4 blocks |
+| `/claims given` | Everyone | The plots your party gave to players |
+| `/claims home` | Everyone | To your party's home |
 | `/claims info` | Everyone | Your party and its land in chat |
 | `/claims invite` | Everyone | Invite a player to your party |
 | `/claims join` | Everyone | Join the party that invited you last, or type its name after it |
@@ -6452,7 +6624,9 @@ In `/guide`, admins also read:
 | `/claims list` | Everyone | The parties with the most land |
 | `/claims map` | Everyone | A map of the claims around you |
 | `/claims open` | Everyone | Let anyone join your party, on or off |
+| `/claims openhome` | Everyone | Opens the party's home to visitors, or closes it |
 | `/claims paytax` | Everyone | Pay what you owe your party in taxes |
+| `/claims pieces` | Everyone | The pieces of land you chose to the block |
 | `/claims plot` | Everyone | The plot you stand in: who holds it, its price and rent |
 | `/claims plotbuy` | Everyone | Buy the plot you stand in, for the price /claims plot shows |
 | `/claims plotleave` | Everyone | Give one of your plots up |
@@ -6462,11 +6636,13 @@ In `/guide`, admins also read:
 | `/claims plotuntrust` | Everyone | Stop trusting a player in your plot |
 | `/claims promote` | Everyone | Make a member an assistant |
 | `/claims protect` | Everyone | Admins: protect the place you stand on so nobody builds or breaks there (2 chunks each way if no size) |
+| `/claims protectarea` | Everyone | Admins: protect an area chosen by two corners |
 | `/claims rename` | Everyone | Give your party a new name |
 | `/claims renown` | Everyone | Your party's renown and level |
 | `/claims rule` | Everyone | Change a rule: /claims rule visitor doors on |
 | `/claims rules` | Everyone | Who may do what on your land |
 | `/claims select` | Everyone | Pick a chunk to claim (the map uses this) |
+| `/claims sethome` | Everyone | The party's home is where you stand |
 | `/claims show` | Everyone | Outline the claimed land around you |
 | `/claims tax` | Everyone | The tax each member pays the party each time (0 = none) |
 | `/claims town` | `tempest.admin.claims` | For admins: server land and its plots (create, claim, plot, price, rent, days, sell, evict, rules, delete, list) |
@@ -6494,6 +6670,24 @@ To protect your spawn: stand there and type /claims protect. Players protect the
 |---|---|---|
 | Claims is on | Off: nothing is protected and /claims does nothing. The land is kept. | On or off |
 
+#### How land is claimed
+
+Land that is claimed already always stays as it is, whatever you choose here. You can switch back at any time.
+
+| Setting | What it does | Values |
+|---|---|---|
+| How players claim land | Exactly: players hit two corners and get that ground to the block, from the bottom of the world to the sky. They see the price first. Everything that counts in chunks (limits, renown) counts exact land by its blocks: 1,024 blocks are one chunk. Daily upkeep: Claims money tab. | Whole squares (32 x 32 blocks), Exactly what they select, Both: each player decides |
+| Shortest side (blocks) | No side of a new piece may be shorter. It stops thin strips made to annoy others. | 1 to 64 |
+| Narrowest strip that may stay (blocks) | When a player gives back a part, the land left beside it may be this narrow. A thinner line goes back too, so that nobody walls others in with it. | 1 to 64 |
+| Longest side (blocks) | No side of a new piece may be longer. The claim map shows 544 blocks at once. | 1 to 2048 |
+| Separate places of a party | How many pieces of exact land a party may have that do not touch each other. 0 = any number. | 0 to 1000 |
+| Free blocks between two parties | How far exact land stays from other parties' land. 0 = side by side. A party that allied another lets it come close. | 0 to 256 |
+| Claim from how far away (blocks) | The nearest block of the chosen land may be this far from the player. 0 = they must stand on it. | 0 to 2048 |
+| A choice waits for /claims confirm (seconds) |  | 10 to 3600 |
+| Exact blocks can be clicked on the map | The claim page's map zooms in until one field is one block; two clicks are two corners. Off: two corners in the world only. | On or off |
+| Show the edges of a piece for (seconds) | When a player presses Show in their list of pieces. | 3 to 300 |
+| Price of one block | 0 = as much as a chunk costs (Claims money tab), shared out over its 1,024 blocks. | 0 to 1000000 |
+
 #### How much land
 
 A party's limit is the sum of the parts below, up to the hard limit. /claims shows each party its own.
@@ -6503,6 +6697,7 @@ A party's limit is the sum of the parts below, up to the hard limit. /claims sho
 | Chunks for a new party | How many chunks a party of one player may claim. | 0 to 1000 |
 | More for each other member | Added for every member after the first. When a member leaves, land already claimed is kept; the party just cannot claim more. | 0 to 100 |
 | Hard limit for any party | No party ever holds more than this, whatever it bought or earned. | 1 to 10000 |
+| Bought chunks stay while a party needs them | When a player leaves, the bought or earned chunks their old party's land still needs do not count for their next party. Nobody loses land and nobody pays. The chunks go back to the player by themselves as soon as the party gives land back, gets other room or ends. Off: a player's chunks always go with them, so one player can lift the limit of one party after another. | On or off |
 | Chunks for a party with a VIP | Counts while a member with the permission tempest.claims.vip is online. 0 = off. | 0 to 1000 |
 | Chunks from the town | Every party gets these once Tempest Town unlocks "More land for every party". Needs Tempest Town with an unlock that gives the feature "Claims: more land for every party". Without Tempest Town nothing is added. | 0 to 1000 |
 
@@ -6515,6 +6710,8 @@ Players found a party with /claims create, invite others, and choose allies.
 | Most members in a party |  | 1 to 200 |
 | Minutes to accept an invite |  | 1 to 1440 |
 | Most allies of a party | Allied parties and single trusted players together. | 0 to 100 |
+| Warn about allies anybody can join | Allying with an open party asks first, and leaders are told once when an ally opens itself. Whoever joins it has an ally's rights. | On or off |
+| Ending a party asks first | /claims disband says what would be lost and ends the party when it is typed again within 30 seconds. | On or off |
 | Make a party on the first claim | A player with no party who claims gets one named after them, to rename with /claims rename. Only while founding a party is free. | On or off |
 
 #### Where
@@ -6531,6 +6728,29 @@ Rules that keep the map tidy.
 | Worlds protected as a whole | A lobby or spawn world: nobody builds or breaks anywhere there, no claiming needed. Everywhere nobody claimed follows the server land "Protected": change what visitors may do with /claims town rules Protected. Admins build there with /claims admin bypass. Needs server land (Claims areas tab). One spot instead: stand there and type /claims protect. | Text |
 | Players can claim while walking | /claims auto: every new chunk the player walks into is claimed, while the limit and money last. | On or off |
 
+#### Party home
+
+One place on the party's land everyone in it can go to: /claims sethome, /claims home.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Parties have a home | Needs Tempest Essentials (free), which brings players there: the wait and the price are in its tab. | On or off |
+| Parties can open it to visitors | The owner types /claims openhome. Everybody then finds it in /travel, or goes there with /claims home and the party's name. | On or off |
+
+#### Flying
+
+For building on one's own land. It ends at the border, and that one fall does not hurt.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Members fly on their own land | Players whom the game or another mod lets fly anyway are left alone. | On or off |
+| Allies fly there too | Parties and players the owner chose as allies. | On or off |
+| Everyone flies on server land | Spawn and other land admins claimed for the server. | On or off |
+| From party level | A reason to earn renown. Counts only while party renown is on. | 1 to 100 |
+| Flying costs a minute | Only while they are in the air. 0: free. Whoever cannot pay comes down. | 0 to 1000000000 |
+| No flying after a fight between players (seconds) | A hit brings both down. | 0 to 300 |
+| Permission to fly | Empty: for everyone. With one, such as claims.fly, only that rank can fly. | Text |
+
 #### What players see
 
 Messages, the map and creatures.
@@ -6538,6 +6758,7 @@ Messages, the map and creatures.
 | Setting | What it does | Values |
 |---|---|---|
 | Tell players whose land they enter | The party's name, or Wilderness; a plot shows its name and whether it is for sale. | Title on screen, Line in chat, Not at all |
+| Choose areas by two corners | A button in /claims: hit two corners and the squares between them are marked on the map. Prices and limits stay the same. | On or off |
 | Borders key | "Show land borders" in the game's Settings, Controls: players bind it to a key of their own. A tap shows the borders around them for 20 seconds and whose land they stand on; held, only while it is down. Needs Hytale Update 8. | On or off |
 | Party names on the borders | When borders show (/claims show or the borders key), each party's name floats over its land nearest the player, in its colour. Needs Hytale Update 8. | On or off |
 | Parties on the world map | One marker per party, in the middle of its land. | On or off |
@@ -6551,6 +6772,8 @@ Messages, the map and creatures.
 | Map menu command starts with / | Off (the default): the game adds the / itself. Switch on only if claiming from the map says the command is unknown. | On or off |
 | Claiming asks to confirm | /claims claim outlines the chunk and its cost first; /claims confirm claims it. | On or off |
 | Players can take back their own items | What they dropped or lost by dying, also where the land lets them pick up nothing. Others still cannot take it. | On or off |
+| Strangers cannot take horses, carts and boats | On claimed land only those who may use things ride them. Whoever rode in can always ride out. Carts and boats are not broken by strangers either. On server land, what nobody brought along is for everyone who may sit there. | On or off |
+| Strangers cannot take beds | On players' land a free bed becomes the respawn point only of those who may use things there. Whoever may break blocks there gets a stranger's bed back by hitting it. Inns on server land stay open to all. | On or off |
 | Creatures may change claimed land | Off: blocks broken or placed by anything that is not a player are stopped on claimed land. | On or off |
 | Explosions break claimed land | Off: blasts break nothing on claimed land, whoever lit them. They still break the wilderness and stop at the border. Players and creatures standing in the blast are still hurt as the game decides; PvP rules decide whether players hurt each other. | On or off |
 | Release land after days without a member online | 0 = never. The land of a party is released when none of its members was online for this many days. The party itself stays. | 0 to 3650 |
@@ -6588,6 +6811,8 @@ A daily cost for holding land, paid from the party bank (/claims deposit).
 | Setting | What it does | Values |
 |---|---|---|
 | Upkeep per chunk each day | 0 = free, best to start with. Tell players first: a party with an empty bank loses its land in the end. Taken once a day from the party bank. A party that cannot pay falls to ruins: its land stays protected but it cannot claim more. It is restored the day its bank can pay again. | 0 to 1000000 |
+| Exact land pays upkeep by the block | On: small land costs little. Off: all land of a party counts as whole chunks, so 8 x 8 blocks cost as much as a chunk. | On or off |
+| Upkeep of one block each day | For exact land only. 0 = as much as a chunk costs each day, shared out over its 1,024 blocks. | 0 to 1000000 |
 | Days in ruins before the land is released |  | 1 to 365 |
 
 
@@ -6870,6 +7095,8 @@ Parties name parts of their land (a farm, a shop, an arena) and give each its ow
 | Most chunks in an area | 0 = any number. 1 = every area is one chunk (rules chunk by chunk). | 0 to 10000 |
 | Parties may trust players in one area | A trusted player has a member's rights in that area and nowhere else. Off: players trusted in areas lose those rights at once (the lists are kept for when it is back on). Allies and /claims trust are not touched. | On or off |
 | Most trusted players in an area |  | 0 to 100 |
+| Parties may give plots to players | A leader chooses any part of the party's land, also 4 x 4 blocks, and gives it to one player. Plots on the claim page, or /claims give <player>. The player may do everything there except PvP; others in the party only what visitors may, until the leader opens the plot for them. Players from outside get one only while parties may trust players in one area. Off: plots do nothing and are kept. | On or off |
+| Most plots a party may give |  | 1 to 200 |
 | Owners may name area keepers | A keeper is a member who changes one area's rules and trusted players, nothing else. For a shop run by one member, or a farm a friend looks after. Only the party's owner names keepers. Off: keepers lose those rights at once. | On or off |
 | Parties may change their rules | Off: every party's land and areas follow Claims rules (the server's grid) only, as if every cell were locked. To lock only some cells, leave this on and use Claims rule locks. Admins still change any party's rules with /claims admin rules. | On or off |
 
@@ -6963,8 +7190,6 @@ On: areas cannot change this cell; it is always the same as the party's whole la
 # Essentials
 
 Homes, warps, kits, graves, travel stones, and what helps your staff.
-
-> **Coming soon.** Tempest Essentials is finished and in its last tests. It will be free on CurseForge. The day it comes out is told first on [Discord](https://discord.gg/Q9PNVCMZXK).
 
 ## Start in 3 steps
 
@@ -7063,6 +7288,7 @@ one at a workbench, place it, and give it a name.
 | `/back` | To where you were before |
 | `/delhome` | Removes a home |
 | `/graves` | Your graves: where they are and what is in them |
+| `/helpop` | Ask the staff for help |
 | `/home` | To your home |
 | `/homes` | All your homes |
 | `/kit` | Takes a kit |
@@ -7125,6 +7351,7 @@ In `/guide`, admins also read:
 | `/goto` | `essentials.goto` | Go to a player at once |
 | `/graves` | Everyone | Your graves: where they are and what is in them |
 | `/heal` | `essentials.heal` | Full health and stamina |
+| `/helpop` | Everyone | Ask the staff for help |
 | `/home` | Everyone | To your home |
 | `/homes` | Everyone | All your homes |
 | `/invsee` | `essentials.invsee` | See what a player carries |
@@ -7134,6 +7361,7 @@ In `/guide`, admins also read:
 | `/playtime` | Everyone | How long you have played |
 | `/pvp` | Everyone | Choose whether you fight other players |
 | `/repair` | `essentials.repair` | Repair what you hold |
+| `/restart` | `tempest.admin` | Admins: plan a restart everybody is told of |
 | `/restore` | `essentials.admin.restore` | Admins: a player's lost items and backups |
 | `/rtp` | Everyone | To a random place |
 | `/seen` | Everyone | When a player was last here |
@@ -7243,6 +7471,7 @@ To where they were before the last journey.
 | Pause before the next (seconds) | Counts from the last time they arrived. | 0 to 86400 |
 | Costs | Paid on leaving, and only when they arrive. Free without an economy. | 0 to 1000000000 |
 | Also to where they died | Off: /back only goes back before a journey, so what a death took stays harder to get. | On or off |
+| Also to where another player killed them | Off: nobody is back at the winner of a fight within seconds. Counts for the way to a grave, too. | On or off |
 
 #### To other players
 
@@ -7256,6 +7485,7 @@ One asks, the other says yes. A hidden admin counts as not here.
 | Costs | Paid on leaving, and only when they arrive. Free without an economy. | 0 to 1000000000 |
 | A request waits (seconds) | After that it is gone. | 10 to 600 |
 | After a no, ask again (seconds) | So nobody is asked again and again. 0: at once. | 0 to 3600 |
+| Friends may come without asking | A player marks a friend with the star on their card in /travel. Never into a fight, and who takes no requests stays alone. | On or off |
 
 #### Random place
 
@@ -7360,12 +7590,27 @@ Small helpers, each with its command and most with a button in /travel. Admins m
 | Hidden: for whom | /vanish  -  essentials.vanish | With a permission, Nobody |
 | Hidden: pause (seconds) |  | 0 to 86400 |
 | Hidden: price |  | 0 to 1000000000 |
+| Ask the staff: for whom | /helpop  -  essentials.helpop | Everyone, With a permission, Nobody |
+| Ask the staff: pause (seconds) |  | 0 to 86400 |
+| Ask the staff: price |  | 0 to 1000000000 |
 | Flying: how many times faster at most | /fly 2 is twice as fast. Admins may go up to 10. | 1 to 10 |
 | Near means (blocks) | For /near. Hidden admins are never named. | 10 to 10000 |
 
 #### Staff
 
 For helpers, /staff opens one window: who is here, notes, kick and ban for a time. Admins have it. Helpers need the permission essentials.staff to see it, and .staff.kick, .staff.freeze and .staff.ban for the rest.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Hidden admins come back hidden | Who leaves while hidden with /vanish is hidden from the first moment when they join again, and reads it. Off: leaving ends it. | On or off |
+
+#### Restarts
+
+Everybody is told from ten minutes before, down to the last seconds. /restart 5 plans one in five minutes, /restart stop calls it off.
+
+| Setting | What it does | Values |
+|---|---|---|
+| Restart every day at | Such as 04:00, 16:00, by the server's own clock. The plugin only stops the server: your host or start script must start it again. Empty: never. | Text |
 
 #### Peaceful players
 
@@ -7496,8 +7741,6 @@ A block to set up. Click it and choose another stone to go to.
 
 Decide for each group and each player: how many homes, which warps and kits, who waits, who pays, and who helps you. Works with LuckPerms and with the game's own groups.
 
-> **Coming soon.** Tempest Essentials is finished and in its last tests. The day it comes out is told first on [Discord](https://discord.gg/Q9PNVCMZXK).
-
 ## In one minute
 
 A **permission** is a word that a player or a group has, such as `essentials.homes.10`. Essentials asks: "Do they have it?" That is
@@ -7593,6 +7836,7 @@ Each tool asks for its permission when it is set to **With a permission** in `/t
 | `essentials.repair` | `/repair` for what they hold |
 | `essentials.repair.all` | `/repair all` |
 | `essentials.top`, `essentials.near`, `essentials.trash`, `essentials.seen`, `essentials.playtime` | The command of the same name |
+| `essentials.helpop` | `/helpop`: ask the staff. Everybody may at first |
 | `essentials.goto`, `essentials.tphere`, `essentials.invsee`, `essentials.vanish` | For staff |
 
 ## More
@@ -9092,7 +9336,7 @@ next release). Ecotale, PJ Money and EssentialsPlus work with 2.7.2 already.
 
 ## Homes, warps and spawns from EliteEssentials
 
-This is part of [Tempest Essentials](guide-essentials.html), which is not out yet.
+
 
 1. Add Tempest Core and Tempest Essentials, and start the server.
 2. Type `/essimport`: it counts the homes, warps and spawns in `mods/EliteEssentials` and changes nothing.
@@ -9679,7 +9923,7 @@ Core's `Claims` hides which.
 Every API class has a version constant that goes up when something is added. Everything in these APIs is safe to call
 from any thread unless it says otherwise.
 
-**Javadoc:** [Coinflip 1.1.2](javadoc/coinflip/) · [Coins 2.10.2](javadoc/coins/) · [Colorednames 1.1.1](javadoc/colorednames/) · [Core 1.18.1](javadoc/core/) · [Holograms 1.6.4](javadoc/holograms/) · [Jobs 1.6.2](javadoc/jobs/) · [Lottery 1.1.7](javadoc/lottery/) · [Pass 1.6.3](javadoc/pass/) · [Projects 1.6.4](javadoc/projects/) · [Quests 1.10.1](javadoc/quests/) · [Shop 1.9.7](javadoc/shop/) · [SlotMachine 1.5.1](javadoc/slotmachine/)
+**Javadoc:** [Coinflip 1.1.2](javadoc/coinflip/) · [Coins 2.10.4](javadoc/coins/) · [Colorednames 1.1.1](javadoc/colorednames/) · [Core 1.20.0](javadoc/core/) · [Holograms 1.6.4](javadoc/holograms/) · [Jobs 1.6.3](javadoc/jobs/) · [Lottery 1.1.7](javadoc/lottery/) · [Pass 1.6.4](javadoc/pass/) · [Projects 1.6.4](javadoc/projects/) · [Quests 1.10.2](javadoc/quests/) · [Shop 1.9.7](javadoc/shop/) · [SlotMachine 1.5.1](javadoc/slotmachine/)
 
 **Jars:** from the plugins' CurseForge pages; compile against them with `compileOnly`. **Questions and help:** [Discord](https://discord.gg/Q9PNVCMZXK)
 
@@ -10007,6 +10251,8 @@ code in a class of its own.
 
 | Version | Added |
 |---|---|
+| 60 | `Areas` (`choose`, `of`, `show`, `hide`, `cancel`, `clear`, `choosing`, `reopen`, `on`; `Look`; `Limits` with `blocks`, `chunks` and `ground`, `Choice`, `Result`, `End`, `From`), `AreaBox` and `Registrations.areas()`: a player chooses an area by two corners, around them or with the game's selection tool. `HudLines.onlyFor` and `offered`: a line only some players find in /board |
+| 59 | `Chats`: the server's chat for every plugin (`active`, `line`, `broadcast`, `tag`, `isMuted`, `listen`, `stopListening`; `Provider` and `said` for the plugin that draws it) and `Registrations.chat(provider)`; `ChatHeads.tag` gives the tag to that plugin when ChatHeads does not run. `ChatGroups` (`Provider`, `has`, `members`) and `Registrations.chatGroups`: who is in a party with whom, for the party channels of the chat. `SaveSoon` (`save`, `now`, `saveAndWait`, `flush`, `close`): files written in the background, or waited for when something was paid. `Webhook` (`check`, `isSet`, `gone`, `send`, `escape`, `close`): messages to a Discord channel. `Pictures` (`add`, `path`, `has`, `remove`, `removeAll`, `Answer`): PNG pictures added while the server runs. `ItemLook.of(stack)`: an item's name, quality colour, wear and tooltip lines. `InputKeys.define` and `undefine`: keys in Controls that come and go with a feature. `PlayerHeads.onDrawn`, `stopListening` and `pathNow`: told when a head is there, and a path that never reads a file; `CasinoSettings.edit(player, tab)` (or with a permission of its own, and a button back to the window it was opened from); `Setting.items(...).carried()`: an item list that also shows what the admin carries as pictures to click, up to 100 items; `ItemRows.atLeast` and `ItemData.keepJson`: one settings tab on its own, not registered, such as the settings of one warp; `Journeys` (`places`, `go`, `active`; `Registrations.places` to offer places, `Registrations.journeys` for the plugin that brings players there); `BlockedWords.in(name, words)`; `Flight` (`allow`, `end`, `byOther`): which plugin lets a player fly. `ItemData.whole(stack)`: as `encode`, and with the wear of a used tool, for things that come back to their owner. `MapPlaces.Kind.only(sees)`, `isPersonal` and `shows(player, key)`: places on the map for some players only, such as their own |
 | 58 | `ModBlocks`: other mods' ores, trees and crops, known by what they are (`known`, `kindOf`, `mods`); `ModItems` (`allowed`: what an admin does not want); `BlockGuards` and `Registrations.blockGuard`; `BrokenBlocks`; `Claims` asks every claims plugin, `Claims.ownedElsewhere`; `PlayerActions` with what it was about; `ChatHeads`; `AfkFilm`; `PlayerSaves.alsoSave`; `Creatures.health` and `worthless`; `GrownOre`; `Worlds.isTemporary`; `Setting.refused`; `ServerSetup.Part.next`; `Connect` (`Target` with `now`, `change`, `remove`, `show` and `hidden`, `suggest`, `suggestAgain`, `unsafe`, `safeInstead`, `market`, `look`, `missing`, `added`, `allow`, `Kind`), `ConnectUndo`, `ConnectHistory` and `Registrations.connectTarget` |
 | 1 | Core 1.0.0: `Registrations`, `JsonFiles`, `Economies`, `CasinoSettings`, `HelpTopics`, `HudLines`, `Leaderboards`, `Placeholders`, `PlayerActions`, `WalletEvents` and the rest of the first release |
 | 2 | `AdminLog`, `RateLimit`, and settings tab groups (`tempest.admin.<group>`) |
@@ -10496,6 +10742,62 @@ webhook. Post your own: `Announcements.post("mymod_boss", "Steve defeated the Dr
 "News from other mods" is on); listen with `Announcements.listen((category, text) -> ...)`.
 
 
+# Chat and Discord
+
+Lines with a head and an icon in the server's chat, tags, party channels, and messages to Discord.
+
+## The server's chat: `Chats` (Core, API version 59)
+
+Send your lines through `Chats` and they get a head and an icon when the server runs a chat plugin that draws them
+(Tempest ColoredNames' full chat). Without one the same call sends a plain message, so there is nothing to check first.
+
+```java
+Chats.line(player, null, Message.translation("server.mymod.near"), "Weapon_Sword_Iron");   // one player; an item as icon
+Chats.broadcast(winner, Message.translation("server.mymod.won"), "Coin_Gold");             // everyone; the winner's head
+if (!Chats.tag(uuid, "mymod:clan", "Red", "#E74C3C")) { ... }   // a small tag before their lines; false: show it another way
+Chats.tag(uuid, "mymod:clan", null, null);                      // and away again; forgotten when they leave
+if (Chats.isMuted(uuid)) return;                                // do not repeat what a muted player typed
+```
+
+A tag has at most 16 letters. If you already call `ChatHeads.tag`, keep it: it asks `Chats` too when ChatHeads does not run.
+
+`Chats.listen(line -> ...)` hears what players write for everyone (`player`, `name`, `channel`, `text`). Whispers, staff
+lines and lines for some players only are never told. It runs right after the line was sent, on any thread: do not wait
+in it. Call `stopListening` in `shutdown()`.
+
+**Making a chat plugin?** Implement `Chats.Provider` and register it with `registrations.chat(provider)`. Answer false from
+`line`, `broadcast` or `tag` when you do not show it, and Core sends it the plain way. Tell `Chats.said(provider, line)`
+only what everyone may read.
+
+
+## Party channels in the chat: `ChatGroups` (Core, API version 59)
+
+A plugin with parties, clans or guilds says who hears whom, and the chat gets a party channel (and an allies channel).
+
+```java
+registrations.chatGroups((player, kind) -> kind == ChatGroups.Kind.PARTY ? membersOf(player) : Set.of());
+```
+
+It is asked for every line, on any thread: answer from memory. Give everyone who may read, the player too; an empty set when they
+are in no party. Somebody who was thrown out must be missing in the very next answer. The last plugin that registers counts;
+Tempest Claims registers its parties by itself.
+
+
+## Messages to Discord: `Webhook` (Core, API version 59)
+
+```java
+private final Webhook discord = new Webhook("MyMod", config::getDiscordLink);   // one per link
+
+discord.send(player.getUsername(), null, "found the treasure");   // any thread, returns at once
+public void shutdown() { discord.close(); }
+```
+
+`Webhook.check(link)` says for your settings why a link cannot be used (null: it can). Only real Discord links are taken.
+Messages wait in a queue of 100 and go out in order; when Discord asks to wait, it waits. Mentions ping nobody, links make
+no preview and formatting signs are shown as they are, so pass plain text. `gone()` is true when Discord no longer knows
+the link: tell the admin. The link is a password: never log it or show it to players.
+
+
 # Rewards, mail and boosts
 
 Item and command rewards, the mailbox, boosts for a while and rank perks.
@@ -10721,6 +11023,38 @@ Icons are files in `Common/UI/WorldMap/MapMarkers`, so an asset pack can add its
 server has. Paint them white with a dark edge and the admin's colour tints them.
 
 
+## Choosing an area: `Areas` (Core, API version 60)
+
+One way to choose an area for every plugin: two corners hit by hand (nothing breaks while they choose), so many blocks around the player, or
+the box a builder drew with the game's own selection tool. The player sees the box in the world and its size, and presses "Use this area"
+before your plugin hears of it.
+
+```java
+core.areas();                                        // once, with your Registrations
+
+Areas.choose("MyMod", player, Message.translation("server.mymod.lair"), Areas.Limits.blocks("mymod.lair", 100_000, 64), result -> {
+    if (result.end() == Areas.End.CHOSEN) {
+        makeLair(result.choice().box());             // check your own rules again here
+    }
+});
+```
+
+- `Limits.blocks(permission, mostBlocks, mostSide)` or `Limits.chunks(permission, mostChunks)`: with chunks the area grows to whole ones.
+  `Limits.ground(permission, mostBlocks, mostSide)` is for land: from the bottom of the world to the sky, whatever heights the corners
+  have, and `mostBlocks` counts blocks of ground.
+- What your plugin thinks of the area while they choose: `Areas.choose(plugin, player, what, limits, box -> Areas.Look.good(priceLine(box)), then)`.
+  `Look.good(line)` makes the outline green, `Look.bad(line)` red, and only a good one can be used. `new Look(line, false, taken, better)`
+  draws the parts in the way in red and offers the part you would take (`better` is asked for once) with one press. It is asked a few
+  times a second at most, on the player's world thread. Check price and rules again with the answer.
+- `Areas.reopen(plugin, player)` opens the window again while they still choose for you: call it from your command. What a player chose for
+  your plugin stays for some minutes, so the next question begins with it; `Areas.clear(player)` when it is used up.
+- Left click sets a corner, also far away; the outline follows the player's eyes until the second one; right click opens the window.
+- The answer comes exactly once, on the player's world thread (`LEFT` and `STOPPED` on any). On `REPLACED` do not ask again by yourself.
+- `Areas.of(player)` is the area they chose or drew before; `Areas.show`/`hide` draws an outline only that player sees; `Areas.on()` says
+  whether the server allows it (/tempest, Choosing areas): hide your button when not.
+- A chosen area only says where; what may be done there is your plugin's to check.
+
+
 ## The Tempest hub: `Hub` (API version 23)
 
 `/tempest hub place` builds a spawn area with a row for every plugin's blocks and a sign for every page; `remove` puts
@@ -10797,6 +11131,19 @@ ModItems.suggest("Greens_Potion_Red");    // buy, sell and the reason, from what
 
 `suggest` looks through every price and recipe: never on a world's thread, and never apply it without the admin asking.
 Keep a group's `pack`, not its name.
+
+
+## How an item reads: `ItemLook` (Core, API version 59)
+
+```java
+ItemLook look = ItemLook.of(stack);        // null for no item; any thread
+look.named();                              // its name in its quality's colour, in each player's language
+look.quality();                            // "Rare", or null; look.color() is "#RRGGBB"
+look.durability();                         // percent, -1 for what does not wear out
+look.lines();                              // what makes this one special ("Sharpness III"), then the description
+```
+
+It is made once from the stack and does not change when the item does.
 
 
 ## Other mods' ores, trees and crops: `ModBlocks` (Core, API version 58)
@@ -10938,6 +11285,26 @@ SafeFiles.exists(path);                                            // also true 
 used instead.
 
 
+## Saving without holding up the game: `SaveSoon` (Core, API version 59)
+
+A file written on a world's thread stops that world for as long as the disk takes. `SaveSoon` writes in the background:
+many changes within two seconds become one save, the newest state wins, and a save that fails is tried again.
+
+```java
+private final SaveSoon saver = new SaveSoon("MyMod");
+
+saver.save(FILE, this::text);                      // returns at once; text() is called on the saving thread
+String text() { synchronized (lock) { return JsonFiles.toJson(data); } }   // your lock only while it reads
+
+public void shutdown() { saver.close(); }          // writes what is left, at most 5 seconds
+```
+
+For something that was paid for, wait before you tell the player: `saver.saveAndWait(FILE, this::text, 10_000)`. Take the
+money, mark the item, save, tell; when it answers false, give the money back and take the mark away. It waits for the
+disk, so never on a world's thread (a command's `execute` runs on a thread of its own; from a page use
+`CompletableFuture.supplyAsync` and come back with `world.execute`), and never while you hold the lock `text()` takes.
+
+
 ## Who really plays: `PlayerHealth` (API version 39)
 
 Core keeps, for each player, the first day they joined and the minutes they really played (time away from the
@@ -11008,6 +11375,21 @@ Creatures.is(store, ref);                    // any creature: mob, animal, trade
 `Later` waits on Core's timer, then hands the task to the world's queue (skipped if the world stopped, as before).
 A system's query can stay `NPCEntity.getComponentType()`: 0.8 still puts it on every creature, only its methods are
 gone. Check `CoreAPI.runningVersion() >= 37` before using them when your plugin may meet an older Core.
+
+
+## Keys in the game's Controls: `InputKeys` (Core, API version 48; keys that come and go 59)
+
+A key in your jar (`Server/InputActions/<id>.json`) is there even while the feature behind it is off. Define it instead when the
+feature starts:
+
+```java
+InputKeys.define(plugin, "Mymod_Open", "server.mymod.key.name", "server.mymod.key.desc", null);  // null: unbound; or "T"
+InputKeys.onPress(plugin, "Mymod_Open", player -> open(player));   // once, not each time it is defined
+InputKeys.undefine(plugin, "Mymod_Open");                          // the feature is off, and in shutdown()
+```
+
+False on Hytale 0.7, for an id another plugin has, or when the game does not take it (the log says why). Each word of the id
+starts with a capital. Not on a world's thread: it writes a small file.
 
 
 ## Other helpers
@@ -11372,6 +11754,23 @@ if (CoreAPI.runningVersion() >= 56) {   // in a class Main reaches only after th
     if (head != null) cmd.set("#Row #Head.AssetPath", head);
 }
 ```
+
+Since API version 59: `PlayerHeads.onDrawn(uuid -> ...)` tells when a head is there, so a page that showed `UNKNOWN` can ask
+for the path again (called on the drawing thread; `stopListening` in `shutdown()`). `PlayerHeads.pathNow(viewer, uuid)` is
+`path` without ever reading a file: use it on a timer or for every chat line.
+
+### Your own pictures: `Pictures` (Core, API version 59)
+
+Pictures in your jar need nothing. For one made or added while the server runs:
+
+```java
+Pictures.add("mymod-crown", bytes);                    // a PNG up to 256x256 and 128 KB; answers ADDED or why not
+String path = Pictures.path(viewer, "mymod-crown");    // sent to this viewer the first time; null: none
+if (path != null) cmd.set("#Row #Icon.AssetPath", path);
+Pictures.removeAll("mymod-");                          // in shutdown()
+```
+
+`add` looks at every pixel: not on a world's thread. Nothing is kept on disk, so add yours again at each start.
 
 ### Every player's catches: `FishLog` (Core, API version 55)
 
@@ -11807,6 +12206,9 @@ ColoredNamesAPI.addListener(new ColoredNamesAPI.Listener() {      // removeListe
 });
 ```
 
+`buy` and `gift` answer once the purchase is saved (with the money back when it cannot be: key `buy.notSaved`), so they may wait for
+the disk: do not call them on a world's thread.
+
 Tries, gifts and purchases keep every switch and limit the admin set in /tempest (on or off, seconds, minutes between
 tries, tries a day, switching during a try, seconds between gifts): nothing here gets around them. ColoredNames also
 reports `colorednames_buy`, `colorednames_gift` (amount: the price) and `colorednames_try` through Core's
@@ -11925,15 +12327,15 @@ Every class and method of each plugin's API.
 The javadoc lists every public class and method of each plugin's API, for the newest version published here:
 
 - [Coinflip 1.1.2](javadoc/coinflip/)
-- [Coins 2.10.2](javadoc/coins/)
+- [Coins 2.10.4](javadoc/coins/)
 - [Colorednames 1.1.1](javadoc/colorednames/)
-- [Core 1.18.1](javadoc/core/)
+- [Core 1.20.0](javadoc/core/)
 - [Holograms 1.6.4](javadoc/holograms/)
-- [Jobs 1.6.2](javadoc/jobs/)
+- [Jobs 1.6.3](javadoc/jobs/)
 - [Lottery 1.1.7](javadoc/lottery/)
-- [Pass 1.6.3](javadoc/pass/)
+- [Pass 1.6.4](javadoc/pass/)
 - [Projects 1.6.4](javadoc/projects/)
-- [Quests 1.10.1](javadoc/quests/)
+- [Quests 1.10.2](javadoc/quests/)
 - [Shop 1.9.7](javadoc/shop/)
 - [SlotMachine 1.5.1](javadoc/slotmachine/)
 
@@ -11943,6 +12345,117 @@ Core's stable API is `com.atomictempest.core` (except `Main`) and its `economy`,
 # Changelog
 
 Every release of the Tempest plugins, newest first.
+
+## 2026-12-28
+
+### Core 1.20.0
+
+- New: choose an area by hitting two corners, by so many blocks around you, or with the game's own selection tool. Land claims use it first; switch it on or off in /tempest, Choosing areas.
+- Look at a block and click, also from far away: the outline follows your eyes, a panel says what to do next, green can be used and red cannot. Right click opens the window again, and nothing you chose is lost when you close it.
+- Fixed: in rare cases two payments at the same moment (a contract delivered while somebody bought lottery tickets, or a claim's taxes) could stop the server until a restart.
+- Fixed: /plugin reload could freeze the whole server when a player had just joined, or an admin had a page with a command list open.
+- Typing in a text field of /tempest, General no longer sends all texts to all players with every letter.
+- An open /tempest follows when a plugin's tabs come or go (a plugin reloaded, a leveling mod started), and a click in an outdated menu never changes another setting.
+- In the hub, a hit that is refused no longer pushes anybody.
+- More admin texts and hints of /tempest are translated into every language.
+
+### Coins 2.10.4
+
+- Fixed: a /pay and a quest reroll of the same player at the same moment could wait for each other for ever.
+
+### Quests 1.10.2
+
+- Fixed: /plugin reload could freeze the server when an admin opened the goal editor at that moment.
+
+### Pass 1.6.4
+
+- Claim all saves once instead of once per reward: with a shared database the world no longer waits for each one. When the server cannot save, the player is told so.
+
+### Events 1.7.4
+
+- Fixed: /plugin reload could freeze the server when an admin opened the event editor at that moment.
+
+### Jobs 1.6.3
+
+- Fixed: /plugin reload could freeze the server when a player opened the jobs page at that moment.
+
+### Claims 1.11.0
+
+- New: claim exactly the blocks you choose. In /tempest, Claims you decide whether players claim whole squares (as before), exactly what they select, or both. All land claimed so far stays as it is, also when you switch.
+- New: choose exact blocks on the claim map. Press Exact blocks, zoom in as far as a single block, and click two corners.
+- New: click two corners on your own land there to give back just that part, and get your share of the price back.
+- New: give a player a plot on your land, also just 4 x 4 blocks. Plots on the claim page, or /claims give Anna, then two corners on the map or in the world. They build there and nowhere else. Add land makes a plot bigger later.
+- Land that cannot be claimed shows in red with the reason, and one button takes the biggest part of your choice that can.
+- Two corners are enough, at any height: the land always goes from the bottom of the world to the sky. The window shows blocks, price and daily upkeep before anybody pays.
+- Small land costs little: price and upkeep count by the block. Shortest and longest side, the distance to other parties, how many separate places, the price of a block and more are settings.
+- A list of all your pieces: see each one in the world, give back a whole one or a part of it.
+- Whole squares can be chosen by two corners too (Choose an area, on the claim map), and admins protect a place the same way.
+- Better protected: strangers no longer ride away with horses, carts and boats, or break the carts and boats. Whoever rode in can always ride out.
+- A free bed on players' land becomes the respawn point only of those who may use things there. Hit a stranger's bed on your land to get it back.
+- Many more gaps in the protection of claimed land closed, among them items on the ground, chests, animals, coops, doors and water at a border. We recommend this update to every server.
+- Bought chunks stay with a party as long as its land needs them, and come back by themselves. Nobody loses land.
+- Before you ally with a party that anybody can join, and before /claims disband, Claims says what it means and asks once more.
+- Days on which the server was off no longer count as days without paying or playing.
+- Fixed: a party that could not pay and then gave back all its land could never claim again.
+- Fixed: /claims buy took money although the party was already at the server's hard limit.
+- After the update: a horse that a visitor left on your land before is not known yet. Ride it out for them once. A party with an inn allows visitors "use", so that they can sleep in its free beds.
+- Going back to an older Claims later: land claimed exactly is not protected while the older version runs. It is kept, and is there again after updating.
+
+## 2026-12-25
+
+### Core 1.19.1
+
+- **Important fix for Hytale 0.8: changing a setting on the General tab of `/tempest`, such as the board title, could freeze the whole server.** Please update.
+
+## 2026-12-25
+
+### Core 1.19.0
+
+- **Ready for the new Tempest Essentials:** homes, warps, kits, graves and travel stones. Update Core first, then the other plugins.
+- Your map can show places that only one player sees, such as their own grave or a warp they have the permission for.
+- `/tempest doctor` warns you when a shop buys an item that players can multiply by crafting.
+- An admin who is hidden counts as not here, in every Tempest plugin that asks who is online.
+- In `/tempest`, the name of each plugin stands right over its tabs.
+- Fixed: `/plugin reload` of Tempest Core left every other Tempest plugin stopped. Core now starts them again by itself.
+- For developers, API 59: places to travel to, places on the map for one player, who lets a player fly, items kept with their wear, words not allowed in names, and one settings tab opened on its own. Everything older works as before.
+
+### Coins 2.10.3
+
+- An admin who is hidden is not offered as somebody to pay.
+
+### Events 1.7.3
+
+- Fixed: the time left of an event no longer runs into the painted tent on `/events`.
+
+### Contracts 1.6.4
+
+- An admin who is hidden is not offered when players put out a bounty.
+
+### Trade 1.3.4
+
+- An admin who is hidden counts as not here when somebody wants to trade.
+
+### Claims 1.10.0
+
+- **A home for your party:** `/claims sethome` on your own land, and `/claims home` brings every member there. `/claims openhome` lets visitors come, too. It needs Tempest Essentials, which does the travelling.
+- **Members can fly on their own land.** It is off at first: switch it on in `/tempest`, Claims, for everyone or for a price a minute. Who flies over the border lands softly.
+- Flying that another plugin allows, such as `/fly`, is left alone.
+- A hidden admin is not shown when players invite somebody.
+- Fixed: when your bag was full, a visitor beside you could get the rest of an item lying on your land.
+- With a Tempest Core that is too old, it says so and tells you what to do.
+
+### Essentials 1.0.0
+
+- **First release: homes, warps, kits, graves and travel stones in one window.** Type `/travel`.
+- **You died? Your things wait for you.** They lie safe in a grave, shown on your map. Click it, and everything goes back to where you had it.
+- **Travel stones:** craft one, place it, click it, and travel to the other stones you have found.
+- Homes with a name and a picture, open to visitors if you like; warps, spawn, the way back, a random place, and asking a friend with `/tpa`.
+- Kits made of what you carry: once, every few hours, for new players or for a rank.
+- For admins: give back lost items, backups of what players carry, what dying takes, items nobody may use, peace for newcomers, your own commands such as `/rules`, and a page for your helpers with notes, kick and bans.
+- **Players ask the staff for help** with `/helpop`, and read the answer even when they come back later.
+- A restart every day with a countdown for players, or one with `/restart 5`.
+- Permissions as you know them from Minecraft, such as `essentials.homes.10`. Works with LuckPerms and the game's own groups.
+- Everything is changed in `/tempest`, in 8 languages. Homes, warps and spawns of EliteEssentials can be taken over.
 
 ## 2026-12-23
 
